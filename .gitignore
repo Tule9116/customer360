@@ -1,0 +1,18 @@
+# 1. Bí mật — chỉ .env.example được commit
+.env
+.env.local
+.env.*.local
+
+# 2. Dữ liệu — data/ nặng ~130 MB (CSV đầu ra ETL), tạo lại bằng cách chạy etl/
+data/
+
+# 3. Môi trường cài đặt (tạo lại bằng pip / npm install)
+.venv*
+node_modules/
+frontend/dist/
+
+# 4. File rác tự sinh
+__pycache__/
+*.log
+*.bak
+.DS_Store
