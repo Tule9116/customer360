@@ -1,0 +1,1001 @@
+user_id,contract_id,full_name,age,gender,city,package,joined_date,is_active
+8717704,AGAAA0335,Nguyễn Văn An,34,Male,Hà Nội,Premium,2021-03-15,true
+94907294,AGAAA0338,Trần Thị Bình,28,Female,TP. Hồ Chí Minh,Standard,2020-11-02,true
+92117354,AGAAA0342,Lê Minh Châu,45,Male,Đà Nẵng,Basic,2019-06-20,true
+43546270,AGAAA0345,Phạm Thu Dung,31,Female,Hải Phòng,Premium,2022-01-10,true
+3973231,AGAAA0346,Hoàng Đức Em,52,Male,Cần Thơ,Standard,2018-09-05,true
+98415772,AGAAA0350,Vũ Thị Phương,26,Female,Hà Nội,Basic,2021-02-28,true
+1371211,AGAAA0352,Đặng Quốc Giang,38,Male,TP. Hồ Chí Minh,Premium,2020-07-14,true
+1564557,AGAAA0353,Bùi Thanh Hà,29,Female,Huế,Standard,2021-12-01,true
+49432232,AGAAA0356,Ngô Văn Inh,41,Male,Nha Trang,Basic,2019-03-22,true
+7276444,AGAAA0357,Dương Thị Kim,33,Female,Đà Lạt,Premium,2021-08-17,true
+91905971,AGAAA0359,Phan Minh Long,47,Male,Hà Nội,Standard,2017-05-30,true
+44404924,AGAAA0360,Lý Thị Mai,24,Female,TP. Hồ Chí Minh,Basic,2021-06-01,true
+42205332,AGAAA0366,Trịnh Văn Nam,36,Male,Biên Hòa,Premium,2020-04-11,true
+95112518,AGAAA0370,Cao Thị Oanh,30,Female,Vũng Tàu,Standard,2021-09-25,true
+99514895,AGAAA0372,Đinh Quang Phúc,55,Male,Hà Nội,Premium,2016-12-08,true
+43572497,AGAAA0375,Lưu Thị Quỳnh,27,Female,TP. Hồ Chí Minh,Basic,2021-11-14,true
+92057344,AGAAA0376,Mai Văn Rồng,43,Male,Đà Nẵng,Standard,2018-02-19,true
+96804426,AGAAA0382,Tô Thị Sen,32,Female,Cần Thơ,Premium,2021-07-03,true
+96862407,AGAAA0392,Hà Minh Tuấn,39,Male,Hải Phòng,Basic,2019-10-27,true
+93827341,AGAAA0399,Châu Thị Uyên,22,Female,Hà Nội,Standard,2021-04-15,false
+909321,BDH021286,Trần Quốc Trung,38,Male,TP. Hồ Chí Minh,Basic,2019-10-27,true
+41463036,HNH723419,Võ Ngọc Hoa,22,Female,Hải Phòng,Basic,2020-06-26,true
+1955950,QNH006841,Đỗ Công Dũng,28,Male,Hải Phòng,Basic,2019-12-08,true
+94359184,SGH812994,Lê Hoàng Bình,40,Male,TP. Hồ Chí Minh,Premium,2018-01-16,true
+45264968,HNJ107288,Trần Phương Dung,24,Female,TP. Hồ Chí Minh,Standard,2018-01-16,true
+44573472,HPFD41552,Võ Phương Chi,36,Female,Khánh Hòa,Basic,2020-03-24,true
+44106857,SGJ133100,Dương Phương Nhung,21,Female,Hà Nội,Basic,2020-05-29,true
+42085852,HDFD54904,Hồ Hoàng Nghĩa,28,Male,Quảng Ninh,Basic,2021-11-13,true
+94220955,BNFD60987,Huỳnh Gia Phúc,28,Male,Hà Nội,Basic,2018-06-11,true
+41239734,SGD688156,Nguyễn Công Phúc,42,Male,Thừa Thiên Huế,Basic,2019-02-02,true
+92125089,SGH914935,Ngô Thu Hằng,40,Female,Đà Nẵng,Standard,2018-07-30,true
+94336282,SGH450448,Đỗ Anh Nghĩa,42,Male,Hà Nội,Standard,2022-03-26,true
+99491008,HNH053968,Vũ Khánh Lan,31,Female,Hà Nội,Standard,2021-07-08,true
+6588878,DAAAA1969,Trần Mỹ Chi,47,Female,Hà Nội,Basic,2019-09-28,true
+40807855,SGH966763,Vũ Hữu Tài,24,Male,Hà Nội,Standard,2021-05-01,false
+812657,TQFD07292,Hồ Hoàng Thắng,35,Male,Hà Nội,Basic,2019-01-21,true
+49544045,HNH659181,Nguyễn Thành Toàn,29,Male,TP. Hồ Chí Minh,Basic,2018-06-22,true
+2227491,SGH863836,Nguyễn Phương Linh,36,Female,Hà Nội,Standard,2019-08-03,true
+2131223,SGH044856,Vũ Thành Cường,50,Male,TP. Hồ Chí Minh,Standard,2019-11-07,true
+41042660,VTFD81938,Dương Thu Lan,45,Female,Đà Nẵng,Basic,2018-06-16,true
+43998762,DAFD95969,Đặng Bảo Giang,35,Female,Hà Nội,Standard,2021-05-03,true
+44290619,VTFD32436,Đặng Công Cường,32,Male,Hải Phòng,Standard,2021-08-16,true
+6447342,QNFD64841,Nguyễn Thành Tuấn,54,Male,TP. Hồ Chí Minh,Basic,2020-09-22,true
+8703055,VLFD15254,Hoàng Công Bình,70,Male,Hà Nội,Standard,2021-09-17,true
+2006808,BGD017820,Nguyễn Đức Việt,39,Male,TP. Hồ Chí Minh,Basic,2021-11-19,true
+6836647,HNH923072,Nguyễn Kim Oanh,18,Female,Cần Thơ,Standard,2019-08-07,true
+43337145,PTFD17372,Hồ Anh Bảo,18,Male,Lâm Đồng,Basic,2019-02-02,true
+93561221,HUFD42777,Phạm Gia Hải,56,Male,Bình Dương,Basic,2019-02-13,true
+91273795,SGH711647,Dương Phương Nhi,33,Female,TP. Hồ Chí Minh,Basic,2018-07-30,true
+93055386,HNJ079886,Phạm Đức Việt,23,Male,TP. Hồ Chí Minh,Premium,2020-06-14,true
+6587449,BNFD19259,Nguyễn Bảo Châu,28,Female,Lâm Đồng,Basic,2020-03-22,true
+49516766,NNFD12994,Ngô Phương Trang,36,Female,TP. Hồ Chí Minh,Basic,2018-10-27,true
+44037165,SGH611911,Nguyễn Kim My,40,Female,TP. Hồ Chí Minh,Standard,2021-06-14,true
+49885092,HNH885285,Phạm Bảo Dung,36,Female,TP. Hồ Chí Minh,Basic,2019-08-14,true
+8066624,BDFD06691,Phan Kim Chi,43,Female,Hà Nội,Standard,2018-08-16,true
+45364689,HUAAA0577,Trần Bảo Anh,25,Female,Hà Nội,Standard,2021-06-13,true
+96936607,NBFD13122,Phạm Phương Chi,18,Female,Hà Nội,Basic,2020-12-13,true
+98661516,DAFD08536,Lê Thành Huy,31,Male,TP. Hồ Chí Minh,Standard,2022-03-11,true
+1250346,HYD013294,Vũ Ngọc Thu,35,Female,TP. Hồ Chí Minh,Standard,2021-04-06,true
+948813,HNJ035654,Đỗ Anh Toàn,26,Male,Đà Nẵng,Standard,2020-09-07,true
+96770731,SGH521707,Lê Thị Hương,43,Female,TP. Hồ Chí Minh,Premium,2019-02-17,true
+42421709,LAFD36068,Hoàng Kim Hoa,38,Female,Cần Thơ,Basic,2018-03-16,true
+92922840,SGJ072495,Dương Phương Hoa,40,Female,Hà Nội,Basic,2018-09-12,false
+49550170,DNFD92741,Nguyễn Anh Toàn,25,Male,Hà Nội,Standard,2020-10-15,true
+47694473,HYFD16845,Lê Hữu Nam,43,Male,TP. Hồ Chí Minh,Basic,2021-05-18,true
+45354785,GLD019482,Lê Hoàng Toàn,36,Male,TP. Hồ Chí Minh,Basic,2020-05-22,true
+42350720,TGAAA1260,Trần Khánh Mai,24,Female,TP. Hồ Chí Minh,Standard,2019-07-17,true
+43913205,NTFD81902,Bùi Đức An,21,Male,Đồng Nai,Standard,2018-10-20,true
+95012642,SGH633638,Nguyễn Thành Long,39,Male,TP. Hồ Chí Minh,Basic,2020-02-24,true
+47548789,HNH453281,Nguyễn Hoàng Duy,35,Male,Hà Nội,Basic,2020-12-20,true
+41233952,SGH347322,Nguyễn Thu Nga,25,Female,TP. Hồ Chí Minh,Basic,2020-11-26,true
+41014081,VTFD96716,Trần Kim Hạnh,45,Female,TP. Hồ Chí Minh,Basic,2018-09-09,true
+49101168,QAD003798,Nguyễn Phương Quỳnh,33,Female,TP. Hồ Chí Minh,Basic,2019-12-13,true
+41109786,TQFD15604,Đặng Thu Trang,23,Female,Hà Nội,Basic,2020-01-11,true
+48441045,NAFD17603,Hồ Anh An,26,Male,Bình Dương,Standard,2020-01-10,true
+98040682,LDD006836,Trần Gia Toàn,32,Male,Hà Nội,Basic,2022-01-12,true
+47847588,HYFD17496,Nguyễn Phương Phương,20,Female,Hà Nội,Premium,2018-06-01,true
+8784648,TBFD19284,Nguyễn Thu Mai,41,Female,Quảng Ninh,Basic,2020-10-26,true
+44954073,SGD707455,Nguyễn Đức Khoa,40,Male,Hà Nội,Basic,2021-12-23,true
+96839981,HNH442436,Hoàng Quốc Duy,62,Male,Hà Nội,Standard,2021-07-04,true
+2716631,HNH776857,Huỳnh Đức Hải,19,Male,Hà Nội,Premium,2021-09-11,true
+94021926,HNH117911,Nguyễn Thị Phương,19,Female,TP. Hồ Chí Minh,Basic,2021-03-27,true
+49960206,BTFD33107,Nguyễn Kim Vân,21,Female,Hà Nội,Basic,2021-07-08,true
+6564316,HNH515799,Lê Hữu Toàn,32,Male,TP. Hồ Chí Minh,Basic,2018-05-03,true
+41766674,KGFD29351,Nguyễn Thành Vinh,22,Male,Hà Nội,Basic,2022-01-11,true
+49075742,HNH069290,Nguyễn Thành Hoàng,66,Male,TP. Hồ Chí Minh,Basic,2020-08-13,true
+40534697,THFD42602,Lê Hoàng Nam,59,Male,Đồng Nai,Premium,2019-05-24,true
+6737422,LDD000997,Nguyễn Anh Phúc,30,Male,Hà Nội,Basic,2020-08-14,true
+45884860,QNFD82017,Phạm Kim Hằng,33,Female,TP. Hồ Chí Minh,Standard,2019-03-17,true
+97501740,SGH288587,Trần Mỹ Anh,34,Female,Hà Nội,Premium,2018-08-09,true
+90634768,SGH755775,Trần Thị Loan,29,Female,Hà Nội,Basic,2018-04-15,true
+90340166,HNJ129506,Trần Khánh Quỳnh,33,Female,TP. Hồ Chí Minh,Premium,2021-06-05,true
+99242905,HNH856318,Trần Mỹ Linh,45,Female,Hà Nội,Basic,2022-03-27,true
+98450554,BDH043820,Hồ Kim Ngân,48,Female,TP. Hồ Chí Minh,Premium,2020-07-24,true
+48547759,NDD013327,Trần Thu Loan,35,Female,Hà Nội,Standard,2021-06-16,true
+751169,HNH791608,Trần Kim Trâm,27,Female,Hà Nội,Standard,2018-02-04,false
+43092425,GLFD27763,Hồ Thị Oanh,34,Female,Bà Rịa - Vũng Tàu,Standard,2020-08-29,true
+93171612,NAFD38626,Phạm Đức Phúc,52,Male,Cần Thơ,Standard,2021-07-12,true
+4021765,HGFD20560,Nguyễn Thị Nhung,38,Female,Hà Nội,Basic,2021-12-05,true
+2800491,HNH967223,Đỗ Hoàng Đạt,37,Male,Khánh Hòa,Standard,2020-08-23,true
+91626842,VTFD41884,Nguyễn Công Khoa,25,Male,Nghệ An,Basic,2021-09-18,true
+44193227,HNH350525,Võ Minh Oanh,37,Female,TP. Hồ Chí Minh,Basic,2020-09-18,true
+95367672,HNH879809,Trần Quốc Toàn,31,Male,Hà Nội,Standard,2019-03-01,false
+45768029,HNH520945,Trần Ngọc Nhung,24,Female,Hà Nội,Premium,2021-10-17,true
+40567070,SGFD50798,Đỗ Đức Khang,32,Male,Hà Nội,Basic,2018-03-28,true
+98281093,SGJ027308,Nguyễn Công Huy,53,Male,Hải Phòng,Basic,2021-02-25,true
+44293339,HNH497848,Nguyễn Thị Quỳnh,37,Female,TP. Hồ Chí Minh,Basic,2020-12-23,true
+98588275,QNFD13722,Nguyễn Thị Nhi,44,Female,Hà Nội,Premium,2018-11-20,true
+41210506,BDD003927,Nguyễn Quốc Khoa,21,Male,TP. Hồ Chí Minh,Standard,2019-08-08,true
+49103803,NTFD53826,Nguyễn Thu Mai,18,Female,Quảng Ninh,Basic,2018-12-27,true
+45356546,HDFD18593,Nguyễn Minh Vân,50,Female,TP. Hồ Chí Minh,Premium,2018-03-18,true
+49924902,BTFD27265,Hoàng Mỹ Nga,37,Female,Khánh Hòa,Basic,2018-10-02,true
+90831739,HNH034206,Nguyễn Anh Thắng,36,Male,Hà Nội,Basic,2019-06-11,true
+97657004,SLFD11900,Phan Gia Việt,34,Male,Hà Nội,Basic,2020-05-25,true
+48660497,HPFD89159,Nguyễn Anh Khoa,47,Male,Hà Nội,Basic,2019-05-24,true
+42476037,NBFD04202,Huỳnh Thị Hoa,36,Female,Hà Nội,Basic,2021-08-31,true
+4886194,QNFD08732,Nguyễn Gia Thịnh,56,Male,Bình Dương,Standard,2020-10-26,true
+48299084,TIFD29064,Trần Khánh Hằng,25,Female,Nghệ An,Basic,2019-03-25,true
+4370492,HNH021543,Trần Bảo Tâm,52,Female,Bình Dương,Standard,2021-01-29,true
+91913593,SGH914889,Phan Ngọc Ngân,26,Female,Hà Nội,Basic,2020-07-03,false
+45014286,LSFD08961,Ngô Công Bảo,40,Male,TP. Hồ Chí Minh,Premium,2020-11-01,true
+93078406,SGH601746,Đặng Khánh Nga,49,Female,Thừa Thiên Huế,Basic,2018-07-06,true
+9238922,SGJ111473,Lê Anh Sơn,21,Male,Hà Nội,Basic,2018-04-29,true
+91210040,NBFD15746,Nguyễn Hoàng Cường,30,Male,Hà Nội,Standard,2018-04-03,true
+40277890,KGFD16604,Lý Hữu Đạt,47,Male,Bình Dương,Standard,2020-08-24,false
+90019546,VTFD05655,Lê Phương Vân,38,Female,Hà Nội,Premium,2020-02-23,true
+90809958,BDFD56845,Võ Công Duy,40,Male,Lâm Đồng,Basic,2021-08-31,true
+42632433,CMFD09712,Ngô Thị Thu,32,Female,Bà Rịa - Vũng Tàu,Basic,2018-02-16,true
+6552338,HNH614707,Lê Minh Hoàng,31,Male,Quảng Ninh,Standard,2020-08-01,true
+94003523,HND068533,Lê Khánh Thu,43,Female,TP. Hồ Chí Minh,Basic,2018-02-02,true
+44572396,HPFD80267,Võ Văn Hoàng,47,Male,Hà Nội,Standard,2022-02-25,true
+42492529,SGH924498,Trần Minh Việt,39,Male,Hà Nội,Standard,2022-02-07,true
+49980516,HNH061524,Nguyễn Minh Vân,49,Female,Hà Nội,Basic,2018-10-21,true
+49091438,HNH687072,Bùi Thu Phương,35,Female,Hà Nội,Basic,2021-10-22,false
+45084083,SGH728560,Võ Bảo Trang,31,Female,TP. Hồ Chí Minh,Basic,2020-12-10,true
+90953110,SGAAE1210,Dương Minh Khang,46,Male,TP. Hồ Chí Minh,Basic,2021-12-20,true
+92552474,HNJ070585,Lê Công Phúc,30,Male,Hà Nội,Basic,2018-10-02,true
+6780752,LDFD41969,Hoàng Minh Bình,41,Male,Hà Nội,Standard,2019-07-04,true
+44022017,QND054039,Hồ Hoàng Trung,24,Male,Khánh Hòa,Basic,2021-10-07,false
+92425049,PTFD09098,Nguyễn Hữu Trung,31,Male,Hà Nội,Basic,2022-03-25,true
+47063435,HNH902553,Nguyễn Công Khoa,26,Male,Hà Nội,Basic,2019-08-03,true
+97897642,HUFD29455,Nguyễn Anh Tuấn,45,Male,Quảng Ninh,Basic,2019-10-18,true
+95196775,THFD21167,Nguyễn Thu Anh,22,Female,Cần Thơ,Basic,2019-06-19,true
+95488643,QND001778,Huỳnh Minh Phong,31,Male,Hải Phòng,Standard,2021-02-01,true
+346555,HNH820386,Bùi Kim My,35,Female,TP. Hồ Chí Minh,Standard,2018-12-11,true
+44216556,HNH945873,Vũ Thị Ngân,26,Female,Đồng Nai,Basic,2018-03-11,true
+97275995,SGJ039110,Nguyễn Gia Duy,38,Male,TP. Hồ Chí Minh,Standard,2021-07-15,true
+224028,KTFD10600,Võ Khánh Yến,53,Female,Hải Phòng,Basic,2020-09-16,true
+96733013,HNH458276,Nguyễn Công Trung,27,Male,Hà Nội,Standard,2019-07-17,true
+46724088,HNH689794,Nguyễn Ngọc Yến,34,Female,Hà Nội,Basic,2018-07-17,true
+49313228,HNH274691,Trần Quốc Tùng,60,Male,Hà Nội,Basic,2020-03-23,true
+45030527,HND531342,Ngô Hữu Thắng,49,Male,Cần Thơ,Basic,2021-08-23,true
+40095936,DAFD94167,Nguyễn Thị Tâm,54,Female,Đà Nẵng,Basic,2018-12-17,false
+43763350,STAAA1764,Lý Mỹ Yến,47,Female,TP. Hồ Chí Minh,Premium,2018-03-29,true
+7052453,HDFD28878,Trần Thị Yến,32,Female,Hà Nội,Standard,2018-06-02,true
+98917045,HNH744676,Nguyễn Thanh Nhung,28,Female,Cần Thơ,Standard,2018-10-23,true
+93616838,DAFD89415,Nguyễn Hoàng Hoàng,42,Male,Thừa Thiên Huế,Basic,2021-03-06,true
+46684611,THFD02722,Đặng Hữu Phúc,27,Male,Bà Rịa - Vũng Tàu,Basic,2022-03-07,true
+43825814,PYFD02205,Trần Khánh Thu,47,Female,Bình Dương,Basic,2021-06-11,true
+91449684,TNFD09225,Phạm Thanh Linh,33,Female,Nghệ An,Basic,2021-02-06,true
+6439488,SGH911240,Nguyễn Khánh Hương,35,Female,TP. Hồ Chí Minh,Standard,2019-05-20,true
+49258856,HBFD10341,Trần Phương Dung,32,Female,TP. Hồ Chí Minh,Basic,2018-07-07,true
+99214780,HDFD22049,Nguyễn Hữu Hải,23,Male,Hà Nội,Basic,2020-06-01,true
+91047419,HNAAB5101,Phan Thành Vinh,40,Male,TP. Hồ Chí Minh,Basic,2020-02-28,true
+49957664,TGFD22940,Hoàng Thanh Nhung,41,Female,TP. Hồ Chí Minh,Basic,2020-12-03,true
+42146052,NAFD21215,Lê Quốc Nam,45,Male,Hà Nội,Basic,2019-09-06,true
+44963952,HNH499469,Vũ Anh Tài,38,Male,Hà Nội,Premium,2021-06-16,true
+42087073,STFD16733,Hồ Phương My,41,Female,Hà Nội,Standard,2019-11-17,true
+44603949,SGD500381,Trần Phương Oanh,39,Female,Bà Rịa - Vũng Tàu,Premium,2021-11-24,true
+94469538,TND024399,Phạm Khánh Trang,45,Female,Hà Nội,Basic,2019-05-12,true
+6837998,NTFD95290,Huỳnh Minh Sơn,44,Male,TP. Hồ Chí Minh,Standard,2021-01-22,false
+6575508,SGFD69620,Hồ Quốc Việt,53,Male,TP. Hồ Chí Minh,Standard,2021-11-19,true
+44922428,HNH545351,Nguyễn Minh Hằng,27,Female,Bình Dương,Basic,2019-06-02,false
+94536877,CTFD45656,Lê Công Phúc,21,Male,Hà Nội,Basic,2021-11-17,false
+7821931,HDFD36974,Hồ Mỹ Oanh,41,Female,TP. Hồ Chí Minh,Standard,2021-07-30,true
+49616702,HNH625453,Huỳnh Bảo Thu,33,Female,Bà Rịa - Vũng Tàu,Basic,2019-11-11,true
+99712847,HND413599,Phạm Công Quân,33,Male,Hà Nội,Basic,2021-04-03,true
+7777903,HNJ029029,Nguyễn Phương Anh,29,Female,TP. Hồ Chí Minh,Basic,2020-09-15,false
+49300931,GLFD16503,Bùi Đức Long,25,Male,Hà Nội,Basic,2019-10-01,true
+4855966,HNH663444,Lê Phương Chi,52,Female,TP. Hồ Chí Minh,Standard,2019-09-07,true
+44016124,BDFD23973,Nguyễn Đức Đạt,36,Male,TP. Hồ Chí Minh,Standard,2022-02-25,false
+42055175,SGJ078750,Lê Đức Hải,43,Male,Hải Phòng,Basic,2021-08-04,true
+6452796,PTFD23146,Lê Khánh Mai,44,Female,TP. Hồ Chí Minh,Standard,2020-03-07,true
+6414176,DAH021745,Hồ Mỹ Hà,36,Female,Hà Nội,Basic,2020-01-20,true
+40950809,HNH483788,Phạm Phương Oanh,25,Female,Hà Nội,Standard,2020-03-06,true
+94791690,BGFD25823,Đặng Minh Yến,27,Female,Đà Nẵng,Standard,2021-06-12,true
+2845883,BID020181,Nguyễn Đức Long,43,Male,Đà Nẵng,Standard,2021-11-21,true
+98435181,QND053057,Hoàng Đức Quân,44,Male,Hà Nội,Basic,2018-12-08,true
+41399814,HNH604107,Nguyễn Thành An,49,Male,Bà Rịa - Vũng Tàu,Standard,2020-09-19,true
+42306148,SGH969017,Lê Kim Nga,51,Female,TP. Hồ Chí Minh,Basic,2018-12-09,true
+90599243,DAH020171,Trần Minh Quân,42,Male,Cần Thơ,Standard,2019-08-15,true
+42428061,SGH540141,Nguyễn Quốc Tuấn,47,Male,Đồng Nai,Basic,2021-01-17,true
+96161166,TID001348,Bùi Anh Quân,41,Male,Đồng Nai,Standard,2019-03-24,true
+92277580,NBFD15972,Lê Minh Linh,36,Female,Hà Nội,Premium,2018-06-28,true
+49545573,DAD009038,Hồ Hoàng Toàn,46,Male,Hà Nội,Standard,2019-12-20,true
+8432281,BDD086623,Hồ Thị Nhung,24,Female,Hà Nội,Standard,2019-12-20,true
+3993927,QNFD99495,Trần Minh Nhung,49,Female,Thừa Thiên Huế,Standard,2019-07-02,true
+49153205,HNH554904,Lê Thị Hoa,32,Female,TP. Hồ Chí Minh,Premium,2021-09-05,true
+49121025,LDFD18053,Ngô Thanh Thu,31,Female,Đà Nẵng,Standard,2021-10-16,true
+8407168,NAD003021,Hồ Hữu Minh,40,Male,Cần Thơ,Standard,2020-11-21,true
+5171783,HYFD44317,Phạm Thành Sơn,50,Male,TP. Hồ Chí Minh,Premium,2018-01-06,true
+6532265,HNH882106,Dương Ngọc Trang,20,Female,Hà Nội,Premium,2020-12-30,true
+44701893,HBFD07291,Trần Quốc Khoa,23,Male,Hà Nội,Basic,2021-01-25,true
+6746509,BGFD56633,Nguyễn Anh An,29,Male,Quảng Ninh,Basic,2018-09-12,true
+98425746,HNH287472,Lê Thanh Tâm,43,Female,Khánh Hòa,Premium,2018-09-28,true
+1437797,LSFD15471,Nguyễn Thành Thịnh,30,Male,TP. Hồ Chí Minh,Basic,2021-08-21,true
+92270361,DAFD63637,Nguyễn Bảo Phương,36,Female,Hà Nội,Basic,2018-07-06,true
+93713250,BND012189,Nguyễn Thị Tâm,36,Female,Đồng Nai,Premium,2019-12-05,true
+41534956,HPFD63047,Nguyễn Minh Minh,35,Male,Hà Nội,Premium,2018-07-02,true
+92322538,NBFD19535,Đỗ Thu Phương,31,Female,TP. Hồ Chí Minh,Standard,2021-10-18,true
+99217530,BNFD49311,Lê Phương Thảo,32,Female,Hà Nội,Standard,2019-03-13,true
+6567878,QTFD01060,Nguyễn Đức Tuấn,31,Male,Đà Nẵng,Basic,2018-09-10,false
+94640354,SGH471244,Nguyễn Minh Huy,48,Male,Đà Nẵng,Standard,2021-08-13,true
+45010652,SGH880800,Dương Minh Hạnh,43,Female,Đà Nẵng,Basic,2020-11-26,true
+95206141,BID000793,Hồ Thanh Nga,46,Female,Đà Nẵng,Standard,2020-03-01,false
+90989484,DNFD85004,Trần Thu Loan,44,Female,Hà Nội,Standard,2021-03-10,true
+47691140,DNFD68486,Đỗ Hữu An,44,Male,TP. Hồ Chí Minh,Basic,2021-04-17,true
+41466495,VTH011686,Vũ Công Tuấn,40,Male,Hà Nội,Basic,2020-04-30,true
+45895782,QNFD52346,Nguyễn Minh Chi,58,Female,Bà Rịa - Vũng Tàu,Basic,2019-09-27,true
+49677967,HNH672844,Đỗ Ngọc Hương,48,Female,Hà Nội,Premium,2021-12-01,true
+4239647,BTFD24734,Lê Hữu Nghĩa,29,Male,Cần Thơ,Standard,2021-06-07,true
+49927390,HNH231131,Đặng Thị Hà,30,Female,Nghệ An,Standard,2020-10-13,true
+1113662,DAFD84636,Nguyễn Phương Giang,38,Female,Thừa Thiên Huế,Standard,2022-03-16,true
+93747200,QNFD29351,Trần Mỹ Chi,27,Female,Cần Thơ,Standard,2019-06-23,true
+98904852,TNFD22047,Trần Văn Phong,39,Male,Bình Dương,Premium,2021-03-06,true
+93682511,HTFD00078,Bùi Công An,42,Male,Khánh Hòa,Basic,2018-04-01,true
+44934838,SGH237314,Nguyễn Đức Đạt,18,Male,Cần Thơ,Basic,2018-03-14,true
+6441374,SGFD49811,Bùi Thành Huy,28,Male,Hà Nội,Basic,2018-06-09,true
+94970067,VTD026685,Nguyễn Công Bình,47,Male,TP. Hồ Chí Minh,Standard,2020-04-01,true
+42775344,SGH372757,Nguyễn Phương Hạnh,41,Female,Hà Nội,Basic,2019-08-21,true
+6450238,HND354980,Huỳnh Anh Tuấn,34,Male,Bình Dương,Basic,2019-02-05,false
+41325510,TQFD19438,Hoàng Thành Thắng,22,Male,Khánh Hòa,Premium,2021-11-21,true
+98688434,NTFD86018,Dương Minh Dung,28,Female,Hà Nội,Basic,2019-02-25,false
+90529797,HNJ137873,Nguyễn Thị Yến,34,Female,Thừa Thiên Huế,Standard,2019-04-20,true
+46063022,KGFD27955,Bùi Hữu Sơn,20,Male,Hà Nội,Standard,2018-07-15,true
+97865003,HYFD54435,Nguyễn Thanh Hương,35,Female,Khánh Hòa,Premium,2019-06-19,true
+90914690,HNH632402,Trần Phương My,39,Female,TP. Hồ Chí Minh,Standard,2019-07-11,true
+6450228,SGD427125,Lê Anh Khoa,62,Male,TP. Hồ Chí Minh,Basic,2020-04-12,true
+90013026,HUFD44925,Lê Quốc Vinh,53,Male,Hà Nội,Standard,2018-09-03,true
+43339946,HNH682071,Dương Thành Duy,47,Male,Cần Thơ,Premium,2018-07-06,true
+42306072,QNFD76162,Trần Quốc Việt,47,Male,Hà Nội,Standard,2018-12-23,true
+49000834,SGH398940,Hồ Đức Dũng,38,Male,TP. Hồ Chí Minh,Standard,2018-01-25,true
+94985698,BIFD32416,Lê Thành Thịnh,40,Male,Đà Nẵng,Premium,2021-07-14,true
+42456107,SGH282497,Nguyễn Kim Trang,34,Female,TP. Hồ Chí Minh,Standard,2018-09-21,true
+6576836,THAAA2789,Lê Văn Hải,20,Male,Hà Nội,Basic,2021-03-21,true
+95585122,CTFD35668,Nguyễn Quốc Huy,43,Male,Thừa Thiên Huế,Basic,2020-07-02,true
+6536971,TNFD12859,Trần Anh Nam,31,Male,Hà Nội,Basic,2021-02-01,true
+1023809,HGAAA0368,Nguyễn Mỹ Trang,37,Female,Lâm Đồng,Standard,2018-02-09,true
+856659,SGH437809,Phạm Phương Yến,25,Female,TP. Hồ Chí Minh,Basic,2021-03-04,true
+47059135,HGFD15329,Đỗ Minh Châu,36,Female,Hà Nội,Standard,2020-08-24,false
+6096981,HNH412070,Nguyễn Thanh Quỳnh,34,Female,Quảng Ninh,Basic,2019-05-09,false
+175550,SGH703652,Dương Gia Long,56,Male,TP. Hồ Chí Minh,Standard,2018-12-22,true
+41473201,BTD024045,Huỳnh Thị Tâm,28,Female,TP. Hồ Chí Minh,Premium,2021-12-05,true
+48596874,DNH017388,Phạm Mỹ Hương,47,Female,Hà Nội,Basic,2018-12-26,true
+98980121,HNH015995,Phạm Anh An,42,Male,TP. Hồ Chí Minh,Standard,2019-11-11,false
+97587699,DTFD22242,Trần Thị Anh,32,Female,Đà Nẵng,Premium,2018-10-30,true
+96825005,QND037660,Dương Phương Chi,31,Female,Đà Nẵng,Basic,2020-02-05,true
+46413225,BNFD55323,Bùi Bảo Trang,20,Female,Bà Rịa - Vũng Tàu,Standard,2021-08-02,true
+44456224,DNH014523,Đặng Khánh Trang,38,Female,TP. Hồ Chí Minh,Basic,2020-01-01,true
+3645721,AGFD13343,Bùi Văn Toàn,50,Male,Hà Nội,Premium,2021-03-19,false
+44495800,HPFD99308,Phan Thành Đạt,39,Male,Quảng Ninh,Basic,2021-06-06,true
+98960257,KGFD27910,Trần Đức Thắng,50,Male,Đồng Nai,Standard,2018-07-01,true
+7059294,SGH905076,Nguyễn Quốc Hiếu,32,Male,Bình Dương,Standard,2019-05-27,true
+4053297,SGD761857,Lê Đức Bảo,26,Male,Hà Nội,Basic,2020-04-27,true
+40760536,LDFD21312,Phạm Hoàng Thắng,38,Male,Bình Dương,Basic,2021-11-08,true
+94092953,HNH599395,Nguyễn Hữu Khoa,48,Male,Thừa Thiên Huế,Basic,2018-12-15,true
+6046983,BDH073970,Nguyễn Phương Oanh,49,Female,Hà Nội,Standard,2021-06-10,true
+97136549,HND577281,Nguyễn Hữu Khoa,25,Male,Bà Rịa - Vũng Tàu,Basic,2019-02-25,true
+40206662,HNH580596,Hoàng Minh Quỳnh,35,Female,Hà Nội,Standard,2019-07-31,true
+94932433,SGJ069597,Nguyễn Gia Cường,41,Male,Đồng Nai,Standard,2019-08-27,true
+6543244,HNH543310,Nguyễn Đức Thắng,48,Male,TP. Hồ Chí Minh,Standard,2019-08-21,true
+95112785,SGJ040002,Trần Ngọc Phương,34,Female,Hà Nội,Basic,2021-01-19,true
+41784819,KTFD12043,Nguyễn Quốc Nghĩa,34,Male,Hà Nội,Basic,2020-08-10,true
+41848396,BNFD33943,Võ Thành Tùng,57,Male,Hà Nội,Standard,2021-01-13,true
+91582338,SGH888530,Lê Công Nam,26,Male,Hà Nội,Basic,2021-01-01,true
+5572511,HND683402,Dương Văn Phúc,18,Male,Thừa Thiên Huế,Standard,2021-03-15,true
+6713789,HNH411194,Nguyễn Kim Hà,56,Female,TP. Hồ Chí Minh,Basic,2018-12-09,false
+42529717,VPFD19848,Ngô Đức Việt,33,Male,TP. Hồ Chí Minh,Premium,2021-05-03,false
+44967896,VTD039002,Lê Công Minh,32,Male,Hà Nội,Premium,2021-02-04,true
+6524728,SGH434307,Phạm Bảo Dung,44,Female,TP. Hồ Chí Minh,Standard,2020-04-28,true
+98747532,SGD511573,Nguyễn Ngọc Nhung,41,Female,Thừa Thiên Huế,Premium,2018-07-26,true
+8921426,SGH709191,Huỳnh Khánh Nga,18,Female,TP. Hồ Chí Minh,Basic,2018-03-18,true
+49556812,VTFD73428,Lê Thị Loan,35,Female,Hà Nội,Basic,2019-11-10,true
+43790791,HDFD52831,Hồ Quốc Khang,33,Male,Đồng Nai,Premium,2019-07-29,true
+6576446,HUFD27471,Nguyễn Thu Hương,18,Female,TP. Hồ Chí Minh,Basic,2022-03-04,true
+94773450,DAFD67579,Nguyễn Gia Trung,43,Male,Cần Thơ,Premium,2020-09-19,true
+94027678,QBFD04910,Nguyễn Hữu Khang,30,Male,Khánh Hòa,Premium,2021-12-24,true
+92614854,HND322695,Ngô Minh Việt,36,Male,TP. Hồ Chí Minh,Basic,2018-04-29,false
+43428758,SGH612652,Trần Phương Trâm,20,Female,TP. Hồ Chí Minh,Basic,2020-08-08,true
+93472093,DNFD67011,Nguyễn Kim Nhung,35,Female,Hà Nội,Basic,2021-02-03,false
+46570709,HNH420304,Đặng Ngọc Hương,31,Female,Hà Nội,Premium,2018-02-26,true
+49296852,DNFD06040,Võ Thanh Hoa,40,Female,Hà Nội,Basic,2021-08-27,true
+91958131,BNFD35199,Nguyễn Kim Yến,27,Female,TP. Hồ Chí Minh,Basic,2018-09-28,true
+91273780,BIFD28524,Đặng Quốc Nam,24,Male,Khánh Hòa,Basic,2020-02-11,true
+48983218,DNH067514,Phạm Hoàng Minh,47,Male,Hải Phòng,Standard,2021-04-12,true
+49717314,VTFD02637,Phan Minh Hương,44,Female,TP. Hồ Chí Minh,Basic,2021-11-02,false
+99786008,HNH695999,Dương Minh Hoa,30,Female,TP. Hồ Chí Minh,Basic,2021-09-05,true
+6499115,SGD807402,Hồ Khánh Loan,18,Female,Hà Nội,Basic,2021-09-14,true
+49908526,THFD34992,Trần Quốc Đạt,21,Male,Đà Nẵng,Premium,2020-05-07,true
+41676971,QNFD79071,Đặng Minh Thịnh,46,Male,Đà Nẵng,Basic,2020-12-30,false
+44634971,HNH583829,Trần Đức Việt,41,Male,TP. Hồ Chí Minh,Basic,2021-09-08,true
+44134355,HYFD37975,Đỗ Thu Quỳnh,31,Female,Hải Phòng,Basic,2019-11-19,true
+40017195,DAH011473,Lê Phương Linh,25,Female,TP. Hồ Chí Minh,Basic,2019-06-18,true
+47611341,LDFD13516,Phan Ngọc Nga,30,Female,Hà Nội,Premium,2019-02-03,true
+1816286,SGH899444,Nguyễn Đức Duy,18,Male,Thừa Thiên Huế,Premium,2019-02-15,true
+8013797,HNH674452,Nguyễn Ngọc Nga,63,Female,Đà Nẵng,Basic,2019-11-13,true
+6751733,SGJ012742,Trần Minh Tuấn,30,Male,Bình Dương,Standard,2018-12-12,true
+44236884,HPFD71629,Lê Gia Nam,33,Male,Hà Nội,Basic,2020-09-04,true
+8021965,HNH467080,Nguyễn Thành Tuấn,42,Male,Đà Nẵng,Basic,2020-12-23,true
+44033974,NDFD27293,Nguyễn Hữu Minh,51,Male,Đà Nẵng,Basic,2020-10-27,true
+12706,QAFD07849,Trần Anh Trung,28,Male,Thừa Thiên Huế,Premium,2020-12-01,true
+40264963,NDAAA1705,Trần Thanh Hà,30,Female,TP. Hồ Chí Minh,Basic,2020-04-06,false
+93285019,HYFD31149,Nguyễn Hoàng Phúc,48,Male,Bình Dương,Basic,2018-12-13,true
+90696360,BTD011403,Phan Thị Oanh,48,Female,Hải Phòng,Standard,2018-04-09,true
+3689625,SGH000260,Lê Kim Loan,24,Female,TP. Hồ Chí Minh,Standard,2018-09-11,true
+44213811,BGAAA1702,Võ Hữu Thịnh,32,Male,TP. Hồ Chí Minh,Standard,2020-12-01,true
+40140820,HUFD61440,Nguyễn Mỹ Thảo,40,Female,TP. Hồ Chí Minh,Basic,2021-06-19,true
+220941,TGD020126,Phạm Minh Long,40,Male,Hà Nội,Basic,2021-12-11,true
+98395220,HNH776921,Đặng Kim Lan,52,Female,Thừa Thiên Huế,Standard,2019-04-26,true
+47294378,SGH099030,Nguyễn Công Cường,36,Male,Cần Thơ,Premium,2022-01-21,true
+40261673,HNH260450,Trần Quốc Nghĩa,42,Male,TP. Hồ Chí Minh,Basic,2018-04-13,true
+6459086,BDH022577,Bùi Hữu Dũng,40,Male,TP. Hồ Chí Minh,Basic,2018-04-04,true
+44422085,CBFD04790,Lý Anh Tài,40,Male,Đồng Nai,Basic,2019-07-04,true
+45374855,HND466040,Trần Bảo Tâm,33,Female,Bình Dương,Standard,2020-09-06,true
+91872789,SGH792168,Đặng Văn Vinh,55,Male,Hà Nội,Standard,2018-11-23,true
+6040109,QNH004392,Đỗ Phương Oanh,51,Female,Khánh Hòa,Premium,2018-03-01,true
+43872052,SGD308977,Phạm Kim Dung,32,Female,Hải Phòng,Basic,2020-04-22,true
+6576323,BDFD84639,Bùi Khánh Thảo,37,Female,TP. Hồ Chí Minh,Premium,2021-03-03,true
+41930124,TNFD23695,Đặng Hoàng Dũng,32,Male,Hà Nội,Standard,2020-06-05,true
+9377705,SGH778948,Hoàng Khánh Châu,29,Female,Đà Nẵng,Basic,2018-01-24,true
+99111697,HNH449606,Dương Thu Chi,28,Female,Bà Rịa - Vũng Tàu,Basic,2022-03-19,true
+7297030,QNH008594,Lê Thanh Chi,36,Female,Hà Nội,Standard,2020-07-29,true
+7473742,BGD002055,Trần Hữu Phong,33,Male,Hà Nội,Standard,2022-03-07,true
+5433690,TNFD15002,Phan Hoàng Thắng,32,Male,Thừa Thiên Huế,Standard,2019-09-16,true
+44535235,TIFD18133,Trần Thành Việt,45,Male,Hà Nội,Standard,2018-04-22,true
+95824609,GLD001466,Trần Kim Dung,18,Female,Cần Thơ,Basic,2018-07-19,true
+5445332,LDFD24870,Hồ Minh Nhi,32,Female,Thừa Thiên Huế,Basic,2020-12-05,true
+96861202,NTFD67448,Lê Ngọc Hoa,40,Female,TP. Hồ Chí Minh,Basic,2021-06-05,true
+49357001,SGH641500,Ngô Minh Toàn,45,Male,Quảng Ninh,Standard,2019-11-24,true
+43023030,HYFD52466,Lê Kim Quỳnh,43,Female,Nghệ An,Basic,2021-04-21,true
+41055682,HNH510680,Nguyễn Mỹ Yến,43,Female,Hà Nội,Premium,2020-06-05,true
+41114767,GLFD26136,Bùi Thu Dung,25,Female,Hải Phòng,Standard,2020-03-04,true
+91557763,SGD097168,Lê Khánh Yến,37,Female,Bà Rịa - Vũng Tàu,Premium,2021-11-19,true
+49642658,HYFD19775,Lê Hoàng Toàn,27,Male,Hà Nội,Standard,2022-03-13,true
+48268763,SGH514915,Bùi Công Thắng,41,Male,TP. Hồ Chí Minh,Basic,2019-03-22,true
+4956330,YBFD08836,Vũ Thu Ngân,51,Female,Hải Phòng,Basic,2021-01-16,true
+49389438,NBFD19445,Phạm Hoàng Sơn,32,Male,Thừa Thiên Huế,Standard,2021-09-28,true
+5107748,CBFD04473,Nguyễn Công Dũng,20,Male,Hà Nội,Basic,2018-02-21,true
+98510951,LDFD21873,Hồ Đức Khang,36,Male,Hải Phòng,Basic,2021-10-31,true
+94001968,HNH927122,Ngô Anh Dũng,57,Male,Khánh Hòa,Standard,2021-06-15,true
+3270457,HPFD98280,Hoàng Bảo Hằng,40,Female,TP. Hồ Chí Minh,Standard,2020-11-12,false
+92017715,HNH837400,Hồ Thành Quân,18,Male,TP. Hồ Chí Minh,Basic,2018-04-21,true
+91390345,HNH771276,Dương Kim Trâm,51,Female,Đà Nẵng,Standard,2019-04-07,true
+91154284,SGH766969,Đỗ Thanh Hương,27,Female,TP. Hồ Chí Minh,Standard,2020-07-08,true
+41156062,DAFD01100,Phạm Hữu Minh,23,Male,TP. Hồ Chí Minh,Standard,2018-03-25,true
+3833163,DNH037707,Đặng Đức Bình,42,Male,Quảng Ninh,Standard,2018-11-11,true
+49323465,HNH815277,Ngô Minh Nga,32,Female,Hải Phòng,Standard,2021-03-18,false
+93965857,HPH015064,Hồ Mỹ Hà,35,Female,Hà Nội,Basic,2020-05-01,true
+47659479,SGH938015,Võ Phương Lan,29,Female,Đà Nẵng,Basic,2020-01-09,true
+96525628,NDFD00702,Vũ Thị Dung,62,Female,Hà Nội,Basic,2021-10-01,true
+98449578,HNH581344,Nguyễn Thị Quỳnh,22,Female,TP. Hồ Chí Minh,Basic,2019-10-20,true
+41388196,SGH719129,Phạm Thành Phúc,49,Male,Hà Nội,Basic,2020-11-07,false
+44650140,HPFD61738,Phạm Hữu Dũng,55,Male,Hà Nội,Standard,2018-12-09,true
+43066734,YBFD06067,Nguyễn Bảo Trâm,33,Female,TP. Hồ Chí Minh,Standard,2018-08-01,true
+43015115,TND027474,Lê Ngọc Thảo,43,Female,Hà Nội,Basic,2021-11-06,true
+6564518,QNAAA4005,Hoàng Ngọc Nhung,46,Female,Quảng Ninh,Basic,2019-04-12,true
+49876627,BEFD11023,Trần Văn Minh,37,Male,Cần Thơ,Basic,2021-10-10,true
+42102282,LAFD01166,Dương Hữu Long,37,Male,TP. Hồ Chí Minh,Standard,2020-10-26,true
+49543743,BTFD41310,Đỗ Anh Minh,37,Male,TP. Hồ Chí Minh,Basic,2020-03-20,true
+42879539,HNH738588,Dương Mỹ Hương,34,Female,TP. Hồ Chí Minh,Standard,2021-07-22,false
+45378092,HNH286482,Bùi Phương Anh,40,Female,TP. Hồ Chí Minh,Standard,2021-02-07,true
+49982141,HNH781740,Nguyễn Minh Hạnh,32,Female,Cần Thơ,Standard,2022-03-13,true
+44671730,DAFD73360,Dương Mỹ Giang,42,Female,TP. Hồ Chí Minh,Basic,2018-11-26,true
+98818776,TQFD07584,Nguyễn Mỹ My,50,Female,Hà Nội,Basic,2021-08-13,true
+40414139,HPFD79311,Bùi Hoàng Phong,26,Male,TP. Hồ Chí Minh,Basic,2019-11-09,true
+49791049,NTFD39207,Phạm Anh Khoa,49,Male,Hải Phòng,Standard,2021-06-16,true
+96878417,AGD024391,Hồ Phương Mai,44,Female,TP. Hồ Chí Minh,Standard,2018-12-12,true
+98441072,SGH684077,Nguyễn Phương Vân,36,Female,Hà Nội,Basic,2020-09-09,true
+98299343,QAFD19537,Nguyễn Khánh Chi,40,Female,Hà Nội,Basic,2019-07-29,false
+6717538,LCFD11578,Nguyễn Văn Vinh,31,Male,Đà Nẵng,Standard,2020-11-04,true
+41140116,HPH022752,Nguyễn Thị Nhi,18,Female,Hà Nội,Standard,2019-06-18,true
+2994993,BID016176,Đỗ Hoàng Trung,25,Male,TP. Hồ Chí Minh,Standard,2019-08-19,true
+91350298,HDD019264,Nguyễn Minh Vinh,29,Male,TP. Hồ Chí Minh,Basic,2021-06-11,true
+6580329,NTFD64513,Dương Thu Thảo,19,Female,Hà Nội,Basic,2022-02-08,true
+97706391,HNJ033421,Nguyễn Quốc Long,43,Male,Thừa Thiên Huế,Basic,2019-04-25,true
+1566138,SGH413998,Nguyễn Văn Thắng,38,Male,TP. Hồ Chí Minh,Premium,2019-10-26,true
+41029604,TIFD19129,Bùi Quốc Sơn,26,Male,Hà Nội,Standard,2021-01-19,false
+94714372,NDFD18279,Trần Gia Đạt,31,Male,Hà Nội,Basic,2019-04-02,true
+98078622,SGH436966,Phạm Hoàng An,45,Male,TP. Hồ Chí Minh,Standard,2020-10-24,true
+44386414,HYFD51606,Nguyễn Thành Tài,28,Male,Đồng Nai,Standard,2022-01-09,true
+42551117,TND021472,Nguyễn Anh Thịnh,21,Male,Đà Nẵng,Basic,2020-09-07,true
+49352122,BGFD57810,Huỳnh Đức Duy,38,Male,Hà Nội,Premium,2021-07-13,true
+6041974,HDFD76551,Nguyễn Công Minh,51,Male,Khánh Hòa,Standard,2021-05-12,true
+5937501,HNH432383,Nguyễn Kim Oanh,33,Female,Khánh Hòa,Basic,2020-08-23,true
+43857632,QIFD15617,Hồ Khánh Trâm,27,Female,TP. Hồ Chí Minh,Standard,2019-01-08,false
+98533637,DLD000628,Nguyễn Thanh Loan,27,Female,TP. Hồ Chí Minh,Basic,2020-02-29,true
+49312020,HNH580104,Võ Bảo Trâm,31,Female,Thừa Thiên Huế,Standard,2018-11-03,true
+99887832,HYFD32981,Đỗ Ngọc Chi,32,Female,Hải Phòng,Premium,2020-09-14,true
+3680556,SGH976816,Đỗ Gia Phúc,34,Male,Hà Nội,Basic,2020-05-11,true
+42520771,NAFD23544,Lê Phương Nhung,38,Female,Thừa Thiên Huế,Standard,2022-02-27,true
+49082750,DAFD97643,Trần Anh Tuấn,40,Male,Đà Nẵng,Standard,2019-04-22,true
+1071312,BDH045028,Bùi Văn Sơn,34,Male,TP. Hồ Chí Minh,Basic,2020-12-06,true
+49207286,SGH476048,Trần Bảo Linh,45,Female,TP. Hồ Chí Minh,Premium,2018-08-07,true
+44972952,SGH275667,Trần Gia Tuấn,49,Male,Hà Nội,Standard,2019-02-22,true
+95796382,VTFD50162,Hoàng Anh Huy,19,Male,Hà Nội,Basic,2019-09-21,true
+95842294,HNH009296,Nguyễn Anh Tùng,27,Male,Nghệ An,Basic,2021-12-03,true
+49934614,SGJ093075,Hồ Mỹ Oanh,35,Female,Hà Nội,Standard,2021-11-28,true
+45614715,DNH024241,Phạm Khánh Mai,33,Female,TP. Hồ Chí Minh,Basic,2018-06-30,true
+49554819,HNH715900,Lê Gia Tài,19,Male,Đà Nẵng,Premium,2021-09-05,true
+92862111,QND015721,Lê Thị Hạnh,34,Female,Quảng Ninh,Standard,2021-09-07,true
+94047620,BDFD19199,Phạm Mỹ Tâm,24,Female,Hà Nội,Standard,2019-04-20,false
+95763739,QND040758,Trần Gia Long,25,Male,Hà Nội,Standard,2021-10-03,true
+6769801,HPFD96366,Nguyễn Ngọc Nhi,34,Female,Đà Nẵng,Basic,2019-08-06,true
+91646004,CMFD10935,Nguyễn Anh Đạt,22,Male,Hà Nội,Basic,2020-04-07,true
+93637297,HND318177,Nguyễn Công Khang,55,Male,Nghệ An,Premium,2019-11-28,true
+6061818,DAFD60405,Đặng Kim Loan,30,Female,Hà Nội,Basic,2021-02-27,true
+42338646,LCFD08792,Võ Kim Vân,44,Female,TP. Hồ Chí Minh,Basic,2021-04-16,true
+43003661,DAFD80312,Đặng Minh Tùng,26,Male,Hà Nội,Basic,2019-10-09,true
+46003597,SGH613268,Trần Thanh Hương,21,Female,Hà Nội,Standard,2018-07-10,true
+43974236,DNFD99217,Nguyễn Hoàng Huy,47,Male,Nghệ An,Standard,2019-01-10,false
+3675350,NDFD17699,Nguyễn Minh Trung,41,Male,TP. Hồ Chí Minh,Basic,2019-05-11,true
+7577127,SGJ143451,Nguyễn Hữu Đạt,31,Male,Hải Phòng,Standard,2018-06-10,true
+94201219,HNH602684,Hoàng Thị Uyên,29,Female,Thừa Thiên Huế,Premium,2020-09-14,true
+6583649,NTD029690,Nguyễn Công Huy,43,Male,TP. Hồ Chí Minh,Standard,2020-03-25,true
+3856077,SGJ058318,Phạm Mỹ Châu,23,Female,Bình Dương,Basic,2020-10-26,true
+94563193,HNH476857,Trần Văn An,54,Male,TP. Hồ Chí Minh,Standard,2021-10-12,true
+4664546,HPH032813,Trần Thu Nhi,37,Female,Đà Nẵng,Basic,2019-06-23,true
+3615890,NAFD12364,Đặng Thành Long,48,Male,TP. Hồ Chí Minh,Basic,2020-03-31,true
+2976452,LDFD35392,Nguyễn Ngọc Thảo,41,Female,Khánh Hòa,Basic,2019-07-07,true
+7808854,HNH067554,Phạm Thị Hà,23,Female,Hà Nội,Premium,2020-05-13,true
+5654927,LAFD16427,Bùi Thành Tùng,32,Male,Hà Nội,Basic,2020-09-23,true
+6443712,QND025707,Ngô Quốc Phong,49,Male,TP. Hồ Chí Minh,Standard,2021-07-13,true
+98207995,DNFD31039,Hoàng Quốc Long,27,Male,Hải Phòng,Standard,2018-02-10,true
+6537901,HNJ155402,Hoàng Thu Thu,41,Female,Hà Nội,Standard,2019-08-06,true
+42383972,HDFD14676,Lý Ngọc Loan,32,Female,TP. Hồ Chí Minh,Basic,2021-06-10,true
+360612,SGH026267,Vũ Hoàng Sơn,51,Male,Đồng Nai,Basic,2020-04-08,true
+6450364,NTD017113,Trần Quốc Toàn,27,Male,Thừa Thiên Huế,Standard,2019-07-02,false
+40577739,THFD22825,Phạm Kim Mai,29,Female,TP. Hồ Chí Minh,Basic,2018-12-09,true
+98163855,DLFD28547,Bùi Ngọc Hạnh,32,Female,Quảng Ninh,Basic,2018-12-08,true
+42926766,BNFD25233,Phạm Ngọc Dung,39,Female,Đà Nẵng,Basic,2019-06-22,false
+40184523,HNH497647,Nguyễn Minh Trung,31,Male,Hà Nội,Basic,2019-08-05,true
+8369292,TQFD08134,Trần Anh Nghĩa,38,Male,Quảng Ninh,Standard,2021-01-12,true
+40166412,VTAAA3801,Hoàng Thu Nhung,18,Female,Khánh Hòa,Basic,2021-05-08,true
+92077800,HPH030275,Trần Kim Nhi,41,Female,Bình Dương,Basic,2019-04-11,true
+98454899,HNH876855,Trần Văn An,45,Male,Hà Nội,Basic,2020-12-07,true
+44357650,VPFD19383,Đỗ Kim Hương,18,Female,Bình Dương,Standard,2018-01-19,true
+49331884,NTAAA4037,Hoàng Phương Hạnh,45,Female,TP. Hồ Chí Minh,Standard,2020-04-23,true
+41655215,HNH433287,Nguyễn Minh Chi,28,Female,Đà Nẵng,Standard,2020-05-14,true
+99423864,AGFD12339,Đặng Minh Hương,35,Female,Hà Nội,Premium,2021-08-21,true
+717268,HNH544252,Vũ Anh Tài,18,Male,TP. Hồ Chí Minh,Standard,2020-07-16,true
+44595084,TBAAA1836,Nguyễn Công An,45,Male,TP. Hồ Chí Minh,Basic,2019-01-16,true
+7566960,HNH640161,Nguyễn Anh Hiếu,34,Male,Hà Nội,Standard,2019-12-02,true
+8334219,SGD287769,Đặng Văn Khoa,51,Male,TP. Hồ Chí Minh,Standard,2018-06-14,true
+2567396,SGAAB4801,Nguyễn Quốc Việt,18,Male,Đồng Nai,Basic,2020-02-21,true
+90374168,SGH700026,Đỗ Anh Hoàng,43,Male,Cần Thơ,Basic,2022-02-19,true
+40638132,NBFD10548,Lê Quốc Đạt,36,Male,TP. Hồ Chí Minh,Standard,2019-10-24,true
+49514729,DNFD64402,Nguyễn Minh Nga,33,Female,TP. Hồ Chí Minh,Standard,2021-07-31,false
+91511263,KGFD07788,Lê Thành An,46,Male,Bình Dương,Standard,2018-12-09,true
+7784973,QAD012619,Nguyễn Hoàng Tùng,21,Male,Hà Nội,Basic,2021-11-15,true
+6896880,NAFD21870,Phan Thành Đạt,38,Male,TP. Hồ Chí Minh,Basic,2021-07-04,true
+6506113,HNH911079,Nguyễn Thu Nga,30,Female,Đà Nẵng,Basic,2019-04-22,false
+46760518,HNH831704,Nguyễn Bảo Linh,49,Female,TP. Hồ Chí Minh,Premium,2022-01-23,true
+44884037,QND036491,Trần Công Toàn,39,Male,Hà Nội,Standard,2020-09-30,true
+43536956,TNFD13692,Dương Mỹ Hà,43,Female,Hà Nội,Basic,2018-05-22,true
+9189564,QBD008395,Lê Thị Thu,18,Female,Thừa Thiên Huế,Standard,2021-07-30,true
+93567532,HNJ118297,Trần Ngọc Quỳnh,35,Female,Đồng Nai,Basic,2021-01-08,true
+46670993,LAFD06962,Nguyễn Khánh Hương,28,Female,TP. Hồ Chí Minh,Standard,2019-10-23,true
+44439313,HNH774423,Nguyễn Thị Hạnh,41,Female,Hà Nội,Basic,2018-08-08,true
+44984347,HDFD00756,Võ Kim Ngân,33,Female,Hà Nội,Standard,2021-07-01,true
+4926010,SGH969734,Nguyễn Kim Yến,28,Female,Hà Nội,Standard,2018-06-13,true
+41901595,HNH002300,Lý Bảo Trâm,37,Female,Đà Nẵng,Standard,2020-01-26,true
+91130465,QNFD90154,Nguyễn Thanh Ngân,32,Female,TP. Hồ Chí Minh,Basic,2018-07-18,true
+46121636,HNJ152224,Võ Minh Sơn,49,Male,Hà Nội,Standard,2021-07-04,true
+49948906,HND700401,Võ Kim Tâm,31,Female,Hà Nội,Basic,2021-09-24,true
+46751278,TQFD18937,Phạm Phương Quỳnh,21,Female,Quảng Ninh,Premium,2018-11-20,true
+94667250,HPH010578,Dương Phương Mai,33,Female,Hà Nội,Standard,2021-07-20,true
+40310897,BGFD14319,Nguyễn Bảo Thu,44,Female,Bà Rịa - Vũng Tàu,Basic,2021-01-31,true
+1354954,HNH758084,Trần Khánh Anh,32,Female,TP. Hồ Chí Minh,Premium,2020-11-26,true
+49955023,THFD14720,Nguyễn Phương Anh,47,Female,Hà Nội,Standard,2021-11-13,true
+90424905,LDFD40293,Lê Thành Duy,18,Male,TP. Hồ Chí Minh,Premium,2018-10-11,true
+6858653,SGJ057013,Trần Hữu Sơn,29,Male,TP. Hồ Chí Minh,Basic,2020-03-29,true
+41187626,VTH013113,Lý Hoàng Việt,33,Male,Đà Nẵng,Basic,2018-07-15,true
+40339474,HNJ142865,Nguyễn Thị Yến,24,Female,Hà Nội,Premium,2019-11-16,true
+6570182,HNJ170456,Vũ Hoàng Đạt,53,Male,Đà Nẵng,Standard,2018-01-24,true
+43841693,SGH726786,Trần Mỹ Nhung,28,Female,TP. Hồ Chí Minh,Standard,2018-11-03,false
+6447812,VTD057267,Đỗ Khánh Nhung,51,Female,TP. Hồ Chí Minh,Basic,2020-10-30,true
+41933642,SGH645257,Trần Hữu Phong,36,Male,TP. Hồ Chí Minh,Basic,2021-03-16,true
+48048833,DNFD87522,Đỗ Thu Nga,22,Female,TP. Hồ Chí Minh,Basic,2021-02-19,true
+99051323,NDD024139,Bùi Mỹ Hằng,53,Female,Hà Nội,Premium,2019-05-12,true
+40193371,BEFD12435,Lê Phương Linh,44,Female,Hà Nội,Standard,2019-01-26,true
+989935,DAH020007,Trần Hoàng Việt,28,Male,Quảng Ninh,Basic,2020-06-24,true
+44561576,NDFD35528,Bùi Hữu Dũng,28,Male,TP. Hồ Chí Minh,Premium,2022-02-23,false
+48836125,SGD542771,Ngô Minh Anh,34,Female,Hà Nội,Basic,2019-12-05,true
+45604860,HNH828680,Nguyễn Mỹ Ngân,31,Female,TP. Hồ Chí Minh,Basic,2022-03-17,true
+42388133,CTFD44532,Đặng Văn Minh,47,Male,TP. Hồ Chí Minh,Basic,2021-04-08,true
+49718790,HYFD43508,Trần Thị My,29,Female,Nghệ An,Basic,2021-09-02,true
+97646311,CTFD38876,Võ Phương Uyên,58,Female,Đà Nẵng,Basic,2018-08-09,true
+6584774,NTH000992,Nguyễn Phương Nga,39,Female,Hà Nội,Basic,2021-05-07,true
+93137536,LAFD17377,Đặng Văn Bình,44,Male,Hà Nội,Standard,2019-05-22,true
+46212033,BDFD36875,Trần Minh Hằng,32,Female,TP. Hồ Chí Minh,Basic,2020-10-23,true
+90089950,STFD05869,Ngô Văn Quân,38,Male,Hà Nội,Basic,2019-07-28,true
+96839646,DNFD25837,Võ Khánh Uyên,46,Female,Hải Phòng,Basic,2021-07-05,true
+91405629,HPH006824,Trần Hoàng Khoa,29,Male,TP. Hồ Chí Minh,Standard,2020-07-08,true
+6531876,SGH664998,Trần Mỹ Yến,34,Female,Hà Nội,Premium,2018-10-04,true
+1307186,DNH001545,Huỳnh Thu Lan,18,Female,TP. Hồ Chí Minh,Basic,2018-05-19,true
+91835593,BNFD53474,Đỗ Phương Vân,27,Female,Bà Rịa - Vũng Tàu,Basic,2020-04-27,true
+97155933,LDFD18699,Vũ Minh Giang,42,Female,Bình Dương,Standard,2019-01-20,true
+6757443,VLFD09747,Nguyễn Khánh Hằng,40,Female,Hải Phòng,Basic,2019-04-18,true
+4609674,HNH415221,Phạm Hoàng Phong,32,Male,Hà Nội,Basic,2021-12-29,true
+91696998,HNH868603,Lê Văn Đạt,30,Male,Nghệ An,Basic,2019-07-07,true
+41263306,SGH419826,Nguyễn Hữu Hải,45,Male,Hà Nội,Basic,2020-06-18,true
+98963169,SGH931218,Nguyễn Hoàng Trung,27,Male,Cần Thơ,Basic,2020-02-19,false
+41972879,HPFD46430,Hoàng Mỹ Phương,39,Female,Hà Nội,Standard,2021-12-13,true
+44953057,SGH629319,Phạm Mỹ Loan,23,Female,TP. Hồ Chí Minh,Basic,2022-02-14,true
+41558411,BTD007907,Nguyễn Minh My,50,Female,TP. Hồ Chí Minh,Basic,2020-03-26,true
+99403991,HNH809690,Đặng Mỹ Vân,23,Female,Hà Nội,Standard,2018-10-19,true
+41338699,SGH792614,Nguyễn Hoàng Bảo,25,Male,Hà Nội,Basic,2021-11-26,true
+94382690,PTFD21167,Lý Thanh Vân,33,Female,TP. Hồ Chí Minh,Basic,2020-07-20,true
+42350078,HNJ135656,Nguyễn Ngọc Chi,32,Female,TP. Hồ Chí Minh,Standard,2018-08-22,true
+45168554,HNH750530,Phan Thu Loan,21,Female,Hà Nội,Standard,2021-02-01,false
+45474030,SGH446731,Võ Thu Hà,44,Female,Hà Nội,Basic,2018-10-24,true
+8837330,SLFD06788,Vũ Đức Dũng,52,Male,Bà Rịa - Vũng Tàu,Basic,2018-09-27,true
+43747414,TND003139,Phạm Anh Quân,26,Male,TP. Hồ Chí Minh,Standard,2018-01-12,true
+93606127,NBAAA1312,Phan Hoàng An,28,Male,Thừa Thiên Huế,Basic,2019-05-17,true
+47811583,QAFD12563,Nguyễn Thị Hà,46,Female,TP. Hồ Chí Minh,Basic,2018-10-31,true
+43517562,BEFD07506,Trần Ngọc Châu,39,Female,Hà Nội,Basic,2018-08-12,true
+92527165,SGH362967,Đặng Khánh Nhung,41,Female,Hà Nội,Premium,2021-02-25,true
+90794063,BNFD14269,Trần Gia Việt,47,Male,Cần Thơ,Standard,2018-05-19,true
+9821438,HNFD10594,Nguyễn Quốc Khoa,30,Male,TP. Hồ Chí Minh,Basic,2020-12-15,true
+44944007,SGH485578,Phạm Ngọc Nga,40,Female,Hải Phòng,Premium,2022-01-22,false
+6447394,SGH864801,Phan Thành Huy,22,Male,Quảng Ninh,Standard,2020-12-12,true
+6095792,HNH575761,Phạm Kim Trang,29,Female,Thừa Thiên Huế,Basic,2019-01-04,true
+44696943,HND413651,Nguyễn Văn Nghĩa,41,Male,TP. Hồ Chí Minh,Standard,2021-07-04,true
+97981984,THFD25032,Trần Công Tùng,19,Male,TP. Hồ Chí Minh,Standard,2021-07-29,true
+3014250,CBFD00733,Nguyễn Quốc Khang,18,Male,TP. Hồ Chí Minh,Basic,2020-11-03,true
+41002845,HYFD02070,Nguyễn Thu Hạnh,30,Female,Đồng Nai,Premium,2019-11-08,true
+90795397,CTFD30166,Nguyễn Đức Phong,20,Male,Hà Nội,Basic,2018-11-15,true
+49563245,TND025799,Bùi Văn Việt,19,Male,TP. Hồ Chí Minh,Standard,2020-12-03,true
+97498866,SGH506364,Nguyễn Khánh Quỳnh,43,Female,Hà Nội,Premium,2019-11-11,true
+45317882,SGJ047042,Lê Công Việt,18,Male,Hà Nội,Basic,2018-12-06,true
+2740454,CTFD45506,Đỗ Minh Tâm,34,Female,TP. Hồ Chí Minh,Premium,2019-10-07,true
+1126162,HYFD58816,Trần Thanh Ngân,28,Female,TP. Hồ Chí Minh,Basic,2019-09-12,true
+47422970,DNH070093,Nguyễn Anh Phúc,43,Male,TP. Hồ Chí Minh,Basic,2018-02-21,true
+95299636,SGH939995,Trần Phương Giang,18,Female,Đồng Nai,Premium,2018-07-21,true
+41900824,HNH645688,Bùi Văn Nghĩa,33,Male,TP. Hồ Chí Minh,Premium,2020-03-04,true
+90870493,BDH045574,Nguyễn Phương My,23,Female,TP. Hồ Chí Minh,Standard,2018-04-05,true
+44903905,BGFD28235,Đỗ Quốc Thắng,33,Male,TP. Hồ Chí Minh,Basic,2019-03-06,true
+42456620,HNH787936,Nguyễn Đức Huy,42,Male,TP. Hồ Chí Minh,Standard,2018-08-23,true
+94351321,VTFD31927,Trần Công Khoa,47,Male,TP. Hồ Chí Minh,Basic,2019-07-10,true
+49772031,BIFD07509,Trần Mỹ My,49,Female,TP. Hồ Chí Minh,Basic,2018-04-14,true
+6734361,HNH610409,Nguyễn Hữu Nam,42,Male,Đà Nẵng,Standard,2020-03-13,true
+93203791,HNJ012211,Trần Phương Trâm,49,Female,Cần Thơ,Standard,2019-02-10,true
+49610561,HNJ104721,Đỗ Kim Nhung,53,Female,Hải Phòng,Basic,2018-09-27,true
+6832362,HUFD55364,Đỗ Kim Nga,47,Female,Nghệ An,Basic,2019-04-20,false
+1370517,DNFD41078,Trần Gia Hải,45,Male,Khánh Hòa,Basic,2021-12-03,true
+41473224,HNH074016,Nguyễn Thành Phong,31,Male,Đồng Nai,Basic,2020-08-02,true
+40409356,PTFD10341,Phạm Ngọc Loan,39,Female,Đà Nẵng,Standard,2022-01-02,true
+99147118,HPH016917,Lê Minh Tài,27,Male,Hà Nội,Premium,2019-05-15,true
+92659002,QNFD64824,Ngô Hoàng Nam,27,Male,Hải Phòng,Basic,2020-06-10,true
+99945300,SGH845478,Đặng Khánh Trâm,32,Female,TP. Hồ Chí Minh,Standard,2020-09-23,true
+42242490,VTFD01687,Lê Đức Khang,41,Male,Đồng Nai,Standard,2020-04-11,true
+6589334,GLFD19152,Võ Văn Cường,38,Male,Đồng Nai,Premium,2019-03-22,false
+240969,DTD008231,Nguyễn Thu Quỳnh,27,Female,Đà Nẵng,Basic,2018-11-02,true
+97669963,GLAAA1470,Trần Khánh Trang,39,Female,Hà Nội,Premium,2021-10-23,true
+48824168,BPFD02430,Trần Ngọc Nhung,26,Female,Đồng Nai,Premium,2018-01-17,true
+7735645,SGH281244,Nguyễn Thị Tâm,28,Female,Đồng Nai,Basic,2021-02-20,true
+6741280,HNJ150096,Nguyễn Bảo Tâm,28,Female,Hà Nội,Basic,2021-04-23,true
+42225985,SGH385893,Phạm Thu Hạnh,42,Female,Hà Nội,Premium,2021-02-11,true
+49630510,SGH855547,Dương Đức Duy,38,Male,Cần Thơ,Basic,2018-01-24,true
+41830472,HNH027326,Nguyễn Thu Phương,37,Female,Khánh Hòa,Premium,2020-05-01,true
+265272,NDFD14511,Phan Thu My,18,Female,Hà Nội,Basic,2020-11-09,true
+46441008,SGAAF6149,Phạm Minh Toàn,45,Male,TP. Hồ Chí Minh,Premium,2020-10-24,true
+48654117,DNFD15185,Nguyễn Hoàng Phong,26,Male,Bà Rịa - Vũng Tàu,Basic,2021-12-14,true
+99757217,HND607094,Dương Minh My,47,Female,TP. Hồ Chí Minh,Premium,2020-11-24,true
+96340277,LCFD07162,Bùi Hữu Thịnh,22,Male,Đà Nẵng,Premium,2021-07-21,true
+98424259,SGH540474,Lê Công Bảo,32,Male,Hà Nội,Basic,2020-08-18,true
+2572084,HNH303299,Trần Minh Hà,31,Female,Hà Nội,Standard,2018-03-14,true
+9975335,LAFD34726,Huỳnh Thu Nhung,22,Female,Hải Phòng,Basic,2018-04-16,true
+48392711,HNH316355,Phạm Hữu Duy,53,Male,TP. Hồ Chí Minh,Standard,2020-11-01,true
+4372844,SGH747529,Bùi Hữu Tài,45,Male,Quảng Ninh,Standard,2018-12-24,true
+92335102,BDAAA1758,Nguyễn Quốc Tùng,37,Male,Hà Nội,Basic,2021-12-06,false
+44666317,VTFD77047,Phan Thu Trâm,43,Female,Cần Thơ,Basic,2020-10-12,true
+91809590,LDD015626,Bùi Thu Hạnh,35,Female,Đà Nẵng,Standard,2021-03-29,true
+41246639,HNH577391,Lê Anh Khang,26,Male,Cần Thơ,Standard,2020-09-02,true
+48242334,SGH814673,Đặng Gia Phong,50,Male,TP. Hồ Chí Minh,Premium,2019-06-22,true
+95645178,QID007395,Phạm Thị Dung,54,Female,Đà Nẵng,Premium,2020-12-24,true
+6818147,DNH021959,Dương Minh Lan,35,Female,Hải Phòng,Basic,2019-07-08,true
+99195578,BNFD48280,Bùi Khánh Thu,41,Female,Hà Nội,Standard,2019-02-04,false
+98833543,HYFD50147,Nguyễn Văn Việt,41,Male,TP. Hồ Chí Minh,Basic,2018-05-20,true
+49351991,HNH913888,Nguyễn Văn An,36,Male,TP. Hồ Chí Minh,Premium,2021-06-22,true
+90413984,SGD352267,Phan Ngọc Tâm,49,Female,Hà Nội,Standard,2018-09-03,true
+94602469,HNH643713,Nguyễn Ngọc Tâm,44,Female,TP. Hồ Chí Minh,Basic,2019-01-13,false
+42335421,SGH549015,Trần Bảo Tâm,37,Female,TP. Hồ Chí Minh,Basic,2021-09-29,true
+44393636,HUFD21963,Trần Văn Huy,26,Male,TP. Hồ Chí Minh,Basic,2019-06-27,false
+985322,SGH912633,Lê Đức Thắng,47,Male,Hà Nội,Standard,2020-10-04,true
+42473721,HNH256091,Trần Hữu Bình,45,Male,TP. Hồ Chí Minh,Standard,2018-05-30,true
+96497540,LAFD16739,Phạm Đức Thắng,39,Male,Hà Nội,Basic,2021-08-04,true
+96988057,HNH662528,Nguyễn Công Toàn,36,Male,Hà Nội,Basic,2020-10-01,true
+42743711,HDFD58391,Nguyễn Mỹ Hằng,23,Female,Bình Dương,Basic,2018-01-07,true
+99071332,HNJ161148,Trần Minh Loan,47,Female,Đà Nẵng,Premium,2018-04-24,true
+49398784,NAFD16036,Trần Ngọc Trâm,37,Female,TP. Hồ Chí Minh,Standard,2020-07-30,false
+1949203,DAFD17860,Trần Bảo Vân,27,Female,Đà Nẵng,Basic,2018-08-07,true
+42793837,HNFD69475,Bùi Thanh Giang,42,Female,Đà Nẵng,Basic,2018-03-15,true
+94222895,HNJ143607,Trần Kim Nhi,52,Female,Bà Rịa - Vũng Tàu,Basic,2020-07-09,true
+47365474,QNFD90732,Bùi Văn Minh,40,Male,Hà Nội,Premium,2018-08-31,true
+95722264,HNJ015811,Bùi Khánh Hằng,52,Female,TP. Hồ Chí Minh,Basic,2018-05-28,true
+49393814,QNH002789,Phan Văn Hoàng,35,Male,Đà Nẵng,Premium,2021-12-07,true
+96587846,HNH623090,Phan Đức Việt,34,Male,TP. Hồ Chí Minh,Standard,2021-04-25,true
+91899734,SGJ007659,Phan Thanh Chi,18,Female,Lâm Đồng,Standard,2019-02-20,true
+98516652,HNH619503,Huỳnh Mỹ Giang,45,Female,Đồng Nai,Standard,2019-10-21,true
+94186879,BDFD93618,Trần Ngọc Dung,43,Female,Hải Phòng,Standard,2019-07-15,true
+96987508,SGH688009,Nguyễn Thu Dung,45,Female,Đà Nẵng,Standard,2021-07-18,true
+44639701,HPFD36371,Nguyễn Văn Hải,32,Male,TP. Hồ Chí Minh,Standard,2018-07-02,true
+45010275,HNH485193,Nguyễn Minh Duy,22,Male,TP. Hồ Chí Minh,Basic,2021-08-03,true
+42412769,AGFD49260,Đặng Văn Tài,33,Male,TP. Hồ Chí Minh,Standard,2019-01-04,true
+95938697,QNFD64826,Hoàng Minh Hiếu,21,Male,Lâm Đồng,Premium,2018-08-29,true
+93054029,SGH875512,Hoàng Mỹ Hằng,38,Female,TP. Hồ Chí Minh,Basic,2020-08-08,true
+41362974,TVFD09883,Phạm Kim Hà,20,Female,Hải Phòng,Basic,2018-11-24,true
+49130300,THFD14518,Lê Quốc Khoa,42,Male,TP. Hồ Chí Minh,Standard,2021-06-17,false
+98741227,BGFD43541,Hồ Văn Phong,19,Male,TP. Hồ Chí Minh,Premium,2020-11-20,true
+2529174,SGH238795,Trần Bảo Hạnh,32,Female,Bình Dương,Basic,2022-03-11,true
+98373232,THFD17229,Dương Thanh Loan,27,Female,TP. Hồ Chí Minh,Standard,2019-03-28,true
+5323159,NDFD09509,Nguyễn Hoàng Nghĩa,31,Male,Cần Thơ,Standard,2018-12-31,false
+44086308,HNH567903,Nguyễn Văn Toàn,40,Male,TP. Hồ Chí Minh,Basic,2021-03-10,true
+43357731,TQFD19598,Nguyễn Thành Hoàng,21,Male,Đà Nẵng,Standard,2019-08-28,true
+97147058,VTFD47645,Dương Thanh Chi,24,Female,Khánh Hòa,Basic,2020-04-23,false
+49967426,HND511669,Ngô Kim Hoa,34,Female,TP. Hồ Chí Minh,Basic,2018-01-30,true
+4807649,SGH250275,Huỳnh Thu Yến,18,Female,Thừa Thiên Huế,Basic,2021-03-20,true
+46315826,VTFD63689,Bùi Mỹ Châu,24,Female,Bình Dương,Standard,2020-05-21,true
+97251356,HNH948679,Hoàng Văn Toàn,34,Male,Hà Nội,Basic,2022-02-07,true
+96308247,HNAAE7199,Nguyễn Văn Phong,30,Male,Khánh Hòa,Standard,2021-10-02,true
+98710029,SGH530007,Đỗ Đức Vinh,52,Male,Hà Nội,Standard,2021-12-11,true
+44188505,HDFD11060,Vũ Văn Vinh,57,Male,Hà Nội,Basic,2021-07-08,true
+44102218,SGH397652,Phan Công Sơn,46,Male,Bình Dương,Basic,2019-03-01,false
+1911377,HNH264425,Nguyễn Mỹ Yến,34,Female,Hà Nội,Basic,2021-10-13,true
+91589385,SGH815731,Vũ Công Toàn,39,Male,Hà Nội,Standard,2018-05-18,true
+43128847,TIFD14059,Hoàng Hữu Thắng,35,Male,Khánh Hòa,Standard,2020-09-06,true
+49289721,SLFD15622,Trần Phương Vân,18,Female,Hà Nội,Basic,2019-07-02,true
+47213515,TNFD36571,Lê Anh Phúc,42,Male,Hà Nội,Standard,2020-12-14,false
+45381823,SGH694399,Trần Hữu Hiếu,25,Male,TP. Hồ Chí Minh,Basic,2020-07-26,true
+9852565,SGH838334,Nguyễn Ngọc Hà,41,Female,TP. Hồ Chí Minh,Basic,2019-07-20,false
+40213597,DLFD29848,Lê Công Đạt,40,Male,Hà Nội,Basic,2018-09-28,true
+95376385,SGH460092,Nguyễn Hữu An,43,Male,Hà Nội,Standard,2019-04-21,true
+45393928,CTFD19693,Phạm Khánh Quỳnh,25,Female,Hà Nội,Standard,2021-11-28,true
+48137456,SGH452605,Lý Minh Hà,38,Female,TP. Hồ Chí Minh,Standard,2019-06-17,true
+91007077,SGH604347,Nguyễn Hoàng Đạt,46,Male,Cần Thơ,Basic,2018-11-26,false
+6452611,BEFD23572,Đặng Thu Hà,62,Female,Hà Nội,Basic,2019-05-03,true
+49302643,HNH704355,Đặng Văn Thịnh,59,Male,Bà Rịa - Vũng Tàu,Basic,2019-10-12,true
+92244891,VPFD23400,Hoàng Minh Dung,25,Female,TP. Hồ Chí Minh,Basic,2018-02-21,true
+97918126,HYFD45871,Bùi Công Phúc,43,Male,Đà Nẵng,Basic,2019-11-10,false
+6564260,BDH079239,Đỗ Khánh Quỳnh,41,Female,Quảng Ninh,Basic,2018-10-29,true
+47322946,SGAAB1921,Nguyễn Đức Thịnh,19,Male,TP. Hồ Chí Minh,Basic,2021-02-02,true
+2042669,HNJ050676,Trần Hữu Khoa,30,Male,Hà Nội,Standard,2018-04-23,true
+41555226,TBFD25961,Nguyễn Công Vinh,31,Male,Hải Phòng,Premium,2020-07-01,false
+9893605,DLD015741,Phạm Thành Tài,32,Male,Hải Phòng,Basic,2021-05-24,true
+44892176,CBD001217,Lê Thành An,36,Male,Hà Nội,Basic,2019-08-06,true
+42774221,HNH618901,Nguyễn Kim Thảo,39,Female,Bình Dương,Premium,2020-05-01,true
+7640422,HNH800706,Nguyễn Khánh Oanh,27,Female,TP. Hồ Chí Minh,Basic,2018-06-26,false
+44980368,THFD28219,Trần Ngọc Yến,36,Female,Hà Nội,Premium,2021-04-24,true
+2509892,HPH032896,Đặng Khánh Thu,31,Female,TP. Hồ Chí Minh,Standard,2018-10-08,true
+41372214,GLD012471,Ngô Quốc Việt,31,Male,Hà Nội,Basic,2021-04-13,true
+8442764,HDFD64642,Vũ Anh Dũng,49,Male,Hải Phòng,Basic,2021-09-01,true
+49676340,DLFD00436,Vũ Thanh Anh,37,Female,Bà Rịa - Vũng Tàu,Standard,2018-09-02,true
+47924663,VPFD13593,Lê Quốc Thắng,23,Male,Hà Nội,Standard,2021-11-05,true
+93977623,QAFD04053,Huỳnh Văn Vinh,38,Male,Hà Nội,Premium,2019-06-16,true
+9590704,HNJ056091,Trần Thành Nam,39,Male,Quảng Ninh,Basic,2021-07-27,true
+46648955,PTFD08701,Nguyễn Mỹ Hạnh,38,Female,Cần Thơ,Standard,2021-07-10,true
+49694164,NDFD33407,Võ Minh Hoa,40,Female,Hải Phòng,Basic,2021-11-04,true
+8907013,HNH469312,Nguyễn Văn Duy,32,Male,Hà Nội,Premium,2020-11-27,true
+6455286,DNH059658,Phạm Minh Việt,55,Male,Bình Dương,Standard,2019-01-21,true
+41561618,HNH335751,Dương Mỹ Tâm,30,Female,Hà Nội,Premium,2021-02-02,true
+49157528,NAFD08649,Nguyễn Anh Long,18,Male,Hải Phòng,Basic,2019-10-01,true
+99780854,VTFD87503,Phạm Phương Hà,30,Female,TP. Hồ Chí Minh,Basic,2021-12-24,true
+7487250,HNH619058,Trần Thu Hạnh,53,Female,Lâm Đồng,Basic,2018-09-24,true
+43010381,THFD24097,Nguyễn Anh Tuấn,41,Male,Bình Dương,Standard,2020-06-02,true
+44767123,HNH869449,Trần Văn Cường,37,Male,Hải Phòng,Standard,2019-09-10,true
+2749811,VTFD75091,Nguyễn Khánh Vân,40,Female,TP. Hồ Chí Minh,Standard,2019-02-14,false
+93323191,DAFD69815,Trần Phương Hà,45,Female,Bình Dương,Standard,2020-10-22,true
+49690007,LDFD11462,Ngô Hoàng Tuấn,19,Male,Bà Rịa - Vũng Tàu,Basic,2018-01-29,true
+1057139,BNFD56716,Bùi Hữu Đạt,33,Male,Quảng Ninh,Premium,2019-03-15,true
+6502672,DND062663,Nguyễn Kim Quỳnh,40,Female,Hà Nội,Basic,2018-08-08,true
+96813614,TIFD01911,Trần Hữu Nghĩa,45,Male,Hà Nội,Basic,2018-08-14,true
+6573333,HND352634,Bùi Văn Cường,25,Male,Hà Nội,Standard,2019-11-03,true
+92500627,SGH805896,Nguyễn Mỹ Mai,36,Female,Lâm Đồng,Basic,2019-08-19,true
+93673897,STFD15049,Hồ Kim Quỳnh,53,Female,Hà Nội,Basic,2020-01-23,true
+94371170,SGH792899,Nguyễn Ngọc Giang,70,Female,Hà Nội,Standard,2020-03-19,true
+94235216,HPFD46014,Nguyễn Ngọc Linh,28,Female,Lâm Đồng,Basic,2019-02-12,true
+91924365,VTFD76780,Trần Khánh Nhung,49,Female,Cần Thơ,Standard,2019-07-14,false
+43274458,QNFD24670,Võ Hoàng Minh,30,Male,Hà Nội,Basic,2020-09-19,true
+48637687,HNJ055690,Nguyễn Văn Dũng,36,Male,TP. Hồ Chí Minh,Basic,2022-02-20,true
+49645508,CBFD00400,Lê Khánh Quỳnh,45,Female,TP. Hồ Chí Minh,Basic,2019-11-01,true
+40229786,VTD025468,Hồ Kim Hạnh,49,Female,Hải Phòng,Basic,2019-08-25,true
+91725875,HPFD27630,Dương Công Quân,39,Male,Hà Nội,Premium,2018-02-06,true
+47287687,BDFD21468,Lê Anh Nghĩa,35,Male,TP. Hồ Chí Minh,Standard,2018-03-15,true
+90472677,HNH410334,Đặng Đức Phong,48,Male,Hà Nội,Basic,2020-06-01,true
+46658770,PYFD05773,Võ Mỹ Nhung,49,Female,Hà Nội,Premium,2020-08-20,true
+98058786,DAH007924,Phạm Hoàng Minh,28,Male,TP. Hồ Chí Minh,Basic,2021-06-17,true
+41763777,LAFD00782,Trần Thành Tùng,19,Male,Đà Nẵng,Standard,2022-02-28,true
+93684995,HNJ068268,Lê Thành Long,26,Male,TP. Hồ Chí Minh,Standard,2020-04-23,true
+99802154,SGH782534,Nguyễn Minh Dung,49,Female,TP. Hồ Chí Minh,Standard,2019-11-23,true
+46136601,THFD35231,Lê Khánh Ngân,34,Female,Đà Nẵng,Premium,2020-05-12,true
+6449427,SGH779318,Huỳnh Hữu Tùng,53,Male,TP. Hồ Chí Minh,Standard,2020-09-27,true
+46479500,HNH388349,Đỗ Thành Hải,27,Male,TP. Hồ Chí Minh,Standard,2021-06-13,false
+91808413,SGB200372,Dương Công Hiếu,64,Male,TP. Hồ Chí Minh,Basic,2019-08-12,true
+49369104,HNJ141671,Phan Ngọc Tâm,44,Female,TP. Hồ Chí Minh,Standard,2021-03-30,true
+47138846,SGH545929,Hồ Hữu Thắng,42,Male,Hà Nội,Basic,2019-09-11,true
+49322519,HNJ085760,Lê Gia Huy,20,Male,Hà Nội,Premium,2021-07-03,true
+92887676,DAFD29656,Nguyễn Hoàng Phong,34,Male,Hải Phòng,Standard,2019-03-13,false
+45964080,SGH795817,Vũ Công Tùng,50,Male,Quảng Ninh,Standard,2021-06-12,true
+6755830,HND712760,Lê Đức Hoàng,18,Male,Cần Thơ,Standard,2018-11-05,true
+41827730,LDFD30614,Dương Hữu Thắng,41,Male,TP. Hồ Chí Minh,Basic,2019-02-21,true
+43076463,BDH017246,Nguyễn Hữu Duy,29,Male,TP. Hồ Chí Minh,Standard,2019-01-29,true
+49524487,SGH384325,Lê Gia Thắng,39,Male,TP. Hồ Chí Minh,Standard,2018-03-17,true
+917491,QNFD45793,Vũ Thị Thảo,44,Female,Bình Dương,Basic,2020-09-22,false
+49085442,HNH807003,Trần Hữu Bảo,49,Male,Thừa Thiên Huế,Basic,2020-04-13,true
+92149022,SGH286405,Nguyễn Ngọc Nhung,26,Female,Hà Nội,Basic,2022-02-13,true
+94567211,HND053047,Đỗ Mỹ Hoa,42,Female,TP. Hồ Chí Minh,Standard,2020-10-13,true
+99898708,SGH612790,Lê Thanh Yến,31,Female,TP. Hồ Chí Minh,Basic,2020-05-16,true
+42682163,BLFD11094,Lê Quốc Vinh,49,Male,Hải Phòng,Basic,2021-04-22,true
+90231588,SGH520190,Nguyễn Quốc Bảo,41,Male,Hà Nội,Standard,2018-10-24,true
+7147588,LCFD22355,Lý Hoàng Bình,22,Male,Hải Phòng,Standard,2022-02-23,true
+46156470,SGJ026557,Trần Phương Vân,18,Female,TP. Hồ Chí Minh,Premium,2021-11-04,true
+49349200,HNH662909,Lê Quốc Khang,53,Male,TP. Hồ Chí Minh,Premium,2018-07-04,true
+664163,SGH625011,Trần Gia Tùng,29,Male,TP. Hồ Chí Minh,Basic,2018-03-11,true
+97645760,HPFD97870,Bùi Gia Đạt,31,Male,Đồng Nai,Standard,2019-11-13,true
+1016899,DAFD76761,Trần Gia Tài,18,Male,Đồng Nai,Standard,2022-02-02,true
+4626192,DND041924,Nguyễn Đức Thắng,38,Male,Hà Nội,Standard,2020-06-27,true
+45681040,BGFD24687,Nguyễn Minh Phúc,30,Male,Bà Rịa - Vũng Tàu,Standard,2022-01-01,true
+43732078,BEFD13345,Võ Bảo Trang,18,Female,TP. Hồ Chí Minh,Basic,2019-10-17,true
+49631796,HNH676057,Trần Minh Cường,43,Male,Hà Nội,Basic,2020-04-28,true
+95876397,NBFD23163,Huỳnh Thanh Anh,50,Female,Đà Nẵng,Premium,2018-02-17,false
+7601743,DAFD74249,Đặng Đức Bình,29,Male,Đà Nẵng,Standard,2020-04-01,true
+8923961,CTFD19934,Nguyễn Khánh Dung,34,Female,Quảng Ninh,Basic,2018-01-29,true
+91429426,HNFD11232,Đặng Minh Hiếu,24,Male,TP. Hồ Chí Minh,Basic,2019-06-30,true
+46981466,PYFD11513,Phan Thanh Trâm,35,Female,TP. Hồ Chí Minh,Standard,2019-08-03,true
+5000555,DLFD24350,Nguyễn Khánh My,29,Female,Hà Nội,Standard,2019-05-24,true
+49771490,HPD036454,Nguyễn Thành Toàn,29,Male,Hải Phòng,Standard,2020-03-25,true
+49777369,KTFD10102,Nguyễn Văn Khoa,20,Male,Hà Nội,Basic,2019-04-26,true
+92091265,HNJ082930,Hồ Khánh Tâm,36,Female,Hà Nội,Basic,2022-03-13,false
+43855661,SGH768928,Nguyễn Mỹ Châu,35,Female,TP. Hồ Chí Minh,Basic,2021-04-03,true
+6455064,THFD04799,Lê Đức Cường,33,Male,TP. Hồ Chí Minh,Basic,2019-10-12,false
+5456068,SGH959840,Ngô Quốc Trung,25,Male,Quảng Ninh,Basic,2020-01-09,true
+96246084,QAFD08895,Đỗ Minh Ngân,30,Female,Cần Thơ,Basic,2019-10-04,false
+99842234,HTFD16208,Võ Kim Châu,39,Female,TP. Hồ Chí Minh,Basic,2019-01-22,true
+96338408,SGD332474,Đặng Anh Nam,61,Male,TP. Hồ Chí Minh,Basic,2018-08-26,true
+94207743,THD034943,Phạm Hữu Vinh,35,Male,Khánh Hòa,Basic,2022-01-14,true
+42609890,TBD011581,Nguyễn Thu Thảo,42,Female,Hải Phòng,Basic,2020-11-07,false
+91554643,DNH002428,Đỗ Hoàng Hải,23,Male,Quảng Ninh,Basic,2020-05-02,true
+40730098,HPH030013,Trần Văn Khang,42,Male,Hà Nội,Premium,2021-10-27,true
+45557938,SGH665945,Nguyễn Hữu Nghĩa,35,Male,Hải Phòng,Basic,2021-12-20,false
+6476129,CTFD34079,Nguyễn Phương Châu,27,Female,Nghệ An,Premium,2021-09-05,false
+91712888,NBFD09070,Nguyễn Thanh Uyên,28,Female,Bình Dương,Basic,2018-04-10,true
+90750437,SGH344345,Hoàng Khánh Loan,30,Female,Bà Rịa - Vũng Tàu,Premium,2018-07-09,true
+90367382,HPFD96931,Nguyễn Bảo Thu,40,Female,TP. Hồ Chí Minh,Standard,2020-04-04,true
+47488322,HNH521459,Phạm Gia Trung,48,Male,Hà Nội,Basic,2019-09-28,true
+41035109,BDH074590,Lê Gia Phong,27,Male,Hà Nội,Basic,2019-07-04,true
+97194074,SGH912390,Phan Thu Mai,33,Female,Hà Nội,Basic,2021-07-15,true
+94647225,HNJ079608,Nguyễn Kim Ngân,37,Female,Đà Nẵng,Basic,2021-07-13,true
+44350697,HNAAC2784,Hồ Anh Khang,53,Male,Hà Nội,Basic,2018-11-01,true
+91998876,HYFD57485,Hoàng Ngọc Yến,34,Female,Hà Nội,Standard,2018-04-03,true
+46519443,KGD007305,Bùi Hoàng Việt,27,Male,Bình Dương,Basic,2019-06-03,true
+44133560,HNFD47332,Hồ Đức Việt,48,Male,TP. Hồ Chí Minh,Basic,2020-03-15,true
+96817278,HNJ038701,Bùi Anh Tuấn,18,Male,Hà Nội,Premium,2021-10-04,true
+43345705,CTFD36436,Nguyễn Hoàng Huy,42,Male,TP. Hồ Chí Minh,Standard,2021-10-11,true
+42215869,SGH874589,Nguyễn Anh Nghĩa,23,Male,Cần Thơ,Standard,2021-11-17,true
+193557,HNJ062892,Phan Phương Tâm,45,Female,Bà Rịa - Vũng Tàu,Standard,2021-10-11,true
+2813349,QBFD04516,Nguyễn Văn Hiếu,43,Male,TP. Hồ Chí Minh,Basic,2018-08-18,true
+44573100,SGH595102,Nguyễn Gia Việt,20,Male,Khánh Hòa,Standard,2021-07-06,true
+5566728,HNJ013827,Nguyễn Kim Mai,54,Female,Cần Thơ,Basic,2018-02-14,true
+90074293,BIFD34166,Lê Hoàng Hoàng,52,Male,TP. Hồ Chí Minh,Standard,2019-02-17,true
+98116996,HPFD49971,Nguyễn Gia Nam,35,Male,Hà Nội,Basic,2020-10-12,true
+95201829,HNH495142,Huỳnh Hoàng Đạt,21,Male,Thừa Thiên Huế,Premium,2021-10-21,true
+40323511,HDFD08242,Nguyễn Gia Sơn,28,Male,Đà Nẵng,Premium,2019-10-09,true
+49936373,DAH001332,Vũ Phương My,33,Female,Hà Nội,Basic,2021-11-29,true
+49433564,LAD009249,Lê Minh Phúc,22,Male,Quảng Ninh,Premium,2019-03-26,true
+99264655,CMAAA0630,Lý Quốc Trung,27,Male,Hà Nội,Basic,2021-12-27,false
+90667500,SGH720465,Trần Kim Trang,30,Female,Cần Thơ,Standard,2018-11-28,true
+7452471,HGFD20505,Phan Anh Dũng,30,Male,Nghệ An,Basic,2020-05-01,true
+43178917,SGH571415,Nguyễn Phương Vân,32,Female,Đồng Nai,Premium,2019-06-19,true
+93634310,SGH553442,Lê Hữu Tài,41,Male,TP. Hồ Chí Minh,Basic,2019-04-10,true
+92850730,SGFD79158,Trần Văn Tuấn,35,Male,Hải Phòng,Standard,2021-02-14,true
+49144808,BDFD89632,Lê Kim Trâm,42,Female,TP. Hồ Chí Minh,Basic,2022-03-28,true
+6417247,BGFD52085,Nguyễn Mỹ Châu,48,Female,Khánh Hòa,Premium,2020-11-04,true
+49302324,VPFD14908,Lê Công Phong,46,Male,Khánh Hòa,Basic,2022-02-09,true
+44555675,HNH838695,Nguyễn Thanh My,36,Female,Đồng Nai,Basic,2020-05-01,true
+42218960,HNH065337,Trần Thành Toàn,35,Male,Hà Nội,Standard,2022-03-26,true
+91466302,DAH018599,Phạm Bảo Trang,44,Female,Quảng Ninh,Premium,2019-04-13,false
+925311,VPFD15856,Võ Thành An,45,Male,TP. Hồ Chí Minh,Basic,2020-06-25,true
+1215029,QNFD59635,Nguyễn Phương Lan,43,Female,TP. Hồ Chí Minh,Standard,2020-04-02,true
+99510401,HDFD84508,Lý Khánh Châu,35,Female,Lâm Đồng,Standard,2021-07-17,true
+94642681,BNFD16246,Lê Bảo Vân,29,Female,Cần Thơ,Basic,2021-10-26,true
+98415215,TNFD25643,Lý Mỹ Oanh,18,Female,Hải Phòng,Basic,2018-10-28,true
+95258534,QNFD00438,Hồ Khánh Phương,29,Female,Bình Dương,Basic,2020-06-24,true
+99243265,HDFD94020,Nguyễn Công Khoa,18,Male,Cần Thơ,Standard,2020-03-09,true
+41329920,SGD221689,Trần Thanh Chi,23,Female,Cần Thơ,Basic,2020-11-13,true
+95579307,HNAAB0641,Huỳnh Minh Hằng,32,Female,Cần Thơ,Premium,2019-09-15,true
+49585153,YBFD03728,Trần Quốc Thắng,34,Male,Hải Phòng,Basic,2020-11-05,true
+44003934,HND644918,Lê Phương Hằng,39,Female,Lâm Đồng,Standard,2022-03-08,false
+42719267,HNH809669,Hoàng Khánh Hằng,31,Female,Đồng Nai,Standard,2019-12-19,true
+96686383,TQFD14591,Bùi Minh Dũng,52,Male,Hà Nội,Basic,2019-11-03,true
+92836939,DNFD57980,Nguyễn Gia Việt,39,Male,Thừa Thiên Huế,Basic,2020-04-23,true
+6500432,VPFD23528,Phạm Gia Sơn,38,Male,Hà Nội,Basic,2021-02-18,true
+49995134,SGFD44496,Lê Anh Toàn,35,Male,TP. Hồ Chí Minh,Standard,2020-09-29,true
+297847,AGFD14459,Đặng Công Vinh,25,Male,TP. Hồ Chí Minh,Basic,2020-12-19,true
+6784974,HNH504721,Hoàng Phương Yến,27,Female,TP. Hồ Chí Minh,Standard,2018-09-01,true
+44660523,DNFD31623,Trần Quốc Long,29,Male,TP. Hồ Chí Minh,Basic,2019-09-14,true
+98068285,DBFD03612,Lê Thị Yến,42,Female,Đồng Nai,Basic,2019-09-17,true
+41690295,QAFD08994,Dương Văn Nam,31,Male,Hà Nội,Standard,2020-09-12,false
+49942622,HNH264863,Phạm Khánh Giang,24,Female,Hà Nội,Basic,2018-10-11,true
+41952298,VTFD45650,Hồ Hoàng Thịnh,36,Male,Hà Nội,Basic,2021-07-01,true
+96551101,DTFD25897,Võ Kim Thảo,23,Female,Hải Phòng,Standard,2019-07-23,true
+49995810,DAFD39319,Hoàng Ngọc Phương,18,Female,TP. Hồ Chí Minh,Premium,2021-02-19,true
+91828208,SGH708263,Huỳnh Mỹ Hạnh,18,Female,TP. Hồ Chí Minh,Premium,2022-03-18,true
+6537923,BDH022023,Hồ Minh Hoàng,40,Male,Đồng Nai,Standard,2021-12-16,true
+6806171,DLD022572,Trần Bảo Nhung,18,Female,Hà Nội,Basic,2018-04-03,true
+8390061,BDFD30929,Lê Minh Chi,37,Female,Bà Rịa - Vũng Tàu,Standard,2018-08-23,true
+46787846,HNJ010725,Đỗ Hữu Duy,52,Male,TP. Hồ Chí Minh,Premium,2019-09-21,true
+94772238,VTAAA3646,Trần Bảo Dung,31,Female,TP. Hồ Chí Minh,Premium,2019-10-18,true
+99463575,VPFD22662,Lý Ngọc Châu,37,Female,TP. Hồ Chí Minh,Standard,2019-02-19,true
+49782350,HNFD84465,Trần Thị Lan,51,Female,Hà Nội,Basic,2020-08-09,true
+90133259,SGD447163,Lý Thị Hoa,52,Female,TP. Hồ Chí Minh,Standard,2021-02-08,true
+97113980,HNH784613,Lê Anh Cường,32,Male,Hà Nội,Standard,2021-07-26,true
+93669454,BDFD41767,Nguyễn Thanh Nhi,50,Female,TP. Hồ Chí Minh,Standard,2020-05-17,false
+99485287,DTFD24459,Vũ Thu Anh,33,Female,Quảng Ninh,Basic,2018-05-04,true
+6446528,HNH418028,Lê Phương Trâm,41,Female,TP. Hồ Chí Minh,Basic,2021-07-18,true
+49602919,BGFD61922,Nguyễn Gia Toàn,57,Male,Đồng Nai,Standard,2018-09-09,false
+97543517,DAH022543,Nguyễn Khánh Ngân,56,Female,Đà Nẵng,Premium,2019-10-14,true
+661539,THD030421,Võ Thành Khoa,18,Male,Hà Nội,Standard,2019-03-08,true
+49837788,HUD020498,Vũ Thị Oanh,38,Female,TP. Hồ Chí Minh,Standard,2020-09-02,true
+99689867,NTH001502,Lê Công Cường,36,Male,Hải Phòng,Standard,2021-08-22,false
+42412456,DAFD61453,Lê Ngọc Linh,41,Female,TP. Hồ Chí Minh,Standard,2020-02-10,true
+94415426,THFD19907,Lê Thành Đạt,27,Male,Hà Nội,Basic,2019-01-31,true
+98444472,BLFD12796,Đặng Thành Hiếu,42,Male,Bình Dương,Basic,2018-07-04,false
+5539132,LSFD09574,Nguyễn Minh Nga,22,Female,Hải Phòng,Basic,2021-12-12,true
+49900095,KGFD17042,Lê Ngọc Uyên,24,Female,Hà Nội,Standard,2019-07-23,true
+44854316,TVFD08083,Huỳnh Thu Chi,31,Female,TP. Hồ Chí Minh,Basic,2021-04-19,true
+94665280,HNJ034804,Nguyễn Mỹ Thảo,42,Female,Lâm Đồng,Standard,2019-07-16,true
+44615804,NTFD27581,Hoàng Anh An,51,Male,Đà Nẵng,Premium,2020-05-24,true
+97821023,SGD756256,Lê Bảo Hoa,31,Female,Hà Nội,Standard,2018-09-07,false
+90882914,DAFD34058,Trần Gia Quân,25,Male,Hà Nội,Basic,2020-07-08,true
+45335959,KTD006146,Hồ Thị Thảo,47,Female,TP. Hồ Chí Minh,Basic,2019-04-08,true
+95112443,NND008726,Vũ Hữu An,34,Male,Hà Nội,Basic,2020-09-09,true
+95550324,HND064843,Ngô Minh Hằng,18,Female,Đồng Nai,Standard,2018-08-09,true
+6504355,SGH338754,Nguyễn Hoàng Tài,41,Male,Bình Dương,Standard,2020-06-17,true
+6027901,BGFD12068,Nguyễn Văn Minh,49,Male,Bình Dương,Basic,2019-10-04,true
+90580687,TBD018704,Phan Gia Cường,25,Male,Hải Phòng,Standard,2018-07-28,true
+44452186,VLFD18525,Nguyễn Hoàng Tuấn,38,Male,Hải Phòng,Basic,2020-04-21,true
+45252076,SGH692530,Lý Khánh Oanh,51,Female,Hà Nội,Premium,2018-07-27,true
+49742907,NTFD80172,Trần Hoàng Hiếu,48,Male,TP. Hồ Chí Minh,Standard,2018-08-10,true
+40484417,HNH659540,Vũ Mỹ Hoa,45,Female,Hà Nội,Standard,2019-12-29,true
+93496981,LAFD24405,Hồ Văn Bình,32,Male,Nghệ An,Standard,2018-09-19,true
+45635781,SGH584438,Đỗ Thu Giang,47,Female,Hà Nội,Basic,2020-08-19,true
+44338696,BDH062454,Huỳnh Đức Bình,18,Male,Khánh Hòa,Basic,2019-05-02,true
+45149390,BIFD35729,Nguyễn Hữu Khoa,35,Male,Hải Phòng,Standard,2019-01-23,false
+47515797,NAD017779,Trần Khánh Nhung,27,Female,TP. Hồ Chí Minh,Basic,2019-11-19,true
+46880683,HPFD67416,Nguyễn Văn Thắng,28,Male,Hải Phòng,Basic,2019-04-02,true
+99522333,HUFD32957,Đỗ Thành Tùng,28,Male,Đồng Nai,Basic,2022-02-24,true
+6579654,SGH877969,Hoàng Hữu Duy,44,Male,Hà Nội,Standard,2019-08-19,false
+40589872,DAFD27267,Nguyễn Minh Hiếu,47,Male,Cần Thơ,Basic,2019-08-05,true
+42055786,NBFD13400,Nguyễn Đức Việt,56,Male,Quảng Ninh,Basic,2019-06-21,true
+42272294,SGJ115450,Hồ Hữu Khoa,33,Male,Bình Dương,Standard,2019-03-07,false
+44260484,HYFD58304,Phan Bảo Vân,44,Female,TP. Hồ Chí Minh,Basic,2021-12-27,false
+49134586,BNFD46246,Nguyễn Mỹ Loan,26,Female,Bà Rịa - Vũng Tàu,Basic,2021-11-23,true
+92769444,BTD018891,Nguyễn Mỹ Hương,47,Female,Hà Nội,Basic,2018-11-01,true
+42305652,HNH775960,Dương Mỹ Nhung,37,Female,Hà Nội,Standard,2020-09-28,true
+9322976,SGH270990,Đỗ Công Long,40,Male,Hà Nội,Basic,2020-10-18,true
+43863297,DNFD62823,Phạm Kim Nga,22,Female,Bình Dương,Standard,2019-07-04,true
+40023488,BND018377,Lê Thanh Loan,28,Female,Hà Nội,Premium,2019-03-24,true
+49442571,DAH019787,Trần Minh Nhi,39,Female,Hà Nội,Basic,2018-06-23,true
+49362429,HNH489168,Phan Thành Nam,39,Male,Hà Nội,Basic,2020-07-12,true
+47313420,SGH428388,Lê Văn Hải,38,Male,Hà Nội,Basic,2020-06-23,true
+658410,SGH501153,Vũ Hữu Tùng,52,Male,Quảng Ninh,Basic,2019-07-21,true
+5046608,SGD101585,Nguyễn Thành Hiếu,32,Male,Đồng Nai,Standard,2021-10-14,true
+49460755,QIFD10890,Nguyễn Mỹ Yến,44,Female,TP. Hồ Chí Minh,Basic,2019-06-19,true
+393163,SGJ113824,Lê Bảo Trâm,36,Female,Hải Phòng,Premium,2021-04-02,false
+43623066,HNH792602,Nguyễn Thanh Thảo,34,Female,TP. Hồ Chí Minh,Basic,2022-03-15,true
+97625246,HNJ140965,Lê Kim Lan,33,Female,Bình Dương,Standard,2018-06-25,true
+49520755,SGFD84049,Hoàng Văn Long,43,Male,Hà Nội,Basic,2018-10-12,false
+49197337,PTFD07127,Hồ Thành Khoa,21,Male,Hà Nội,Standard,2019-04-07,true
+99985278,HNH617830,Nguyễn Hoàng Tùng,44,Male,Quảng Ninh,Basic,2018-03-07,false
+95249055,KTFD10455,Vũ Hoàng Đạt,26,Male,Hà Nội,Premium,2021-05-29,true
+7804603,NNFD10970,Phạm Hữu Khoa,31,Male,Bà Rịa - Vũng Tàu,Standard,2021-03-12,true
+92823799,SGH224403,Võ Công Hải,43,Male,TP. Hồ Chí Minh,Basic,2018-03-07,false
+1756873,HUFD52661,Nguyễn Minh Khang,23,Male,Hà Nội,Basic,2021-09-12,true
+98320284,CTFD35243,Trần Gia Minh,42,Male,Hà Nội,Standard,2018-11-18,true
+99040872,VTFD07309,Nguyễn Thu Uyên,36,Female,Hà Nội,Standard,2019-02-26,true
+95104364,SGJ031454,Huỳnh Quốc Sơn,19,Male,TP. Hồ Chí Minh,Basic,2019-02-20,true
+7452595,DAFD65395,Lê Hoàng Tùng,36,Male,Hà Nội,Premium,2019-05-21,true
+49106282,SGH664578,Huỳnh Văn Trung,31,Male,Hà Nội,Standard,2018-07-06,true
+5665270,SGH637247,Phan Đức Nam,58,Male,TP. Hồ Chí Minh,Standard,2019-05-26,true
+1224895,TNFD43977,Võ Đức Toàn,50,Male,TP. Hồ Chí Minh,Premium,2021-03-10,true
+48164239,QND027081,Hoàng Minh Quỳnh,46,Female,Hải Phòng,Standard,2018-05-17,true
+46067855,SLFD15247,Đỗ Công Dũng,41,Male,Bình Dương,Basic,2020-01-26,true
+94712446,HNAAA4532,Phạm Văn Nghĩa,38,Male,TP. Hồ Chí Minh,Standard,2018-02-24,true
+49202323,HUFD51967,Bùi Gia Vinh,35,Male,TP. Hồ Chí Minh,Premium,2019-02-03,true
+98230934,KGFD33411,Phạm Kim Chi,37,Female,Hà Nội,Basic,2018-06-19,false
+99470127,HND448666,Ngô Quốc Việt,37,Male,TP. Hồ Chí Minh,Basic,2018-11-27,true
+97698002,HPH025287,Nguyễn Văn Thịnh,38,Male,TP. Hồ Chí Minh,Basic,2019-07-14,true
+49512419,HNH870783,Võ Công Hiếu,29,Male,Đồng Nai,Standard,2020-06-24,true
+6572611,KTFD09379,Lê Minh My,18,Female,Đà Nẵng,Basic,2018-04-18,true
+94550575,HPFD53285,Nguyễn Thành Đạt,37,Male,TP. Hồ Chí Minh,Basic,2019-05-04,true
+94176141,HTD005676,Nguyễn Thanh Vân,38,Female,Bình Dương,Standard,2018-07-17,true
+6590056,TBFD12434,Lê Công Dũng,29,Male,Đà Nẵng,Premium,2019-11-01,true
+96496864,CTD011013,Nguyễn Minh Dũng,50,Male,Hà Nội,Basic,2020-01-01,true
+8761731,HNH727054,Nguyễn Anh Hoàng,31,Male,Đà Nẵng,Basic,2018-05-16,false
+99712440,HUFD35096,Đỗ Hoàng Phong,29,Male,Cần Thơ,Standard,2018-07-28,false
+44039008,HNH726902,Trần Ngọc Oanh,53,Female,Hải Phòng,Premium,2019-10-27,true
+6090033,SGH736522,Vũ Thành Vinh,34,Male,Hà Nội,Basic,2021-09-26,true
+44018503,HNH311435,Lê Mỹ Phương,38,Female,Lâm Đồng,Basic,2022-02-28,true
+45191979,HNJ101497,Trần Thanh Thảo,51,Female,Cần Thơ,Standard,2020-05-27,true
+49687968,DNFD90751,Trần Minh Duy,37,Male,Quảng Ninh,Standard,2020-02-09,false
+6042209,SGH883635,Trần Thu Hoa,39,Female,Đà Nẵng,Standard,2019-10-13,true
+2097684,LSD002670,Vũ Minh Thu,38,Female,Hà Nội,Basic,2018-02-18,true
+49193146,BNFD00539,Nguyễn Thanh Oanh,54,Female,Hà Nội,Basic,2020-02-21,true
+47528041,CBFD04400,Phạm Hữu Hiếu,32,Male,TP. Hồ Chí Minh,Basic,2018-04-17,true
+91867335,BTFD25894,Nguyễn Thanh Ngân,31,Female,Hà Nội,Basic,2018-06-10,true
+92230937,CMFD11104,Lê Đức Tài,31,Male,Bà Rịa - Vũng Tàu,Basic,2019-05-25,true
+96420614,HUFD60808,Trần Gia Minh,50,Male,Hà Nội,Basic,2018-12-10,true
+49336020,CTFD13161,Nguyễn Anh An,32,Male,Thừa Thiên Huế,Basic,2020-02-21,true
+93811727,THFD14070,Nguyễn Minh Loan,38,Female,Hà Nội,Basic,2020-08-07,true
+42528279,TGFD23758,Trần Đức Toàn,44,Male,TP. Hồ Chí Minh,Premium,2020-08-19,true
+97837206,HNJ091998,Lê Gia Minh,59,Male,Hà Nội,Basic,2022-03-01,true
+5129138,VTH014944,Lê Thị Yến,25,Female,TP. Hồ Chí Minh,Basic,2018-09-12,true
+41833942,DBFD04129,Bùi Phương Ngân,45,Female,Hà Nội,Standard,2021-12-23,true
+90452051,QNFD17912,Lê Thanh Hằng,56,Female,Đà Nẵng,Standard,2020-09-05,true
+655222,BIFD30858,Trần Khánh My,40,Female,TP. Hồ Chí Minh,Basic,2021-10-26,true
+2020851,SGD232003,Nguyễn Thị Dung,21,Female,Hà Nội,Standard,2018-07-09,false
+49243287,QNFD46564,Nguyễn Gia Hải,18,Male,TP. Hồ Chí Minh,Basic,2020-05-24,false
+820613,QNFD46983,Lê Khánh Hương,18,Female,Cần Thơ,Basic,2022-02-12,true
+6883661,HNH814532,Trần Thu Hoa,48,Female,TP. Hồ Chí Minh,Standard,2022-03-14,true
+91681193,SGH766260,Nguyễn Anh An,51,Male,Hà Nội,Standard,2018-07-18,true
+2024597,DAH001717,Trần Đức Toàn,43,Male,TP. Hồ Chí Minh,Basic,2018-10-03,false
+40699145,HPH010764,Ngô Minh Hải,43,Male,Cần Thơ,Basic,2019-02-16,false
+91043715,HNH957811,Vũ Hoàng Dũng,39,Male,TP. Hồ Chí Minh,Basic,2021-07-27,true
+49617958,SGH737943,Trần Văn Sơn,20,Male,TP. Hồ Chí Minh,Basic,2019-04-26,true
+42000350,THFD41595,Huỳnh Văn Dũng,38,Male,Hà Nội,Basic,2019-03-09,true
+98597397,HUFD05407,Đỗ Minh Yến,26,Female,Hà Nội,Basic,2020-09-22,false
+49977313,STAAA0589,Ngô Thanh Linh,38,Female,Hà Nội,Standard,2021-09-24,false
+42847977,BGFD56983,Hồ Ngọc Anh,44,Female,Đồng Nai,Premium,2020-07-24,true
+298089,HNH577382,Phạm Quốc Toàn,28,Male,Đồng Nai,Basic,2022-03-19,true
+44873519,SGH044832,Phạm Mỹ Mai,48,Female,Nghệ An,Standard,2021-09-14,true
+49084618,HNH726467,Nguyễn Thành Thịnh,66,Male,TP. Hồ Chí Minh,Basic,2020-06-28,true
+47180833,HNH945075,Trần Bảo Yến,58,Female,Thừa Thiên Huế,Standard,2020-09-02,true
+4378630,DAD038425,Nguyễn Công Bảo,34,Male,Bình Dương,Standard,2021-03-17,true
+49933408,QTFD09481,Nguyễn Quốc Việt,68,Male,Hà Nội,Premium,2021-10-10,false
+47166255,NTAAA2429,Hoàng Minh Hoàng,35,Male,TP. Hồ Chí Minh,Premium,2019-03-10,true
+47589781,HMD003312,Đặng Văn Hải,51,Male,TP. Hồ Chí Minh,Basic,2019-10-31,true
+94951118,DNH003660,Nguyễn Thu Yến,25,Female,Đà Nẵng,Basic,2020-12-30,true
+99003880,SGH677750,Nguyễn Hoàng Tuấn,45,Male,Quảng Ninh,Standard,2021-05-15,true
+49084819,NAFD10670,Hồ Mỹ Uyên,40,Female,Bình Dương,Basic,2020-06-13,true
+45367270,HND295305,Nguyễn Thành Trung,53,Male,TP. Hồ Chí Minh,Basic,2021-04-27,true
+9467364,DAFD28851,Huỳnh Thị Hương,29,Female,Đà Nẵng,Basic,2018-05-07,true
+97596827,HNH937999,Đỗ Thành Tùng,41,Male,Hải Phòng,Standard,2021-10-23,true
+49540274,QNFD17120,Dương Anh Khoa,34,Male,Đồng Nai,Basic,2018-10-24,true
+44717282,HNJ063835,Nguyễn Khánh Hương,36,Female,Đồng Nai,Basic,2018-10-26,true
+97677997,DAFD68171,Đặng Hữu Huy,18,Male,Hà Nội,Standard,2021-12-17,true
+40635763,TNFD12162,Lê Văn Tùng,46,Male,Đồng Nai,Premium,2019-11-14,true
+5298631,HNH513376,Dương Thu Uyên,50,Female,Cần Thơ,Basic,2020-09-25,true
+1753153,QNFD99663,Nguyễn Thị Nhi,27,Female,Lâm Đồng,Standard,2020-03-14,true
+94589708,HND370300,Trần Minh Tâm,50,Female,Hải Phòng,Standard,2019-02-04,true
+6576937,VTFD91252,Hồ Hoàng Vinh,46,Male,Hà Nội,Basic,2018-04-21,true
+3112542,HUFD46549,Trần Thu Hạnh,22,Female,Bình Dương,Basic,2019-03-23,true
+48088727,QNFD43892,Dương Hoàng Dũng,41,Male,Hà Nội,Premium,2021-10-21,true
+44128564,TNFD36402,Nguyễn Hữu Long,18,Male,TP. Hồ Chí Minh,Basic,2020-08-28,false
+91283383,SGH405375,Huỳnh Bảo Giang,35,Female,TP. Hồ Chí Minh,Basic,2021-07-08,true
+40187388,SGH321186,Nguyễn Bảo Thu,28,Female,Lâm Đồng,Standard,2021-11-17,true
+95679275,SGH796804,Ngô Gia Huy,30,Male,TP. Hồ Chí Minh,Basic,2021-07-19,true
+9133410,SGH579346,Phạm Thanh Anh,27,Female,Hà Nội,Standard,2021-04-16,true
+258479,QNFD20669,Hồ Khánh Hà,20,Female,Hà Nội,Standard,2020-02-26,true
+94733904,BDH025180,Dương Công Hải,38,Male,Đồng Nai,Basic,2020-04-10,true
+2186192,SGH276787,Hồ Mỹ Nga,22,Female,Cần Thơ,Standard,2018-05-11,true
+44616662,SGH685229,Võ Ngọc Hà,34,Female,Hải Phòng,Basic,2021-05-11,true
+43351177,SGH936641,Nguyễn Đức Sơn,33,Male,TP. Hồ Chí Minh,Standard,2019-02-27,true
+97800726,HNH435433,Trần Thành Quân,32,Male,Hà Nội,Premium,2018-12-18,true
+1793070,BDH045615,Phạm Quốc Thịnh,22,Male,Hải Phòng,Standard,2020-12-29,false
+9042803,GLFD20712,Hoàng Công Hiếu,41,Male,TP. Hồ Chí Minh,Standard,2021-11-09,true
+42297063,HNH475647,Trần Minh Duy,22,Male,TP. Hồ Chí Minh,Standard,2021-05-18,true
+44433726,SGJ037860,Trần Bảo Phương,31,Female,Hà Nội,Basic,2018-12-01,true
+41800414,TNFD10979,Đặng Đức Quân,52,Male,Lâm Đồng,Standard,2019-02-22,true
+547777,HNH704687,Võ Công Tài,44,Male,Hà Nội,Basic,2018-12-02,false
+91886116,HNH876556,Nguyễn Hoàng Hoàng,34,Male,Hải Phòng,Basic,2018-06-08,true
+41529406,HNH942123,Trần Quốc Duy,49,Male,TP. Hồ Chí Minh,Basic,2019-04-08,false
+6877467,AGFD37051,Nguyễn Hữu Hải,35,Male,Đồng Nai,Basic,2020-12-14,true
+43983358,GLFD25709,Dương Minh Nhi,27,Female,Đà Nẵng,Premium,2019-07-10,true
+5003078,DNFD16697,Lê Thu Linh,28,Female,Hà Nội,Premium,2022-02-27,true
+92978572,QNFD66284,Trần Thị Quỳnh,19,Female,Cần Thơ,Standard,2020-11-17,true
+44797621,SGH681977,Trần Thị Yến,29,Female,Bình Dương,Standard,2022-01-25,true
+95154799,HPFD63379,Lê Thành Tùng,28,Male,Hà Nội,Basic,2020-08-17,true
+48811200,BNFD23604,Lý Thanh Hương,53,Female,Hà Nội,Basic,2021-07-25,true
+42576752,DNFD01061,Bùi Minh Cường,18,Male,Hà Nội,Basic,2018-12-05,true
+8893621,THD020067,Hồ Thị Mai,18,Female,Hà Nội,Standard,2021-10-18,false
+8949359,SGH501889,Đặng Ngọc Loan,35,Female,Đà Nẵng,Premium,2018-01-29,true
+94561709,BDH058736,Đặng Mỹ Thảo,37,Female,Nghệ An,Standard,2019-12-08,false
+93635462,CMD000079,Phan Thị Oanh,54,Female,Bà Rịa - Vũng Tàu,Standard,2020-07-07,false
+41534831,THFD22009,Nguyễn Thu Chi,43,Female,Nghệ An,Basic,2020-01-22,true
+95554693,PTFD06729,Nguyễn Thành Đạt,25,Male,TP. Hồ Chí Minh,Standard,2021-10-22,true
+97215400,HNAAA5133,Trần Anh Khang,40,Male,Hà Nội,Basic,2019-06-27,true
+42499437,HNJ112884,Vũ Mỹ Trâm,54,Female,Quảng Ninh,Premium,2018-03-14,true
+46541959,HTFD19355,Nguyễn Hoàng Nghĩa,34,Male,Hà Nội,Standard,2019-11-04,true
+7557200,KTFD10110,Lê Anh Hiếu,41,Male,Hà Nội,Premium,2018-06-23,true

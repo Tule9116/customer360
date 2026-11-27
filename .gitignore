@@ -4,7 +4,10 @@
 .env.*.local
 
 # 2. Dữ liệu — data/ nặng ~130 MB (CSV đầu ra ETL), tạo lại bằng cách chạy etl/
-data/
+#    ngoại lệ: fake_customers.csv là dữ liệu đầu vào tự tạo (~80 KB), không sinh lại được từ ETL
+#    dùng "data/*" thay vì "data/" — Git không cho "!" mở lại file nằm trong thư mục đã bị chặn cả thư mục
+data/*
+!data/fake_customers.csv
 
 # 3. Môi trường cài đặt (tạo lại bằng pip / npm install)
 .venv*
