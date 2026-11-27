@@ -12,7 +12,7 @@ from datetime import datetime, timedelta
 
 from pyspark.sql import DataFrame, SparkSession
 from pyspark.sql import functions as F
-from pyspark.sql.window import Window
+#from pyspark.sql.window import Window
 
 # ─── Config ───────────────────────────────────────────────────────────────────
 BASE_PATH   = os.getenv("LOG_CONTENT_PATH", "/Users/TuLe/Data_Engineer/DE/dataset/extracted_data/Dataset/log_content")
@@ -104,23 +104,24 @@ def add_taste(df: DataFrame) -> DataFrame:
 
 def add_active(df: DataFrame) -> DataFrame:
     """Active = High nếu xem > 4 ngày trong kỳ."""
-    window = Window.partitionBy("Contract")
-    return (
-        df.withColumn("Active", F.when(F.count("Date").over(window) > 4, "High").otherwise("Low"))
-        .drop("Date")
-    )
+    return df.withColumn("Active", F.when(F.col("active_days") > 4, "High").otherwise("Low")).drop("active_days")
+
 
 
 def aggregate_period(df: DataFrame) -> DataFrame:
     cols = ["Truyen_Hinh", "Phim_Truyen", "The_Thao", "Thieu_Nhi", "Giai_Tri"]
     existing = [c for c in cols if c in df.columns]
-    agg_exprs = [F.sum(c).alias(f"Total_{c}") for c in existing]
-    return df.groupBy("Contract").agg(
-        *agg_exprs,
-        F.first("MostWatch").alias("MostWatch"),
-        F.first("Taste").alias("Taste"),
-        F.first("Active").alias("Active"),
+
+    agg = df.groupBy("Contract").agg(
+        *[F.sum(c).alias(c) for c in existing],
+        F.countDistinct("Date").alias("active_days"),
     )
+    agg = add_most_watch(agg)
+    agg = add_taste(agg)
+    agg = add_active(agg)
+    for c in existing:
+        agg = agg.withColumnRenamed(c, f"Total_{c}")
+    return agg
 
 
 # ─── Per-day ETL ─────────────────────────────────────────────────────────────
@@ -132,10 +133,9 @@ def etl_one_day(spark: SparkSession, date_str: str) -> DataFrame:
     df = spark.read.json(path)
     df = category_appname(df)
     df = pivot_by_type(df)
-    df = add_most_watch(df)
-    df = add_taste(df)
+    # df = add_most_watch(df)
+    # df = add_taste(df)
     df = df.withColumn("Date", F.to_date(F.lit(date_str), "yyyyMMdd"))
-    df = add_active(df)
     return df
 
 
@@ -152,7 +152,7 @@ def run_pipeline():
         day_df = etl_one_day(spark, d)
         if day_df is None:
             continue
-        result = day_df if result is None else result.union(day_df)
+        result = day_df if result is None else result.unionByName(day_df,allowMissingColumns=True)
 
     if result is None:
         log.error("No data found for the given date range")
