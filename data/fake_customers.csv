@@ -32,24 +32,24 @@ user_id,contract_id,full_name,age,gender,city,package,joined_date,is_active
 92125089,SGH914935,Ngô Thu Hằng,40,Female,Đà Nẵng,Standard,2018-07-30,true
 94336282,SGH450448,Đỗ Anh Nghĩa,42,Male,Hà Nội,Standard,2022-03-26,true
 99491008,HNH053968,Vũ Khánh Lan,31,Female,Hà Nội,Standard,2021-07-08,true
-6588878,DAAAA1969,Trần Mỹ Chi,47,Female,Hà Nội,Basic,2019-09-28,true
+06588878,DAAAA1969,Trần Mỹ Chi,47,Female,Hà Nội,Basic,2019-09-28,true
 40807855,SGH966763,Vũ Hữu Tài,24,Male,Hà Nội,Standard,2021-05-01,false
-812657,TQFD07292,Hồ Hoàng Thắng,35,Male,Hà Nội,Basic,2019-01-21,true
+0812657,TQFD07292,Hồ Hoàng Thắng,35,Male,Hà Nội,Basic,2019-01-21,true
 49544045,HNH659181,Nguyễn Thành Toàn,29,Male,TP. Hồ Chí Minh,Basic,2018-06-22,true
 2227491,SGH863836,Nguyễn Phương Linh,36,Female,Hà Nội,Standard,2019-08-03,true
 2131223,SGH044856,Vũ Thành Cường,50,Male,TP. Hồ Chí Minh,Standard,2019-11-07,true
 41042660,VTFD81938,Dương Thu Lan,45,Female,Đà Nẵng,Basic,2018-06-16,true
 43998762,DAFD95969,Đặng Bảo Giang,35,Female,Hà Nội,Standard,2021-05-03,true
 44290619,VTFD32436,Đặng Công Cường,32,Male,Hải Phòng,Standard,2021-08-16,true
-6447342,QNFD64841,Nguyễn Thành Tuấn,54,Male,TP. Hồ Chí Minh,Basic,2020-09-22,true
+06447342,QNFD64841,Nguyễn Thành Tuấn,54,Male,TP. Hồ Chí Minh,Basic,2020-09-22,true
 8703055,VLFD15254,Hoàng Công Bình,70,Male,Hà Nội,Standard,2021-09-17,true
 2006808,BGD017820,Nguyễn Đức Việt,39,Male,TP. Hồ Chí Minh,Basic,2021-11-19,true
-6836647,HNH923072,Nguyễn Kim Oanh,18,Female,Cần Thơ,Standard,2019-08-07,true
+06836647,HNH923072,Nguyễn Kim Oanh,18,Female,Cần Thơ,Standard,2019-08-07,true
 43337145,PTFD17372,Hồ Anh Bảo,18,Male,Lâm Đồng,Basic,2019-02-02,true
 93561221,HUFD42777,Phạm Gia Hải,56,Male,Bình Dương,Basic,2019-02-13,true
 91273795,SGH711647,Dương Phương Nhi,33,Female,TP. Hồ Chí Minh,Basic,2018-07-30,true
 93055386,HNJ079886,Phạm Đức Việt,23,Male,TP. Hồ Chí Minh,Premium,2020-06-14,true
-6587449,BNFD19259,Nguyễn Bảo Châu,28,Female,Lâm Đồng,Basic,2020-03-22,true
+06587449,BNFD19259,Nguyễn Bảo Châu,28,Female,Lâm Đồng,Basic,2020-03-22,true
 49516766,NNFD12994,Ngô Phương Trang,36,Female,TP. Hồ Chí Minh,Basic,2018-10-27,true
 44037165,SGH611911,Nguyễn Kim My,40,Female,TP. Hồ Chí Minh,Standard,2021-06-14,true
 49885092,HNH885285,Phạm Bảo Dung,36,Female,TP. Hồ Chí Minh,Basic,2019-08-14,true
@@ -82,11 +82,11 @@ user_id,contract_id,full_name,age,gender,city,package,joined_date,is_active
 2716631,HNH776857,Huỳnh Đức Hải,19,Male,Hà Nội,Premium,2021-09-11,true
 94021926,HNH117911,Nguyễn Thị Phương,19,Female,TP. Hồ Chí Minh,Basic,2021-03-27,true
 49960206,BTFD33107,Nguyễn Kim Vân,21,Female,Hà Nội,Basic,2021-07-08,true
-6564316,HNH515799,Lê Hữu Toàn,32,Male,TP. Hồ Chí Minh,Basic,2018-05-03,true
+06564316,HNH515799,Lê Hữu Toàn,32,Male,TP. Hồ Chí Minh,Basic,2018-05-03,true
 41766674,KGFD29351,Nguyễn Thành Vinh,22,Male,Hà Nội,Basic,2022-01-11,true
 49075742,HNH069290,Nguyễn Thành Hoàng,66,Male,TP. Hồ Chí Minh,Basic,2020-08-13,true
 40534697,THFD42602,Lê Hoàng Nam,59,Male,Đồng Nai,Premium,2019-05-24,true
-6737422,LDD000997,Nguyễn Anh Phúc,30,Male,Hà Nội,Basic,2020-08-14,true
+06737422,LDD000997,Nguyễn Anh Phúc,30,Male,Hà Nội,Basic,2020-08-14,true
 45884860,QNFD82017,Phạm Kim Hằng,33,Female,TP. Hồ Chí Minh,Standard,2019-03-17,true
 97501740,SGH288587,Trần Mỹ Anh,34,Female,Hà Nội,Premium,2018-08-09,true
 90634768,SGH755775,Trần Thị Loan,29,Female,Hà Nội,Basic,2018-04-15,true
@@ -127,7 +127,7 @@ user_id,contract_id,full_name,age,gender,city,package,joined_date,is_active
 90019546,VTFD05655,Lê Phương Vân,38,Female,Hà Nội,Premium,2020-02-23,true
 90809958,BDFD56845,Võ Công Duy,40,Male,Lâm Đồng,Basic,2021-08-31,true
 42632433,CMFD09712,Ngô Thị Thu,32,Female,Bà Rịa - Vũng Tàu,Basic,2018-02-16,true
-6552338,HNH614707,Lê Minh Hoàng,31,Male,Quảng Ninh,Standard,2020-08-01,true
+06552338,HNH614707,Lê Minh Hoàng,31,Male,Quảng Ninh,Standard,2020-08-01,true
 94003523,HND068533,Lê Khánh Thu,43,Female,TP. Hồ Chí Minh,Basic,2018-02-02,true
 44572396,HPFD80267,Võ Văn Hoàng,47,Male,Hà Nội,Standard,2022-02-25,true
 42492529,SGH924498,Trần Minh Việt,39,Male,Hà Nội,Standard,2022-02-07,true
@@ -136,17 +136,17 @@ user_id,contract_id,full_name,age,gender,city,package,joined_date,is_active
 45084083,SGH728560,Võ Bảo Trang,31,Female,TP. Hồ Chí Minh,Basic,2020-12-10,true
 90953110,SGAAE1210,Dương Minh Khang,46,Male,TP. Hồ Chí Minh,Basic,2021-12-20,true
 92552474,HNJ070585,Lê Công Phúc,30,Male,Hà Nội,Basic,2018-10-02,true
-6780752,LDFD41969,Hoàng Minh Bình,41,Male,Hà Nội,Standard,2019-07-04,true
+06780752,LDFD41969,Hoàng Minh Bình,41,Male,Hà Nội,Standard,2019-07-04,true
 44022017,QND054039,Hồ Hoàng Trung,24,Male,Khánh Hòa,Basic,2021-10-07,false
 92425049,PTFD09098,Nguyễn Hữu Trung,31,Male,Hà Nội,Basic,2022-03-25,true
 47063435,HNH902553,Nguyễn Công Khoa,26,Male,Hà Nội,Basic,2019-08-03,true
 97897642,HUFD29455,Nguyễn Anh Tuấn,45,Male,Quảng Ninh,Basic,2019-10-18,true
 95196775,THFD21167,Nguyễn Thu Anh,22,Female,Cần Thơ,Basic,2019-06-19,true
 95488643,QND001778,Huỳnh Minh Phong,31,Male,Hải Phòng,Standard,2021-02-01,true
-346555,HNH820386,Bùi Kim My,35,Female,TP. Hồ Chí Minh,Standard,2018-12-11,true
+0346555,HNH820386,Bùi Kim My,35,Female,TP. Hồ Chí Minh,Standard,2018-12-11,true
 44216556,HNH945873,Vũ Thị Ngân,26,Female,Đồng Nai,Basic,2018-03-11,true
 97275995,SGJ039110,Nguyễn Gia Duy,38,Male,TP. Hồ Chí Minh,Standard,2021-07-15,true
-224028,KTFD10600,Võ Khánh Yến,53,Female,Hải Phòng,Basic,2020-09-16,true
+0224028,KTFD10600,Võ Khánh Yến,53,Female,Hải Phòng,Basic,2020-09-16,true
 96733013,HNH458276,Nguyễn Công Trung,27,Male,Hà Nội,Standard,2019-07-17,true
 46724088,HNH689794,Nguyễn Ngọc Yến,34,Female,Hà Nội,Basic,2018-07-17,true
 49313228,HNH274691,Trần Quốc Tùng,60,Male,Hà Nội,Basic,2020-03-23,true
@@ -159,7 +159,7 @@ user_id,contract_id,full_name,age,gender,city,package,joined_date,is_active
 46684611,THFD02722,Đặng Hữu Phúc,27,Male,Bà Rịa - Vũng Tàu,Basic,2022-03-07,true
 43825814,PYFD02205,Trần Khánh Thu,47,Female,Bình Dương,Basic,2021-06-11,true
 91449684,TNFD09225,Phạm Thanh Linh,33,Female,Nghệ An,Basic,2021-02-06,true
-6439488,SGH911240,Nguyễn Khánh Hương,35,Female,TP. Hồ Chí Minh,Standard,2019-05-20,true
+06439488,SGH911240,Nguyễn Khánh Hương,35,Female,TP. Hồ Chí Minh,Standard,2019-05-20,true
 49258856,HBFD10341,Trần Phương Dung,32,Female,TP. Hồ Chí Minh,Basic,2018-07-07,true
 99214780,HDFD22049,Nguyễn Hữu Hải,23,Male,Hà Nội,Basic,2020-06-01,true
 91047419,HNAAB5101,Phan Thành Vinh,40,Male,TP. Hồ Chí Minh,Basic,2020-02-28,true
@@ -169,8 +169,8 @@ user_id,contract_id,full_name,age,gender,city,package,joined_date,is_active
 42087073,STFD16733,Hồ Phương My,41,Female,Hà Nội,Standard,2019-11-17,true
 44603949,SGD500381,Trần Phương Oanh,39,Female,Bà Rịa - Vũng Tàu,Premium,2021-11-24,true
 94469538,TND024399,Phạm Khánh Trang,45,Female,Hà Nội,Basic,2019-05-12,true
-6837998,NTFD95290,Huỳnh Minh Sơn,44,Male,TP. Hồ Chí Minh,Standard,2021-01-22,false
-6575508,SGFD69620,Hồ Quốc Việt,53,Male,TP. Hồ Chí Minh,Standard,2021-11-19,true
+06837998,NTFD95290,Huỳnh Minh Sơn,44,Male,TP. Hồ Chí Minh,Standard,2021-01-22,false
+06575508,SGFD69620,Hồ Quốc Việt,53,Male,TP. Hồ Chí Minh,Standard,2021-11-19,true
 44922428,HNH545351,Nguyễn Minh Hằng,27,Female,Bình Dương,Basic,2019-06-02,false
 94536877,CTFD45656,Lê Công Phúc,21,Male,Hà Nội,Basic,2021-11-17,false
 7821931,HDFD36974,Hồ Mỹ Oanh,41,Female,TP. Hồ Chí Minh,Standard,2021-07-30,true
@@ -181,8 +181,8 @@ user_id,contract_id,full_name,age,gender,city,package,joined_date,is_active
 4855966,HNH663444,Lê Phương Chi,52,Female,TP. Hồ Chí Minh,Standard,2019-09-07,true
 44016124,BDFD23973,Nguyễn Đức Đạt,36,Male,TP. Hồ Chí Minh,Standard,2022-02-25,false
 42055175,SGJ078750,Lê Đức Hải,43,Male,Hải Phòng,Basic,2021-08-04,true
-6452796,PTFD23146,Lê Khánh Mai,44,Female,TP. Hồ Chí Minh,Standard,2020-03-07,true
-6414176,DAH021745,Hồ Mỹ Hà,36,Female,Hà Nội,Basic,2020-01-20,true
+06452796,PTFD23146,Lê Khánh Mai,44,Female,TP. Hồ Chí Minh,Standard,2020-03-07,true
+06414176,DAH021745,Hồ Mỹ Hà,36,Female,Hà Nội,Basic,2020-01-20,true
 40950809,HNH483788,Phạm Phương Oanh,25,Female,Hà Nội,Standard,2020-03-06,true
 94791690,BGFD25823,Đặng Minh Yến,27,Female,Đà Nẵng,Standard,2021-06-12,true
 2845883,BID020181,Nguyễn Đức Long,43,Male,Đà Nẵng,Standard,2021-11-21,true
@@ -200,9 +200,9 @@ user_id,contract_id,full_name,age,gender,city,package,joined_date,is_active
 49121025,LDFD18053,Ngô Thanh Thu,31,Female,Đà Nẵng,Standard,2021-10-16,true
 8407168,NAD003021,Hồ Hữu Minh,40,Male,Cần Thơ,Standard,2020-11-21,true
 5171783,HYFD44317,Phạm Thành Sơn,50,Male,TP. Hồ Chí Minh,Premium,2018-01-06,true
-6532265,HNH882106,Dương Ngọc Trang,20,Female,Hà Nội,Premium,2020-12-30,true
+06532265,HNH882106,Dương Ngọc Trang,20,Female,Hà Nội,Premium,2020-12-30,true
 44701893,HBFD07291,Trần Quốc Khoa,23,Male,Hà Nội,Basic,2021-01-25,true
-6746509,BGFD56633,Nguyễn Anh An,29,Male,Quảng Ninh,Basic,2018-09-12,true
+06746509,BGFD56633,Nguyễn Anh An,29,Male,Quảng Ninh,Basic,2018-09-12,true
 98425746,HNH287472,Lê Thanh Tâm,43,Female,Khánh Hòa,Premium,2018-09-28,true
 1437797,LSFD15471,Nguyễn Thành Thịnh,30,Male,TP. Hồ Chí Minh,Basic,2021-08-21,true
 92270361,DAFD63637,Nguyễn Bảo Phương,36,Female,Hà Nội,Basic,2018-07-06,true
@@ -210,7 +210,7 @@ user_id,contract_id,full_name,age,gender,city,package,joined_date,is_active
 41534956,HPFD63047,Nguyễn Minh Minh,35,Male,Hà Nội,Premium,2018-07-02,true
 92322538,NBFD19535,Đỗ Thu Phương,31,Female,TP. Hồ Chí Minh,Standard,2021-10-18,true
 99217530,BNFD49311,Lê Phương Thảo,32,Female,Hà Nội,Standard,2019-03-13,true
-6567878,QTFD01060,Nguyễn Đức Tuấn,31,Male,Đà Nẵng,Basic,2018-09-10,false
+06567878,QTFD01060,Nguyễn Đức Tuấn,31,Male,Đà Nẵng,Basic,2018-09-10,false
 94640354,SGH471244,Nguyễn Minh Huy,48,Male,Đà Nẵng,Standard,2021-08-13,true
 45010652,SGH880800,Dương Minh Hạnh,43,Female,Đà Nẵng,Basic,2020-11-26,true
 95206141,BID000793,Hồ Thanh Nga,46,Female,Đà Nẵng,Standard,2020-03-01,false
@@ -226,31 +226,31 @@ user_id,contract_id,full_name,age,gender,city,package,joined_date,is_active
 98904852,TNFD22047,Trần Văn Phong,39,Male,Bình Dương,Premium,2021-03-06,true
 93682511,HTFD00078,Bùi Công An,42,Male,Khánh Hòa,Basic,2018-04-01,true
 44934838,SGH237314,Nguyễn Đức Đạt,18,Male,Cần Thơ,Basic,2018-03-14,true
-6441374,SGFD49811,Bùi Thành Huy,28,Male,Hà Nội,Basic,2018-06-09,true
+06441374,SGFD49811,Bùi Thành Huy,28,Male,Hà Nội,Basic,2018-06-09,true
 94970067,VTD026685,Nguyễn Công Bình,47,Male,TP. Hồ Chí Minh,Standard,2020-04-01,true
 42775344,SGH372757,Nguyễn Phương Hạnh,41,Female,Hà Nội,Basic,2019-08-21,true
-6450238,HND354980,Huỳnh Anh Tuấn,34,Male,Bình Dương,Basic,2019-02-05,false
+06450238,HND354980,Huỳnh Anh Tuấn,34,Male,Bình Dương,Basic,2019-02-05,false
 41325510,TQFD19438,Hoàng Thành Thắng,22,Male,Khánh Hòa,Premium,2021-11-21,true
 98688434,NTFD86018,Dương Minh Dung,28,Female,Hà Nội,Basic,2019-02-25,false
 90529797,HNJ137873,Nguyễn Thị Yến,34,Female,Thừa Thiên Huế,Standard,2019-04-20,true
 46063022,KGFD27955,Bùi Hữu Sơn,20,Male,Hà Nội,Standard,2018-07-15,true
 97865003,HYFD54435,Nguyễn Thanh Hương,35,Female,Khánh Hòa,Premium,2019-06-19,true
 90914690,HNH632402,Trần Phương My,39,Female,TP. Hồ Chí Minh,Standard,2019-07-11,true
-6450228,SGD427125,Lê Anh Khoa,62,Male,TP. Hồ Chí Minh,Basic,2020-04-12,true
+06450228,SGD427125,Lê Anh Khoa,62,Male,TP. Hồ Chí Minh,Basic,2020-04-12,true
 90013026,HUFD44925,Lê Quốc Vinh,53,Male,Hà Nội,Standard,2018-09-03,true
 43339946,HNH682071,Dương Thành Duy,47,Male,Cần Thơ,Premium,2018-07-06,true
 42306072,QNFD76162,Trần Quốc Việt,47,Male,Hà Nội,Standard,2018-12-23,true
 49000834,SGH398940,Hồ Đức Dũng,38,Male,TP. Hồ Chí Minh,Standard,2018-01-25,true
 94985698,BIFD32416,Lê Thành Thịnh,40,Male,Đà Nẵng,Premium,2021-07-14,true
 42456107,SGH282497,Nguyễn Kim Trang,34,Female,TP. Hồ Chí Minh,Standard,2018-09-21,true
-6576836,THAAA2789,Lê Văn Hải,20,Male,Hà Nội,Basic,2021-03-21,true
+06576836,THAAA2789,Lê Văn Hải,20,Male,Hà Nội,Basic,2021-03-21,true
 95585122,CTFD35668,Nguyễn Quốc Huy,43,Male,Thừa Thiên Huế,Basic,2020-07-02,true
-6536971,TNFD12859,Trần Anh Nam,31,Male,Hà Nội,Basic,2021-02-01,true
+06536971,TNFD12859,Trần Anh Nam,31,Male,Hà Nội,Basic,2021-02-01,true
 1023809,HGAAA0368,Nguyễn Mỹ Trang,37,Female,Lâm Đồng,Standard,2018-02-09,true
-856659,SGH437809,Phạm Phương Yến,25,Female,TP. Hồ Chí Minh,Basic,2021-03-04,true
+0856659,SGH437809,Phạm Phương Yến,25,Female,TP. Hồ Chí Minh,Basic,2021-03-04,true
 47059135,HGFD15329,Đỗ Minh Châu,36,Female,Hà Nội,Standard,2020-08-24,false
-6096981,HNH412070,Nguyễn Thanh Quỳnh,34,Female,Quảng Ninh,Basic,2019-05-09,false
-175550,SGH703652,Dương Gia Long,56,Male,TP. Hồ Chí Minh,Standard,2018-12-22,true
+06096981,HNH412070,Nguyễn Thanh Quỳnh,34,Female,Quảng Ninh,Basic,2019-05-09,false
+0175550,SGH703652,Dương Gia Long,56,Male,TP. Hồ Chí Minh,Standard,2018-12-22,true
 41473201,BTD024045,Huỳnh Thị Tâm,28,Female,TP. Hồ Chí Minh,Premium,2021-12-05,true
 48596874,DNH017388,Phạm Mỹ Hương,47,Female,Hà Nội,Basic,2018-12-26,true
 98980121,HNH015995,Phạm Anh An,42,Male,TP. Hồ Chí Minh,Standard,2019-11-11,false
@@ -265,25 +265,25 @@ user_id,contract_id,full_name,age,gender,city,package,joined_date,is_active
 4053297,SGD761857,Lê Đức Bảo,26,Male,Hà Nội,Basic,2020-04-27,true
 40760536,LDFD21312,Phạm Hoàng Thắng,38,Male,Bình Dương,Basic,2021-11-08,true
 94092953,HNH599395,Nguyễn Hữu Khoa,48,Male,Thừa Thiên Huế,Basic,2018-12-15,true
-6046983,BDH073970,Nguyễn Phương Oanh,49,Female,Hà Nội,Standard,2021-06-10,true
+06046983,BDH073970,Nguyễn Phương Oanh,49,Female,Hà Nội,Standard,2021-06-10,true
 97136549,HND577281,Nguyễn Hữu Khoa,25,Male,Bà Rịa - Vũng Tàu,Basic,2019-02-25,true
 40206662,HNH580596,Hoàng Minh Quỳnh,35,Female,Hà Nội,Standard,2019-07-31,true
 94932433,SGJ069597,Nguyễn Gia Cường,41,Male,Đồng Nai,Standard,2019-08-27,true
-6543244,HNH543310,Nguyễn Đức Thắng,48,Male,TP. Hồ Chí Minh,Standard,2019-08-21,true
+06543244,HNH543310,Nguyễn Đức Thắng,48,Male,TP. Hồ Chí Minh,Standard,2019-08-21,true
 95112785,SGJ040002,Trần Ngọc Phương,34,Female,Hà Nội,Basic,2021-01-19,true
 41784819,KTFD12043,Nguyễn Quốc Nghĩa,34,Male,Hà Nội,Basic,2020-08-10,true
 41848396,BNFD33943,Võ Thành Tùng,57,Male,Hà Nội,Standard,2021-01-13,true
 91582338,SGH888530,Lê Công Nam,26,Male,Hà Nội,Basic,2021-01-01,true
 5572511,HND683402,Dương Văn Phúc,18,Male,Thừa Thiên Huế,Standard,2021-03-15,true
-6713789,HNH411194,Nguyễn Kim Hà,56,Female,TP. Hồ Chí Minh,Basic,2018-12-09,false
+06713789,HNH411194,Nguyễn Kim Hà,56,Female,TP. Hồ Chí Minh,Basic,2018-12-09,false
 42529717,VPFD19848,Ngô Đức Việt,33,Male,TP. Hồ Chí Minh,Premium,2021-05-03,false
 44967896,VTD039002,Lê Công Minh,32,Male,Hà Nội,Premium,2021-02-04,true
-6524728,SGH434307,Phạm Bảo Dung,44,Female,TP. Hồ Chí Minh,Standard,2020-04-28,true
+06524728,SGH434307,Phạm Bảo Dung,44,Female,TP. Hồ Chí Minh,Standard,2020-04-28,true
 98747532,SGD511573,Nguyễn Ngọc Nhung,41,Female,Thừa Thiên Huế,Premium,2018-07-26,true
 8921426,SGH709191,Huỳnh Khánh Nga,18,Female,TP. Hồ Chí Minh,Basic,2018-03-18,true
 49556812,VTFD73428,Lê Thị Loan,35,Female,Hà Nội,Basic,2019-11-10,true
 43790791,HDFD52831,Hồ Quốc Khang,33,Male,Đồng Nai,Premium,2019-07-29,true
-6576446,HUFD27471,Nguyễn Thu Hương,18,Female,TP. Hồ Chí Minh,Basic,2022-03-04,true
+06576446,HUFD27471,Nguyễn Thu Hương,18,Female,TP. Hồ Chí Minh,Basic,2022-03-04,true
 94773450,DAFD67579,Nguyễn Gia Trung,43,Male,Cần Thơ,Premium,2020-09-19,true
 94027678,QBFD04910,Nguyễn Hữu Khang,30,Male,Khánh Hòa,Premium,2021-12-24,true
 92614854,HND322695,Ngô Minh Việt,36,Male,TP. Hồ Chí Minh,Basic,2018-04-29,false
@@ -296,7 +296,7 @@ user_id,contract_id,full_name,age,gender,city,package,joined_date,is_active
 48983218,DNH067514,Phạm Hoàng Minh,47,Male,Hải Phòng,Standard,2021-04-12,true
 49717314,VTFD02637,Phan Minh Hương,44,Female,TP. Hồ Chí Minh,Basic,2021-11-02,false
 99786008,HNH695999,Dương Minh Hoa,30,Female,TP. Hồ Chí Minh,Basic,2021-09-05,true
-6499115,SGD807402,Hồ Khánh Loan,18,Female,Hà Nội,Basic,2021-09-14,true
+06499115,SGD807402,Hồ Khánh Loan,18,Female,Hà Nội,Basic,2021-09-14,true
 49908526,THFD34992,Trần Quốc Đạt,21,Male,Đà Nẵng,Premium,2020-05-07,true
 41676971,QNFD79071,Đặng Minh Thịnh,46,Male,Đà Nẵng,Basic,2020-12-30,false
 44634971,HNH583829,Trần Đức Việt,41,Male,TP. Hồ Chí Minh,Basic,2021-09-08,true
@@ -305,11 +305,11 @@ user_id,contract_id,full_name,age,gender,city,package,joined_date,is_active
 47611341,LDFD13516,Phan Ngọc Nga,30,Female,Hà Nội,Premium,2019-02-03,true
 1816286,SGH899444,Nguyễn Đức Duy,18,Male,Thừa Thiên Huế,Premium,2019-02-15,true
 8013797,HNH674452,Nguyễn Ngọc Nga,63,Female,Đà Nẵng,Basic,2019-11-13,true
-6751733,SGJ012742,Trần Minh Tuấn,30,Male,Bình Dương,Standard,2018-12-12,true
+06751733,SGJ012742,Trần Minh Tuấn,30,Male,Bình Dương,Standard,2018-12-12,true
 44236884,HPFD71629,Lê Gia Nam,33,Male,Hà Nội,Basic,2020-09-04,true
 8021965,HNH467080,Nguyễn Thành Tuấn,42,Male,Đà Nẵng,Basic,2020-12-23,true
 44033974,NDFD27293,Nguyễn Hữu Minh,51,Male,Đà Nẵng,Basic,2020-10-27,true
-12706,QAFD07849,Trần Anh Trung,28,Male,Thừa Thiên Huế,Premium,2020-12-01,true
+012706,QAFD07849,Trần Anh Trung,28,Male,Thừa Thiên Huế,Premium,2020-12-01,true
 40264963,NDAAA1705,Trần Thanh Hà,30,Female,TP. Hồ Chí Minh,Basic,2020-04-06,false
 93285019,HYFD31149,Nguyễn Hoàng Phúc,48,Male,Bình Dương,Basic,2018-12-13,true
 90696360,BTD011403,Phan Thị Oanh,48,Female,Hải Phòng,Standard,2018-04-09,true
@@ -320,13 +320,13 @@ user_id,contract_id,full_name,age,gender,city,package,joined_date,is_active
 98395220,HNH776921,Đặng Kim Lan,52,Female,Thừa Thiên Huế,Standard,2019-04-26,true
 47294378,SGH099030,Nguyễn Công Cường,36,Male,Cần Thơ,Premium,2022-01-21,true
 40261673,HNH260450,Trần Quốc Nghĩa,42,Male,TP. Hồ Chí Minh,Basic,2018-04-13,true
-6459086,BDH022577,Bùi Hữu Dũng,40,Male,TP. Hồ Chí Minh,Basic,2018-04-04,true
+06459086,BDH022577,Bùi Hữu Dũng,40,Male,TP. Hồ Chí Minh,Basic,2018-04-04,true
 44422085,CBFD04790,Lý Anh Tài,40,Male,Đồng Nai,Basic,2019-07-04,true
 45374855,HND466040,Trần Bảo Tâm,33,Female,Bình Dương,Standard,2020-09-06,true
 91872789,SGH792168,Đặng Văn Vinh,55,Male,Hà Nội,Standard,2018-11-23,true
-6040109,QNH004392,Đỗ Phương Oanh,51,Female,Khánh Hòa,Premium,2018-03-01,true
+06040109,QNH004392,Đỗ Phương Oanh,51,Female,Khánh Hòa,Premium,2018-03-01,true
 43872052,SGD308977,Phạm Kim Dung,32,Female,Hải Phòng,Basic,2020-04-22,true
-6576323,BDFD84639,Bùi Khánh Thảo,37,Female,TP. Hồ Chí Minh,Premium,2021-03-03,true
+06576323,BDFD84639,Bùi Khánh Thảo,37,Female,TP. Hồ Chí Minh,Premium,2021-03-03,true
 41930124,TNFD23695,Đặng Hoàng Dũng,32,Male,Hà Nội,Standard,2020-06-05,true
 9377705,SGH778948,Hoàng Khánh Châu,29,Female,Đà Nẵng,Basic,2018-01-24,true
 99111697,HNH449606,Dương Thu Chi,28,Female,Bà Rịa - Vũng Tàu,Basic,2022-03-19,true
@@ -364,7 +364,7 @@ user_id,contract_id,full_name,age,gender,city,package,joined_date,is_active
 44650140,HPFD61738,Phạm Hữu Dũng,55,Male,Hà Nội,Standard,2018-12-09,true
 43066734,YBFD06067,Nguyễn Bảo Trâm,33,Female,TP. Hồ Chí Minh,Standard,2018-08-01,true
 43015115,TND027474,Lê Ngọc Thảo,43,Female,Hà Nội,Basic,2021-11-06,true
-6564518,QNAAA4005,Hoàng Ngọc Nhung,46,Female,Quảng Ninh,Basic,2019-04-12,true
+06564518,QNAAA4005,Hoàng Ngọc Nhung,46,Female,Quảng Ninh,Basic,2019-04-12,true
 49876627,BEFD11023,Trần Văn Minh,37,Male,Cần Thơ,Basic,2021-10-10,true
 42102282,LAFD01166,Dương Hữu Long,37,Male,TP. Hồ Chí Minh,Standard,2020-10-26,true
 49543743,BTFD41310,Đỗ Anh Minh,37,Male,TP. Hồ Chí Minh,Basic,2020-03-20,true
@@ -378,11 +378,11 @@ user_id,contract_id,full_name,age,gender,city,package,joined_date,is_active
 96878417,AGD024391,Hồ Phương Mai,44,Female,TP. Hồ Chí Minh,Standard,2018-12-12,true
 98441072,SGH684077,Nguyễn Phương Vân,36,Female,Hà Nội,Basic,2020-09-09,true
 98299343,QAFD19537,Nguyễn Khánh Chi,40,Female,Hà Nội,Basic,2019-07-29,false
-6717538,LCFD11578,Nguyễn Văn Vinh,31,Male,Đà Nẵng,Standard,2020-11-04,true
+06717538,LCFD11578,Nguyễn Văn Vinh,31,Male,Đà Nẵng,Standard,2020-11-04,true
 41140116,HPH022752,Nguyễn Thị Nhi,18,Female,Hà Nội,Standard,2019-06-18,true
 2994993,BID016176,Đỗ Hoàng Trung,25,Male,TP. Hồ Chí Minh,Standard,2019-08-19,true
 91350298,HDD019264,Nguyễn Minh Vinh,29,Male,TP. Hồ Chí Minh,Basic,2021-06-11,true
-6580329,NTFD64513,Dương Thu Thảo,19,Female,Hà Nội,Basic,2022-02-08,true
+06580329,NTFD64513,Dương Thu Thảo,19,Female,Hà Nội,Basic,2022-02-08,true
 97706391,HNJ033421,Nguyễn Quốc Long,43,Male,Thừa Thiên Huế,Basic,2019-04-25,true
 1566138,SGH413998,Nguyễn Văn Thắng,38,Male,TP. Hồ Chí Minh,Premium,2019-10-26,true
 41029604,TIFD19129,Bùi Quốc Sơn,26,Male,Hà Nội,Standard,2021-01-19,false
@@ -391,7 +391,7 @@ user_id,contract_id,full_name,age,gender,city,package,joined_date,is_active
 44386414,HYFD51606,Nguyễn Thành Tài,28,Male,Đồng Nai,Standard,2022-01-09,true
 42551117,TND021472,Nguyễn Anh Thịnh,21,Male,Đà Nẵng,Basic,2020-09-07,true
 49352122,BGFD57810,Huỳnh Đức Duy,38,Male,Hà Nội,Premium,2021-07-13,true
-6041974,HDFD76551,Nguyễn Công Minh,51,Male,Khánh Hòa,Standard,2021-05-12,true
+06041974,HDFD76551,Nguyễn Công Minh,51,Male,Khánh Hòa,Standard,2021-05-12,true
 5937501,HNH432383,Nguyễn Kim Oanh,33,Female,Khánh Hòa,Basic,2020-08-23,true
 43857632,QIFD15617,Hồ Khánh Trâm,27,Female,TP. Hồ Chí Minh,Standard,2019-01-08,false
 98533637,DLD000628,Nguyễn Thanh Loan,27,Female,TP. Hồ Chí Minh,Basic,2020-02-29,true
@@ -411,10 +411,10 @@ user_id,contract_id,full_name,age,gender,city,package,joined_date,is_active
 92862111,QND015721,Lê Thị Hạnh,34,Female,Quảng Ninh,Standard,2021-09-07,true
 94047620,BDFD19199,Phạm Mỹ Tâm,24,Female,Hà Nội,Standard,2019-04-20,false
 95763739,QND040758,Trần Gia Long,25,Male,Hà Nội,Standard,2021-10-03,true
-6769801,HPFD96366,Nguyễn Ngọc Nhi,34,Female,Đà Nẵng,Basic,2019-08-06,true
+06769801,HPFD96366,Nguyễn Ngọc Nhi,34,Female,Đà Nẵng,Basic,2019-08-06,true
 91646004,CMFD10935,Nguyễn Anh Đạt,22,Male,Hà Nội,Basic,2020-04-07,true
 93637297,HND318177,Nguyễn Công Khang,55,Male,Nghệ An,Premium,2019-11-28,true
-6061818,DAFD60405,Đặng Kim Loan,30,Female,Hà Nội,Basic,2021-02-27,true
+06061818,DAFD60405,Đặng Kim Loan,30,Female,Hà Nội,Basic,2021-02-27,true
 42338646,LCFD08792,Võ Kim Vân,44,Female,TP. Hồ Chí Minh,Basic,2021-04-16,true
 43003661,DAFD80312,Đặng Minh Tùng,26,Male,Hà Nội,Basic,2019-10-09,true
 46003597,SGH613268,Trần Thanh Hương,21,Female,Hà Nội,Standard,2018-07-10,true
@@ -422,7 +422,7 @@ user_id,contract_id,full_name,age,gender,city,package,joined_date,is_active
 3675350,NDFD17699,Nguyễn Minh Trung,41,Male,TP. Hồ Chí Minh,Basic,2019-05-11,true
 7577127,SGJ143451,Nguyễn Hữu Đạt,31,Male,Hải Phòng,Standard,2018-06-10,true
 94201219,HNH602684,Hoàng Thị Uyên,29,Female,Thừa Thiên Huế,Premium,2020-09-14,true
-6583649,NTD029690,Nguyễn Công Huy,43,Male,TP. Hồ Chí Minh,Standard,2020-03-25,true
+06583649,NTD029690,Nguyễn Công Huy,43,Male,TP. Hồ Chí Minh,Standard,2020-03-25,true
 3856077,SGJ058318,Phạm Mỹ Châu,23,Female,Bình Dương,Basic,2020-10-26,true
 94563193,HNH476857,Trần Văn An,54,Male,TP. Hồ Chí Minh,Standard,2021-10-12,true
 4664546,HPH032813,Trần Thu Nhi,37,Female,Đà Nẵng,Basic,2019-06-23,true
@@ -430,12 +430,12 @@ user_id,contract_id,full_name,age,gender,city,package,joined_date,is_active
 2976452,LDFD35392,Nguyễn Ngọc Thảo,41,Female,Khánh Hòa,Basic,2019-07-07,true
 7808854,HNH067554,Phạm Thị Hà,23,Female,Hà Nội,Premium,2020-05-13,true
 5654927,LAFD16427,Bùi Thành Tùng,32,Male,Hà Nội,Basic,2020-09-23,true
-6443712,QND025707,Ngô Quốc Phong,49,Male,TP. Hồ Chí Minh,Standard,2021-07-13,true
+06443712,QND025707,Ngô Quốc Phong,49,Male,TP. Hồ Chí Minh,Standard,2021-07-13,true
 98207995,DNFD31039,Hoàng Quốc Long,27,Male,Hải Phòng,Standard,2018-02-10,true
-6537901,HNJ155402,Hoàng Thu Thu,41,Female,Hà Nội,Standard,2019-08-06,true
+06537901,HNJ155402,Hoàng Thu Thu,41,Female,Hà Nội,Standard,2019-08-06,true
 42383972,HDFD14676,Lý Ngọc Loan,32,Female,TP. Hồ Chí Minh,Basic,2021-06-10,true
 360612,SGH026267,Vũ Hoàng Sơn,51,Male,Đồng Nai,Basic,2020-04-08,true
-6450364,NTD017113,Trần Quốc Toàn,27,Male,Thừa Thiên Huế,Standard,2019-07-02,false
+06450364,NTD017113,Trần Quốc Toàn,27,Male,Thừa Thiên Huế,Standard,2019-07-02,false
 40577739,THFD22825,Phạm Kim Mai,29,Female,TP. Hồ Chí Minh,Basic,2018-12-09,true
 98163855,DLFD28547,Bùi Ngọc Hạnh,32,Female,Quảng Ninh,Basic,2018-12-08,true
 42926766,BNFD25233,Phạm Ngọc Dung,39,Female,Đà Nẵng,Basic,2019-06-22,false
@@ -458,8 +458,8 @@ user_id,contract_id,full_name,age,gender,city,package,joined_date,is_active
 49514729,DNFD64402,Nguyễn Minh Nga,33,Female,TP. Hồ Chí Minh,Standard,2021-07-31,false
 91511263,KGFD07788,Lê Thành An,46,Male,Bình Dương,Standard,2018-12-09,true
 7784973,QAD012619,Nguyễn Hoàng Tùng,21,Male,Hà Nội,Basic,2021-11-15,true
-6896880,NAFD21870,Phan Thành Đạt,38,Male,TP. Hồ Chí Minh,Basic,2021-07-04,true
-6506113,HNH911079,Nguyễn Thu Nga,30,Female,Đà Nẵng,Basic,2019-04-22,false
+06896880,NAFD21870,Phan Thành Đạt,38,Male,TP. Hồ Chí Minh,Basic,2021-07-04,true
+06506113,HNH911079,Nguyễn Thu Nga,30,Female,Đà Nẵng,Basic,2019-04-22,false
 46760518,HNH831704,Nguyễn Bảo Linh,49,Female,TP. Hồ Chí Minh,Premium,2022-01-23,true
 44884037,QND036491,Trần Công Toàn,39,Male,Hà Nội,Standard,2020-09-30,true
 43536956,TNFD13692,Dương Mỹ Hà,43,Female,Hà Nội,Basic,2018-05-22,true
@@ -479,34 +479,34 @@ user_id,contract_id,full_name,age,gender,city,package,joined_date,is_active
 1354954,HNH758084,Trần Khánh Anh,32,Female,TP. Hồ Chí Minh,Premium,2020-11-26,true
 49955023,THFD14720,Nguyễn Phương Anh,47,Female,Hà Nội,Standard,2021-11-13,true
 90424905,LDFD40293,Lê Thành Duy,18,Male,TP. Hồ Chí Minh,Premium,2018-10-11,true
-6858653,SGJ057013,Trần Hữu Sơn,29,Male,TP. Hồ Chí Minh,Basic,2020-03-29,true
+06858653,SGJ057013,Trần Hữu Sơn,29,Male,TP. Hồ Chí Minh,Basic,2020-03-29,true
 41187626,VTH013113,Lý Hoàng Việt,33,Male,Đà Nẵng,Basic,2018-07-15,true
 40339474,HNJ142865,Nguyễn Thị Yến,24,Female,Hà Nội,Premium,2019-11-16,true
-6570182,HNJ170456,Vũ Hoàng Đạt,53,Male,Đà Nẵng,Standard,2018-01-24,true
+06570182,HNJ170456,Vũ Hoàng Đạt,53,Male,Đà Nẵng,Standard,2018-01-24,true
 43841693,SGH726786,Trần Mỹ Nhung,28,Female,TP. Hồ Chí Minh,Standard,2018-11-03,false
-6447812,VTD057267,Đỗ Khánh Nhung,51,Female,TP. Hồ Chí Minh,Basic,2020-10-30,true
+06447812,VTD057267,Đỗ Khánh Nhung,51,Female,TP. Hồ Chí Minh,Basic,2020-10-30,true
 41933642,SGH645257,Trần Hữu Phong,36,Male,TP. Hồ Chí Minh,Basic,2021-03-16,true
 48048833,DNFD87522,Đỗ Thu Nga,22,Female,TP. Hồ Chí Minh,Basic,2021-02-19,true
 99051323,NDD024139,Bùi Mỹ Hằng,53,Female,Hà Nội,Premium,2019-05-12,true
 40193371,BEFD12435,Lê Phương Linh,44,Female,Hà Nội,Standard,2019-01-26,true
-989935,DAH020007,Trần Hoàng Việt,28,Male,Quảng Ninh,Basic,2020-06-24,true
+0989935,DAH020007,Trần Hoàng Việt,28,Male,Quảng Ninh,Basic,2020-06-24,true
 44561576,NDFD35528,Bùi Hữu Dũng,28,Male,TP. Hồ Chí Minh,Premium,2022-02-23,false
 48836125,SGD542771,Ngô Minh Anh,34,Female,Hà Nội,Basic,2019-12-05,true
 45604860,HNH828680,Nguyễn Mỹ Ngân,31,Female,TP. Hồ Chí Minh,Basic,2022-03-17,true
 42388133,CTFD44532,Đặng Văn Minh,47,Male,TP. Hồ Chí Minh,Basic,2021-04-08,true
 49718790,HYFD43508,Trần Thị My,29,Female,Nghệ An,Basic,2021-09-02,true
 97646311,CTFD38876,Võ Phương Uyên,58,Female,Đà Nẵng,Basic,2018-08-09,true
-6584774,NTH000992,Nguyễn Phương Nga,39,Female,Hà Nội,Basic,2021-05-07,true
+06584774,NTH000992,Nguyễn Phương Nga,39,Female,Hà Nội,Basic,2021-05-07,true
 93137536,LAFD17377,Đặng Văn Bình,44,Male,Hà Nội,Standard,2019-05-22,true
 46212033,BDFD36875,Trần Minh Hằng,32,Female,TP. Hồ Chí Minh,Basic,2020-10-23,true
 90089950,STFD05869,Ngô Văn Quân,38,Male,Hà Nội,Basic,2019-07-28,true
 96839646,DNFD25837,Võ Khánh Uyên,46,Female,Hải Phòng,Basic,2021-07-05,true
 91405629,HPH006824,Trần Hoàng Khoa,29,Male,TP. Hồ Chí Minh,Standard,2020-07-08,true
-6531876,SGH664998,Trần Mỹ Yến,34,Female,Hà Nội,Premium,2018-10-04,true
+06531876,SGH664998,Trần Mỹ Yến,34,Female,Hà Nội,Premium,2018-10-04,true
 1307186,DNH001545,Huỳnh Thu Lan,18,Female,TP. Hồ Chí Minh,Basic,2018-05-19,true
 91835593,BNFD53474,Đỗ Phương Vân,27,Female,Bà Rịa - Vũng Tàu,Basic,2020-04-27,true
 97155933,LDFD18699,Vũ Minh Giang,42,Female,Bình Dương,Standard,2019-01-20,true
-6757443,VLFD09747,Nguyễn Khánh Hằng,40,Female,Hải Phòng,Basic,2019-04-18,true
+06757443,VLFD09747,Nguyễn Khánh Hằng,40,Female,Hải Phòng,Basic,2019-04-18,true
 4609674,HNH415221,Phạm Hoàng Phong,32,Male,Hà Nội,Basic,2021-12-29,true
 91696998,HNH868603,Lê Văn Đạt,30,Male,Nghệ An,Basic,2019-07-07,true
 41263306,SGH419826,Nguyễn Hữu Hải,45,Male,Hà Nội,Basic,2020-06-18,true
@@ -529,8 +529,8 @@ user_id,contract_id,full_name,age,gender,city,package,joined_date,is_active
 90794063,BNFD14269,Trần Gia Việt,47,Male,Cần Thơ,Standard,2018-05-19,true
 9821438,HNFD10594,Nguyễn Quốc Khoa,30,Male,TP. Hồ Chí Minh,Basic,2020-12-15,true
 44944007,SGH485578,Phạm Ngọc Nga,40,Female,Hải Phòng,Premium,2022-01-22,false
-6447394,SGH864801,Phan Thành Huy,22,Male,Quảng Ninh,Standard,2020-12-12,true
-6095792,HNH575761,Phạm Kim Trang,29,Female,Thừa Thiên Huế,Basic,2019-01-04,true
+06447394,SGH864801,Phan Thành Huy,22,Male,Quảng Ninh,Standard,2020-12-12,true
+06095792,HNH575761,Phạm Kim Trang,29,Female,Thừa Thiên Huế,Basic,2019-01-04,true
 44696943,HND413651,Nguyễn Văn Nghĩa,41,Male,TP. Hồ Chí Minh,Standard,2021-07-04,true
 97981984,THFD25032,Trần Công Tùng,19,Male,TP. Hồ Chí Minh,Standard,2021-07-29,true
 3014250,CBFD00733,Nguyễn Quốc Khang,18,Male,TP. Hồ Chí Minh,Basic,2020-11-03,true
@@ -549,10 +549,10 @@ user_id,contract_id,full_name,age,gender,city,package,joined_date,is_active
 42456620,HNH787936,Nguyễn Đức Huy,42,Male,TP. Hồ Chí Minh,Standard,2018-08-23,true
 94351321,VTFD31927,Trần Công Khoa,47,Male,TP. Hồ Chí Minh,Basic,2019-07-10,true
 49772031,BIFD07509,Trần Mỹ My,49,Female,TP. Hồ Chí Minh,Basic,2018-04-14,true
-6734361,HNH610409,Nguyễn Hữu Nam,42,Male,Đà Nẵng,Standard,2020-03-13,true
+06734361,HNH610409,Nguyễn Hữu Nam,42,Male,Đà Nẵng,Standard,2020-03-13,true
 93203791,HNJ012211,Trần Phương Trâm,49,Female,Cần Thơ,Standard,2019-02-10,true
 49610561,HNJ104721,Đỗ Kim Nhung,53,Female,Hải Phòng,Basic,2018-09-27,true
-6832362,HUFD55364,Đỗ Kim Nga,47,Female,Nghệ An,Basic,2019-04-20,false
+06832362,HUFD55364,Đỗ Kim Nga,47,Female,Nghệ An,Basic,2019-04-20,false
 1370517,DNFD41078,Trần Gia Hải,45,Male,Khánh Hòa,Basic,2021-12-03,true
 41473224,HNH074016,Nguyễn Thành Phong,31,Male,Đồng Nai,Basic,2020-08-02,true
 40409356,PTFD10341,Phạm Ngọc Loan,39,Female,Đà Nẵng,Standard,2022-01-02,true
@@ -560,16 +560,16 @@ user_id,contract_id,full_name,age,gender,city,package,joined_date,is_active
 92659002,QNFD64824,Ngô Hoàng Nam,27,Male,Hải Phòng,Basic,2020-06-10,true
 99945300,SGH845478,Đặng Khánh Trâm,32,Female,TP. Hồ Chí Minh,Standard,2020-09-23,true
 42242490,VTFD01687,Lê Đức Khang,41,Male,Đồng Nai,Standard,2020-04-11,true
-6589334,GLFD19152,Võ Văn Cường,38,Male,Đồng Nai,Premium,2019-03-22,false
-240969,DTD008231,Nguyễn Thu Quỳnh,27,Female,Đà Nẵng,Basic,2018-11-02,true
+06589334,GLFD19152,Võ Văn Cường,38,Male,Đồng Nai,Premium,2019-03-22,false
+0240969,DTD008231,Nguyễn Thu Quỳnh,27,Female,Đà Nẵng,Basic,2018-11-02,true
 97669963,GLAAA1470,Trần Khánh Trang,39,Female,Hà Nội,Premium,2021-10-23,true
 48824168,BPFD02430,Trần Ngọc Nhung,26,Female,Đồng Nai,Premium,2018-01-17,true
 7735645,SGH281244,Nguyễn Thị Tâm,28,Female,Đồng Nai,Basic,2021-02-20,true
-6741280,HNJ150096,Nguyễn Bảo Tâm,28,Female,Hà Nội,Basic,2021-04-23,true
+06741280,HNJ150096,Nguyễn Bảo Tâm,28,Female,Hà Nội,Basic,2021-04-23,true
 42225985,SGH385893,Phạm Thu Hạnh,42,Female,Hà Nội,Premium,2021-02-11,true
 49630510,SGH855547,Dương Đức Duy,38,Male,Cần Thơ,Basic,2018-01-24,true
 41830472,HNH027326,Nguyễn Thu Phương,37,Female,Khánh Hòa,Premium,2020-05-01,true
-265272,NDFD14511,Phan Thu My,18,Female,Hà Nội,Basic,2020-11-09,true
+0265272,NDFD14511,Phan Thu My,18,Female,Hà Nội,Basic,2020-11-09,true
 46441008,SGAAF6149,Phạm Minh Toàn,45,Male,TP. Hồ Chí Minh,Premium,2020-10-24,true
 48654117,DNFD15185,Nguyễn Hoàng Phong,26,Male,Bà Rịa - Vũng Tàu,Basic,2021-12-14,true
 99757217,HND607094,Dương Minh My,47,Female,TP. Hồ Chí Minh,Premium,2020-11-24,true
@@ -585,7 +585,7 @@ user_id,contract_id,full_name,age,gender,city,package,joined_date,is_active
 41246639,HNH577391,Lê Anh Khang,26,Male,Cần Thơ,Standard,2020-09-02,true
 48242334,SGH814673,Đặng Gia Phong,50,Male,TP. Hồ Chí Minh,Premium,2019-06-22,true
 95645178,QID007395,Phạm Thị Dung,54,Female,Đà Nẵng,Premium,2020-12-24,true
-6818147,DNH021959,Dương Minh Lan,35,Female,Hải Phòng,Basic,2019-07-08,true
+06818147,DNH021959,Dương Minh Lan,35,Female,Hải Phòng,Basic,2019-07-08,true
 99195578,BNFD48280,Bùi Khánh Thu,41,Female,Hà Nội,Standard,2019-02-04,false
 98833543,HYFD50147,Nguyễn Văn Việt,41,Male,TP. Hồ Chí Minh,Basic,2018-05-20,true
 49351991,HNH913888,Nguyễn Văn An,36,Male,TP. Hồ Chí Minh,Premium,2021-06-22,true
@@ -645,11 +645,11 @@ user_id,contract_id,full_name,age,gender,city,package,joined_date,is_active
 45393928,CTFD19693,Phạm Khánh Quỳnh,25,Female,Hà Nội,Standard,2021-11-28,true
 48137456,SGH452605,Lý Minh Hà,38,Female,TP. Hồ Chí Minh,Standard,2019-06-17,true
 91007077,SGH604347,Nguyễn Hoàng Đạt,46,Male,Cần Thơ,Basic,2018-11-26,false
-6452611,BEFD23572,Đặng Thu Hà,62,Female,Hà Nội,Basic,2019-05-03,true
+06452611,BEFD23572,Đặng Thu Hà,62,Female,Hà Nội,Basic,2019-05-03,true
 49302643,HNH704355,Đặng Văn Thịnh,59,Male,Bà Rịa - Vũng Tàu,Basic,2019-10-12,true
 92244891,VPFD23400,Hoàng Minh Dung,25,Female,TP. Hồ Chí Minh,Basic,2018-02-21,true
 97918126,HYFD45871,Bùi Công Phúc,43,Male,Đà Nẵng,Basic,2019-11-10,false
-6564260,BDH079239,Đỗ Khánh Quỳnh,41,Female,Quảng Ninh,Basic,2018-10-29,true
+06564260,BDH079239,Đỗ Khánh Quỳnh,41,Female,Quảng Ninh,Basic,2018-10-29,true
 47322946,SGAAB1921,Nguyễn Đức Thịnh,19,Male,TP. Hồ Chí Minh,Basic,2021-02-02,true
 2042669,HNJ050676,Trần Hữu Khoa,30,Male,Hà Nội,Standard,2018-04-23,true
 41555226,TBFD25961,Nguyễn Công Vinh,31,Male,Hải Phòng,Premium,2020-07-01,false
@@ -668,7 +668,7 @@ user_id,contract_id,full_name,age,gender,city,package,joined_date,is_active
 46648955,PTFD08701,Nguyễn Mỹ Hạnh,38,Female,Cần Thơ,Standard,2021-07-10,true
 49694164,NDFD33407,Võ Minh Hoa,40,Female,Hải Phòng,Basic,2021-11-04,true
 8907013,HNH469312,Nguyễn Văn Duy,32,Male,Hà Nội,Premium,2020-11-27,true
-6455286,DNH059658,Phạm Minh Việt,55,Male,Bình Dương,Standard,2019-01-21,true
+06455286,DNH059658,Phạm Minh Việt,55,Male,Bình Dương,Standard,2019-01-21,true
 41561618,HNH335751,Dương Mỹ Tâm,30,Female,Hà Nội,Premium,2021-02-02,true
 49157528,NAFD08649,Nguyễn Anh Long,18,Male,Hải Phòng,Basic,2019-10-01,true
 99780854,VTFD87503,Phạm Phương Hà,30,Female,TP. Hồ Chí Minh,Basic,2021-12-24,true
@@ -679,9 +679,9 @@ user_id,contract_id,full_name,age,gender,city,package,joined_date,is_active
 93323191,DAFD69815,Trần Phương Hà,45,Female,Bình Dương,Standard,2020-10-22,true
 49690007,LDFD11462,Ngô Hoàng Tuấn,19,Male,Bà Rịa - Vũng Tàu,Basic,2018-01-29,true
 1057139,BNFD56716,Bùi Hữu Đạt,33,Male,Quảng Ninh,Premium,2019-03-15,true
-6502672,DND062663,Nguyễn Kim Quỳnh,40,Female,Hà Nội,Basic,2018-08-08,true
+06502672,DND062663,Nguyễn Kim Quỳnh,40,Female,Hà Nội,Basic,2018-08-08,true
 96813614,TIFD01911,Trần Hữu Nghĩa,45,Male,Hà Nội,Basic,2018-08-14,true
-6573333,HND352634,Bùi Văn Cường,25,Male,Hà Nội,Standard,2019-11-03,true
+06573333,HND352634,Bùi Văn Cường,25,Male,Hà Nội,Standard,2019-11-03,true
 92500627,SGH805896,Nguyễn Mỹ Mai,36,Female,Lâm Đồng,Basic,2019-08-19,true
 93673897,STFD15049,Hồ Kim Quỳnh,53,Female,Hà Nội,Basic,2020-01-23,true
 94371170,SGH792899,Nguyễn Ngọc Giang,70,Female,Hà Nội,Standard,2020-03-19,true
@@ -700,7 +700,7 @@ user_id,contract_id,full_name,age,gender,city,package,joined_date,is_active
 93684995,HNJ068268,Lê Thành Long,26,Male,TP. Hồ Chí Minh,Standard,2020-04-23,true
 99802154,SGH782534,Nguyễn Minh Dung,49,Female,TP. Hồ Chí Minh,Standard,2019-11-23,true
 46136601,THFD35231,Lê Khánh Ngân,34,Female,Đà Nẵng,Premium,2020-05-12,true
-6449427,SGH779318,Huỳnh Hữu Tùng,53,Male,TP. Hồ Chí Minh,Standard,2020-09-27,true
+06449427,SGH779318,Huỳnh Hữu Tùng,53,Male,TP. Hồ Chí Minh,Standard,2020-09-27,true
 46479500,HNH388349,Đỗ Thành Hải,27,Male,TP. Hồ Chí Minh,Standard,2021-06-13,false
 91808413,SGB200372,Dương Công Hiếu,64,Male,TP. Hồ Chí Minh,Basic,2019-08-12,true
 49369104,HNJ141671,Phan Ngọc Tâm,44,Female,TP. Hồ Chí Minh,Standard,2021-03-30,true
@@ -708,11 +708,11 @@ user_id,contract_id,full_name,age,gender,city,package,joined_date,is_active
 49322519,HNJ085760,Lê Gia Huy,20,Male,Hà Nội,Premium,2021-07-03,true
 92887676,DAFD29656,Nguyễn Hoàng Phong,34,Male,Hải Phòng,Standard,2019-03-13,false
 45964080,SGH795817,Vũ Công Tùng,50,Male,Quảng Ninh,Standard,2021-06-12,true
-6755830,HND712760,Lê Đức Hoàng,18,Male,Cần Thơ,Standard,2018-11-05,true
+06755830,HND712760,Lê Đức Hoàng,18,Male,Cần Thơ,Standard,2018-11-05,true
 41827730,LDFD30614,Dương Hữu Thắng,41,Male,TP. Hồ Chí Minh,Basic,2019-02-21,true
 43076463,BDH017246,Nguyễn Hữu Duy,29,Male,TP. Hồ Chí Minh,Standard,2019-01-29,true
 49524487,SGH384325,Lê Gia Thắng,39,Male,TP. Hồ Chí Minh,Standard,2018-03-17,true
-917491,QNFD45793,Vũ Thị Thảo,44,Female,Bình Dương,Basic,2020-09-22,false
+0917491,QNFD45793,Vũ Thị Thảo,44,Female,Bình Dương,Basic,2020-09-22,false
 49085442,HNH807003,Trần Hữu Bảo,49,Male,Thừa Thiên Huế,Basic,2020-04-13,true
 92149022,SGH286405,Nguyễn Ngọc Nhung,26,Female,Hà Nội,Basic,2022-02-13,true
 94567211,HND053047,Đỗ Mỹ Hoa,42,Female,TP. Hồ Chí Minh,Standard,2020-10-13,true
@@ -739,7 +739,7 @@ user_id,contract_id,full_name,age,gender,city,package,joined_date,is_active
 49777369,KTFD10102,Nguyễn Văn Khoa,20,Male,Hà Nội,Basic,2019-04-26,true
 92091265,HNJ082930,Hồ Khánh Tâm,36,Female,Hà Nội,Basic,2022-03-13,false
 43855661,SGH768928,Nguyễn Mỹ Châu,35,Female,TP. Hồ Chí Minh,Basic,2021-04-03,true
-6455064,THFD04799,Lê Đức Cường,33,Male,TP. Hồ Chí Minh,Basic,2019-10-12,false
+06455064,THFD04799,Lê Đức Cường,33,Male,TP. Hồ Chí Minh,Basic,2019-10-12,false
 5456068,SGH959840,Ngô Quốc Trung,25,Male,Quảng Ninh,Basic,2020-01-09,true
 96246084,QAFD08895,Đỗ Minh Ngân,30,Female,Cần Thơ,Basic,2019-10-04,false
 99842234,HTFD16208,Võ Kim Châu,39,Female,TP. Hồ Chí Minh,Basic,2019-01-22,true
@@ -749,7 +749,7 @@ user_id,contract_id,full_name,age,gender,city,package,joined_date,is_active
 91554643,DNH002428,Đỗ Hoàng Hải,23,Male,Quảng Ninh,Basic,2020-05-02,true
 40730098,HPH030013,Trần Văn Khang,42,Male,Hà Nội,Premium,2021-10-27,true
 45557938,SGH665945,Nguyễn Hữu Nghĩa,35,Male,Hải Phòng,Basic,2021-12-20,false
-6476129,CTFD34079,Nguyễn Phương Châu,27,Female,Nghệ An,Premium,2021-09-05,false
+06476129,CTFD34079,Nguyễn Phương Châu,27,Female,Nghệ An,Premium,2021-09-05,false
 91712888,NBFD09070,Nguyễn Thanh Uyên,28,Female,Bình Dương,Basic,2018-04-10,true
 90750437,SGH344345,Hoàng Khánh Loan,30,Female,Bà Rịa - Vũng Tàu,Premium,2018-07-09,true
 90367382,HPFD96931,Nguyễn Bảo Thu,40,Female,TP. Hồ Chí Minh,Standard,2020-04-04,true
@@ -781,12 +781,12 @@ user_id,contract_id,full_name,age,gender,city,package,joined_date,is_active
 93634310,SGH553442,Lê Hữu Tài,41,Male,TP. Hồ Chí Minh,Basic,2019-04-10,true
 92850730,SGFD79158,Trần Văn Tuấn,35,Male,Hải Phòng,Standard,2021-02-14,true
 49144808,BDFD89632,Lê Kim Trâm,42,Female,TP. Hồ Chí Minh,Basic,2022-03-28,true
-6417247,BGFD52085,Nguyễn Mỹ Châu,48,Female,Khánh Hòa,Premium,2020-11-04,true
+06417247,BGFD52085,Nguyễn Mỹ Châu,48,Female,Khánh Hòa,Premium,2020-11-04,true
 49302324,VPFD14908,Lê Công Phong,46,Male,Khánh Hòa,Basic,2022-02-09,true
 44555675,HNH838695,Nguyễn Thanh My,36,Female,Đồng Nai,Basic,2020-05-01,true
 42218960,HNH065337,Trần Thành Toàn,35,Male,Hà Nội,Standard,2022-03-26,true
 91466302,DAH018599,Phạm Bảo Trang,44,Female,Quảng Ninh,Premium,2019-04-13,false
-925311,VPFD15856,Võ Thành An,45,Male,TP. Hồ Chí Minh,Basic,2020-06-25,true
+0925311,VPFD15856,Võ Thành An,45,Male,TP. Hồ Chí Minh,Basic,2020-06-25,true
 1215029,QNFD59635,Nguyễn Phương Lan,43,Female,TP. Hồ Chí Minh,Standard,2020-04-02,true
 99510401,HDFD84508,Lý Khánh Châu,35,Female,Lâm Đồng,Standard,2021-07-17,true
 94642681,BNFD16246,Lê Bảo Vân,29,Female,Cần Thơ,Basic,2021-10-26,true
@@ -800,10 +800,10 @@ user_id,contract_id,full_name,age,gender,city,package,joined_date,is_active
 42719267,HNH809669,Hoàng Khánh Hằng,31,Female,Đồng Nai,Standard,2019-12-19,true
 96686383,TQFD14591,Bùi Minh Dũng,52,Male,Hà Nội,Basic,2019-11-03,true
 92836939,DNFD57980,Nguyễn Gia Việt,39,Male,Thừa Thiên Huế,Basic,2020-04-23,true
-6500432,VPFD23528,Phạm Gia Sơn,38,Male,Hà Nội,Basic,2021-02-18,true
+06500432,VPFD23528,Phạm Gia Sơn,38,Male,Hà Nội,Basic,2021-02-18,true
 49995134,SGFD44496,Lê Anh Toàn,35,Male,TP. Hồ Chí Minh,Standard,2020-09-29,true
-297847,AGFD14459,Đặng Công Vinh,25,Male,TP. Hồ Chí Minh,Basic,2020-12-19,true
-6784974,HNH504721,Hoàng Phương Yến,27,Female,TP. Hồ Chí Minh,Standard,2018-09-01,true
+0297847,AGFD14459,Đặng Công Vinh,25,Male,TP. Hồ Chí Minh,Basic,2020-12-19,true
+06784974,HNH504721,Hoàng Phương Yến,27,Female,TP. Hồ Chí Minh,Standard,2018-09-01,true
 44660523,DNFD31623,Trần Quốc Long,29,Male,TP. Hồ Chí Minh,Basic,2019-09-14,true
 98068285,DBFD03612,Lê Thị Yến,42,Female,Đồng Nai,Basic,2019-09-17,true
 41690295,QAFD08994,Dương Văn Nam,31,Male,Hà Nội,Standard,2020-09-12,false
@@ -812,8 +812,8 @@ user_id,contract_id,full_name,age,gender,city,package,joined_date,is_active
 96551101,DTFD25897,Võ Kim Thảo,23,Female,Hải Phòng,Standard,2019-07-23,true
 49995810,DAFD39319,Hoàng Ngọc Phương,18,Female,TP. Hồ Chí Minh,Premium,2021-02-19,true
 91828208,SGH708263,Huỳnh Mỹ Hạnh,18,Female,TP. Hồ Chí Minh,Premium,2022-03-18,true
-6537923,BDH022023,Hồ Minh Hoàng,40,Male,Đồng Nai,Standard,2021-12-16,true
-6806171,DLD022572,Trần Bảo Nhung,18,Female,Hà Nội,Basic,2018-04-03,true
+06537923,BDH022023,Hồ Minh Hoàng,40,Male,Đồng Nai,Standard,2021-12-16,true
+06806171,DLD022572,Trần Bảo Nhung,18,Female,Hà Nội,Basic,2018-04-03,true
 8390061,BDFD30929,Lê Minh Chi,37,Female,Bà Rịa - Vũng Tàu,Standard,2018-08-23,true
 46787846,HNJ010725,Đỗ Hữu Duy,52,Male,TP. Hồ Chí Minh,Premium,2019-09-21,true
 94772238,VTAAA3646,Trần Bảo Dung,31,Female,TP. Hồ Chí Minh,Premium,2019-10-18,true
@@ -823,7 +823,7 @@ user_id,contract_id,full_name,age,gender,city,package,joined_date,is_active
 97113980,HNH784613,Lê Anh Cường,32,Male,Hà Nội,Standard,2021-07-26,true
 93669454,BDFD41767,Nguyễn Thanh Nhi,50,Female,TP. Hồ Chí Minh,Standard,2020-05-17,false
 99485287,DTFD24459,Vũ Thu Anh,33,Female,Quảng Ninh,Basic,2018-05-04,true
-6446528,HNH418028,Lê Phương Trâm,41,Female,TP. Hồ Chí Minh,Basic,2021-07-18,true
+06446528,HNH418028,Lê Phương Trâm,41,Female,TP. Hồ Chí Minh,Basic,2021-07-18,true
 49602919,BGFD61922,Nguyễn Gia Toàn,57,Male,Đồng Nai,Standard,2018-09-09,false
 97543517,DAH022543,Nguyễn Khánh Ngân,56,Female,Đà Nẵng,Premium,2019-10-14,true
 661539,THD030421,Võ Thành Khoa,18,Male,Hà Nội,Standard,2019-03-08,true
@@ -842,8 +842,8 @@ user_id,contract_id,full_name,age,gender,city,package,joined_date,is_active
 45335959,KTD006146,Hồ Thị Thảo,47,Female,TP. Hồ Chí Minh,Basic,2019-04-08,true
 95112443,NND008726,Vũ Hữu An,34,Male,Hà Nội,Basic,2020-09-09,true
 95550324,HND064843,Ngô Minh Hằng,18,Female,Đồng Nai,Standard,2018-08-09,true
-6504355,SGH338754,Nguyễn Hoàng Tài,41,Male,Bình Dương,Standard,2020-06-17,true
-6027901,BGFD12068,Nguyễn Văn Minh,49,Male,Bình Dương,Basic,2019-10-04,true
+06504355,SGH338754,Nguyễn Hoàng Tài,41,Male,Bình Dương,Standard,2020-06-17,true
+06027901,BGFD12068,Nguyễn Văn Minh,49,Male,Bình Dương,Basic,2019-10-04,true
 90580687,TBD018704,Phan Gia Cường,25,Male,Hải Phòng,Standard,2018-07-28,true
 44452186,VLFD18525,Nguyễn Hoàng Tuấn,38,Male,Hải Phòng,Basic,2020-04-21,true
 45252076,SGH692530,Lý Khánh Oanh,51,Female,Hà Nội,Premium,2018-07-27,true
@@ -856,7 +856,7 @@ user_id,contract_id,full_name,age,gender,city,package,joined_date,is_active
 47515797,NAD017779,Trần Khánh Nhung,27,Female,TP. Hồ Chí Minh,Basic,2019-11-19,true
 46880683,HPFD67416,Nguyễn Văn Thắng,28,Male,Hải Phòng,Basic,2019-04-02,true
 99522333,HUFD32957,Đỗ Thành Tùng,28,Male,Đồng Nai,Basic,2022-02-24,true
-6579654,SGH877969,Hoàng Hữu Duy,44,Male,Hà Nội,Standard,2019-08-19,false
+06579654,SGH877969,Hoàng Hữu Duy,44,Male,Hà Nội,Standard,2019-08-19,false
 40589872,DAFD27267,Nguyễn Minh Hiếu,47,Male,Cần Thơ,Basic,2019-08-05,true
 42055786,NBFD13400,Nguyễn Đức Việt,56,Male,Quảng Ninh,Basic,2019-06-21,true
 42272294,SGJ115450,Hồ Hữu Khoa,33,Male,Bình Dương,Standard,2019-03-07,false
@@ -873,7 +873,7 @@ user_id,contract_id,full_name,age,gender,city,package,joined_date,is_active
 658410,SGH501153,Vũ Hữu Tùng,52,Male,Quảng Ninh,Basic,2019-07-21,true
 5046608,SGD101585,Nguyễn Thành Hiếu,32,Male,Đồng Nai,Standard,2021-10-14,true
 49460755,QIFD10890,Nguyễn Mỹ Yến,44,Female,TP. Hồ Chí Minh,Basic,2019-06-19,true
-393163,SGJ113824,Lê Bảo Trâm,36,Female,Hải Phòng,Premium,2021-04-02,false
+0393163,SGJ113824,Lê Bảo Trâm,36,Female,Hải Phòng,Premium,2021-04-02,false
 43623066,HNH792602,Nguyễn Thanh Thảo,34,Female,TP. Hồ Chí Minh,Basic,2022-03-15,true
 97625246,HNJ140965,Lê Kim Lan,33,Female,Bình Dương,Standard,2018-06-25,true
 49520755,SGFD84049,Hoàng Văn Long,43,Male,Hà Nội,Basic,2018-10-12,false
@@ -898,19 +898,19 @@ user_id,contract_id,full_name,age,gender,city,package,joined_date,is_active
 99470127,HND448666,Ngô Quốc Việt,37,Male,TP. Hồ Chí Minh,Basic,2018-11-27,true
 97698002,HPH025287,Nguyễn Văn Thịnh,38,Male,TP. Hồ Chí Minh,Basic,2019-07-14,true
 49512419,HNH870783,Võ Công Hiếu,29,Male,Đồng Nai,Standard,2020-06-24,true
-6572611,KTFD09379,Lê Minh My,18,Female,Đà Nẵng,Basic,2018-04-18,true
+06572611,KTFD09379,Lê Minh My,18,Female,Đà Nẵng,Basic,2018-04-18,true
 94550575,HPFD53285,Nguyễn Thành Đạt,37,Male,TP. Hồ Chí Minh,Basic,2019-05-04,true
 94176141,HTD005676,Nguyễn Thanh Vân,38,Female,Bình Dương,Standard,2018-07-17,true
-6590056,TBFD12434,Lê Công Dũng,29,Male,Đà Nẵng,Premium,2019-11-01,true
+06590056,TBFD12434,Lê Công Dũng,29,Male,Đà Nẵng,Premium,2019-11-01,true
 96496864,CTD011013,Nguyễn Minh Dũng,50,Male,Hà Nội,Basic,2020-01-01,true
 8761731,HNH727054,Nguyễn Anh Hoàng,31,Male,Đà Nẵng,Basic,2018-05-16,false
 99712440,HUFD35096,Đỗ Hoàng Phong,29,Male,Cần Thơ,Standard,2018-07-28,false
 44039008,HNH726902,Trần Ngọc Oanh,53,Female,Hải Phòng,Premium,2019-10-27,true
-6090033,SGH736522,Vũ Thành Vinh,34,Male,Hà Nội,Basic,2021-09-26,true
+06090033,SGH736522,Vũ Thành Vinh,34,Male,Hà Nội,Basic,2021-09-26,true
 44018503,HNH311435,Lê Mỹ Phương,38,Female,Lâm Đồng,Basic,2022-02-28,true
 45191979,HNJ101497,Trần Thanh Thảo,51,Female,Cần Thơ,Standard,2020-05-27,true
 49687968,DNFD90751,Trần Minh Duy,37,Male,Quảng Ninh,Standard,2020-02-09,false
-6042209,SGH883635,Trần Thu Hoa,39,Female,Đà Nẵng,Standard,2019-10-13,true
+06042209,SGH883635,Trần Thu Hoa,39,Female,Đà Nẵng,Standard,2019-10-13,true
 2097684,LSD002670,Vũ Minh Thu,38,Female,Hà Nội,Basic,2018-02-18,true
 49193146,BNFD00539,Nguyễn Thanh Oanh,54,Female,Hà Nội,Basic,2020-02-21,true
 47528041,CBFD04400,Phạm Hữu Hiếu,32,Male,TP. Hồ Chí Minh,Basic,2018-04-17,true
@@ -928,7 +928,7 @@ user_id,contract_id,full_name,age,gender,city,package,joined_date,is_active
 2020851,SGD232003,Nguyễn Thị Dung,21,Female,Hà Nội,Standard,2018-07-09,false
 49243287,QNFD46564,Nguyễn Gia Hải,18,Male,TP. Hồ Chí Minh,Basic,2020-05-24,false
 820613,QNFD46983,Lê Khánh Hương,18,Female,Cần Thơ,Basic,2022-02-12,true
-6883661,HNH814532,Trần Thu Hoa,48,Female,TP. Hồ Chí Minh,Standard,2022-03-14,true
+06883661,HNH814532,Trần Thu Hoa,48,Female,TP. Hồ Chí Minh,Standard,2022-03-14,true
 91681193,SGH766260,Nguyễn Anh An,51,Male,Hà Nội,Standard,2018-07-18,true
 2024597,DAH001717,Trần Đức Toàn,43,Male,TP. Hồ Chí Minh,Basic,2018-10-03,false
 40699145,HPH010764,Ngô Minh Hải,43,Male,Cần Thơ,Basic,2019-02-16,false
@@ -938,7 +938,7 @@ user_id,contract_id,full_name,age,gender,city,package,joined_date,is_active
 98597397,HUFD05407,Đỗ Minh Yến,26,Female,Hà Nội,Basic,2020-09-22,false
 49977313,STAAA0589,Ngô Thanh Linh,38,Female,Hà Nội,Standard,2021-09-24,false
 42847977,BGFD56983,Hồ Ngọc Anh,44,Female,Đồng Nai,Premium,2020-07-24,true
-298089,HNH577382,Phạm Quốc Toàn,28,Male,Đồng Nai,Basic,2022-03-19,true
+0298089,HNH577382,Phạm Quốc Toàn,28,Male,Đồng Nai,Basic,2022-03-19,true
 44873519,SGH044832,Phạm Mỹ Mai,48,Female,Nghệ An,Standard,2021-09-14,true
 49084618,HNH726467,Nguyễn Thành Thịnh,66,Male,TP. Hồ Chí Minh,Basic,2020-06-28,true
 47180833,HNH945075,Trần Bảo Yến,58,Female,Thừa Thiên Huế,Standard,2020-09-02,true
@@ -959,7 +959,7 @@ user_id,contract_id,full_name,age,gender,city,package,joined_date,is_active
 5298631,HNH513376,Dương Thu Uyên,50,Female,Cần Thơ,Basic,2020-09-25,true
 1753153,QNFD99663,Nguyễn Thị Nhi,27,Female,Lâm Đồng,Standard,2020-03-14,true
 94589708,HND370300,Trần Minh Tâm,50,Female,Hải Phòng,Standard,2019-02-04,true
-6576937,VTFD91252,Hồ Hoàng Vinh,46,Male,Hà Nội,Basic,2018-04-21,true
+06576937,VTFD91252,Hồ Hoàng Vinh,46,Male,Hà Nội,Basic,2018-04-21,true
 3112542,HUFD46549,Trần Thu Hạnh,22,Female,Bình Dương,Basic,2019-03-23,true
 48088727,QNFD43892,Dương Hoàng Dũng,41,Male,Hà Nội,Premium,2021-10-21,true
 44128564,TNFD36402,Nguyễn Hữu Long,18,Male,TP. Hồ Chí Minh,Basic,2020-08-28,false
@@ -981,7 +981,7 @@ user_id,contract_id,full_name,age,gender,city,package,joined_date,is_active
 547777,HNH704687,Võ Công Tài,44,Male,Hà Nội,Basic,2018-12-02,false
 91886116,HNH876556,Nguyễn Hoàng Hoàng,34,Male,Hải Phòng,Basic,2018-06-08,true
 41529406,HNH942123,Trần Quốc Duy,49,Male,TP. Hồ Chí Minh,Basic,2019-04-08,false
-6877467,AGFD37051,Nguyễn Hữu Hải,35,Male,Đồng Nai,Basic,2020-12-14,true
+06877467,AGFD37051,Nguyễn Hữu Hải,35,Male,Đồng Nai,Basic,2020-12-14,true
 43983358,GLFD25709,Dương Minh Nhi,27,Female,Đà Nẵng,Premium,2019-07-10,true
 5003078,DNFD16697,Lê Thu Linh,28,Female,Hà Nội,Premium,2022-02-27,true
 92978572,QNFD66284,Trần Thị Quỳnh,19,Female,Cần Thơ,Standard,2020-11-17,true

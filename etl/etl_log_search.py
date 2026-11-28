@@ -21,6 +21,7 @@ from etl_keyword_category import run as build_keyword_mapping
 # ─── Config ───────────────────────────────────────────────────────────────────
 BASE_PATH   = os.getenv("LOG_SEARCH_PATH", "/Users/TuLe/Data_Engineer/DE/dataset/extracted_data/Dataset/log_search")
 OUTPUT_PATH = os.getenv("OUTPUT_PATH", "/Users/TuLe/Data_Engineer/customer360/data")
+MAPPING_CACHE = os.getenv("KEYWORD_MAPPING_CACHE")
 
 MONTH_DATE_CONFIG: dict[str, list[str]] = {
     "t6": ["20220601", "20220602"],
@@ -111,6 +112,7 @@ def compare_months(cat_t6: DataFrame, cat_t7: DataFrame) -> DataFrame:
              .otherwise(F.concat_ws(" | ", F.col("category_t6"), F.col("category_t7"))))
     )
 
+
 def run_pipeline():
     spark = get_spark()
     log.info("=== ETL Log Search START ===")
@@ -123,12 +125,21 @@ def run_pipeline():
 
     # Gọi module mapping riêng biệt
     keywords = get_distinct_keywords(most_t6, most_t7)
-    mapping_pdf = build_keyword_mapping(keywords)
-
+    if MAPPING_CACHE:
+        mapping_pdf = pd.read_csv(MAPPING_CACHE, dtype=str, keep_default_na=False)
+        missing = set(keywords) - set(mapping_pdf["keyword"])
+        log.info(f"Reuse mapping {MAPPING_CACHE}: {len(missing):,} keywords chưa có -> Other")
+    else:
+        mapping_pdf = build_keyword_mapping(keywords)
+    mapping_pdf = mapping_pdf.drop_duplicates(subset="keyword")    
+                 
     cat_t6 = apply_category(spark, most_t6, mapping_pdf)
     cat_t7 = apply_category(spark, most_t7, mapping_pdf)
 
     final = compare_months(cat_t6, cat_t7)
+    dup = final.groupBy("user_id").count().filter(F.col("count") >= 2).count()
+    if dup > 0:
+        raise ValueError(f"{dup:,} user_id bị trùng sau compare_months")
     final.show(10, truncate=False)
 
     out = os.path.join(OUTPUT_PATH, "fact_search_behavior.csv")
