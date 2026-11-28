@@ -97,15 +97,19 @@ def compare_months(cat_t6: DataFrame, cat_t7: DataFrame) -> DataFrame:
     t7 = cat_t7.select("user_id",
                         F.col("most_search").alias("most_search_t7"),
                         F.col("category").alias("category_t7"))
+    t6_null = F.col("category_t6").isNull()
+    t7_null = F.col("category_t7").isNull()
     return (
         t6.join(t7, on="user_id", how="outer")
         .withColumn("type",
-            F.when(F.col("category_t6") == F.col("category_t7"), "Same").otherwise("Changed"))
+            F.when(t7_null, "Only_T6")
+             .when(t6_null, "Only_T7")
+             .when(F.col("category_t6") == F.col("category_t7"), "Same")
+             .otherwise("Changed"))
         .withColumn("group",
             F.when(F.col("category_t6") == F.col("category_t7"), F.col("category_t6"))
-             .otherwise(F.concat(F.col("category_t6"), F.lit(" | "), F.col("category_t7"))))
+             .otherwise(F.concat_ws(" | ", F.col("category_t6"), F.col("category_t7"))))
     )
-
 
 def run_pipeline():
     spark = get_spark()
