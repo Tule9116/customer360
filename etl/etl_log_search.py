@@ -131,7 +131,7 @@ def run_pipeline():
         log.info(f"Reuse mapping {MAPPING_CACHE}: {len(missing):,} keywords chưa có -> Other")
     else:
         mapping_pdf = build_keyword_mapping(keywords)
-    mapping_pdf = mapping_pdf.drop_duplicates(subset="keyword")    
+    mapping_pdf = mapping_pdf.drop_duplicates(subset="keyword")
                  
     cat_t6 = apply_category(spark, most_t6, mapping_pdf)
     cat_t7 = apply_category(spark, most_t7, mapping_pdf)

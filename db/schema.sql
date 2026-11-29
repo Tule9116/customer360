@@ -2,10 +2,19 @@
 -- Customer 360 – Supabase Schema
 -- ============================================================
 -- Chạy file này trong Supabase SQL Editor
+-- 0. Xoá bản cũ (dữ liệu sẽ nạp lại từ CSV). CASCADE: xoá kèm FK/view phụ thuộc
+DROP VIEW  IF EXISTS vw_customer_360;
+DROP TABLE IF EXISTS fact_content_behavior, fact_search_behavior, dim_customer,
+                     dim_user, dim_keyword_category, mart_content_category CASCADE;
 
--- 1. Bảng khách hàng (fake data 10-20 người)
-CREATE TABLE IF NOT EXISTS dim_customer (
-    user_id         TEXT PRIMARY KEY,
+-- 1. Mọi user có tìm kiếm (thin dimension)
+CREATE TABLE dim_user (
+    user_id     TEXT PRIMARY KEY
+);
+
+-- 2. Khách đã ký hợp đồng (1000 khách giả lập) — mỗi customer là 1 user
+CREATE TABLE dim_customer (
+    user_id         TEXT PRIMARY KEY REFERENCES dim_user(user_id),
     contract_id     TEXT UNIQUE,          -- link sang log_content
     full_name       TEXT NOT NULL,
     age             INT,
@@ -17,22 +26,22 @@ CREATE TABLE IF NOT EXISTS dim_customer (
     created_at      TIMESTAMPTZ DEFAULT NOW()
 );
 
--- 2. Hành vi tìm kiếm (từ etl_log_search)
-CREATE TABLE IF NOT EXISTS fact_search_behavior (
+-- 3. Hành vi tìm kiếm (từ etl_log_search) — toàn bộ user, FK sang dim_user
+CREATE TABLE fact_search_behavior (
     id              BIGSERIAL PRIMARY KEY,
-    user_id         TEXT REFERENCES dim_customer(user_id),
+    user_id         TEXT REFERENCES dim_user(user_id),
     most_search_t6  TEXT,
     category_t6     TEXT,
     most_search_t7  TEXT,
     category_t7     TEXT,
-    type            TEXT CHECK (type IN ('Same', 'Changed')),
+    type            TEXT CHECK (type IN ('Only_T6', 'Only_T7', 'Same', 'Changed')),
     "group"         TEXT,
     etl_date        DATE DEFAULT CURRENT_DATE,
     created_at      TIMESTAMPTZ DEFAULT NOW()
 );
 
--- 3. Hành vi xem nội dung (từ etl_log_content)
-CREATE TABLE IF NOT EXISTS fact_content_behavior (
+-- 4. Hành vi xem nội dung (từ etl_log_content) — chỉ hợp đồng của dim_customer
+CREATE TABLE fact_content_behavior (
     id                  BIGSERIAL PRIMARY KEY,
     contract_id         TEXT REFERENCES dim_customer(contract_id),
     total_truyen_hinh   BIGINT DEFAULT 0,
@@ -49,15 +58,26 @@ CREATE TABLE IF NOT EXISTS fact_content_behavior (
     created_at          TIMESTAMPTZ DEFAULT NOW()
 );
 
--- 4. Bảng mapping keyword → category (output của etl_keyword_category)
-CREATE TABLE IF NOT EXISTS dim_keyword_category (
+-- 5. Bảng mapping keyword → category (output của etl_keyword_category)
+CREATE TABLE dim_keyword_category (
     keyword     TEXT PRIMARY KEY,
     category    TEXT NOT NULL,
-    source      TEXT CHECK (source IN ('dictionary', 'regex', 'ollama')),
+    source      TEXT CHECK (source IN ('dictionary', 'regex', 'ollama', 'Claude')),
     created_at  TIMESTAMPTZ DEFAULT NOW()
 );
 
--- 5. View tổng hợp Customer 360 (join tất cả)
+-- 6. M2 — mart tính sẵn bằng Python (content đầy đủ chỉ có ở local); PK = grain
+CREATE TABLE mart_content_category (
+    category TEXT,
+    period_start DATE,
+    period_end DATE,
+    n_contracts_watched INT,
+    total_hours NUMERIC(12,2),
+    n_contracts_most_watch INT,
+    PRIMARY KEY (category,period_start,period_end)
+);
+
+-- 7. View tổng hợp Customer 360 (join tất cả)
 CREATE OR REPLACE VIEW vw_customer_360 AS
 SELECT
     c.user_id,
@@ -92,3 +112,26 @@ LEFT JOIN fact_content_behavior b ON c.contract_id = b.contract_id;
 -- Index để query nhanh
 CREATE INDEX IF NOT EXISTS idx_search_user_id   ON fact_search_behavior(user_id);
 CREATE INDEX IF NOT EXISTS idx_content_contract ON fact_content_behavior(contract_id);
+
+-- 8. M1 — thể loại được nhiều user tìm nhất, theo tháng (grain: 1 tháng × 1 category)
+CREATE OR REPLACE VIEW mart_search_top_category AS
+SELECT 'T6' AS month, category_t6 AS category, COUNT(*) AS n_users
+FROM fact_search_behavior
+WHERE category_t6 IS NOT NULL
+GROUP BY category_t6
+UNION ALL
+SELECT 'T7' AS month, category_t7 AS category, COUNT(*) AS n_users
+FROM fact_search_behavior
+WHERE category_t7 IS NOT NULL
+GROUP BY category_t7;
+
+-- 9. M3 — dịch chuyển T6 → T7 (grain: 1 cặp category_t6 → category_t7)
+CREATE OR REPLACE VIEW mart_search_transition AS
+SELECT
+    category_t6,
+    category_t7,
+    COUNT(*) AS n_users,
+    ROUND(100.0 * COUNT(*) / SUM(COUNT(*)) OVER (PARTITION BY category_t6), 1) AS pct_of_t6
+FROM fact_search_behavior
+WHERE type IN ('Same', 'Changed')
+GROUP BY category_t6,category_t7;
