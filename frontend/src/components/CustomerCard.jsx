@@ -1,150 +1,93 @@
-const CATEGORY_COLORS = {
-  'Truyền Hình': '#3b82f6',
-  'Phim Truyện': '#8b5cf6',
-  'Thể Thao':    '#10b981',
-  'Thiếu Nhi':   '#f59e0b',
-  'Giải Trí':    '#ec4899',
+import { contentLabel } from '../lib/format'
+
+// Only_T6 / Only_T7 chỉ có dữ liệu một kỳ, không thể kết luận là "đổi"
+const SEARCH_TYPES = {
+  Same: 'Giữ nguyên thể loại',
+  Changed: 'Đã đổi thể loại',
+  Only_T6: 'Chỉ tìm kiếm ở kỳ 1–2/6',
+  Only_T7: 'Chỉ tìm kiếm ở kỳ 1–2/7',
+}
+
+const ACTIVE_LEVELS = { High: 'Cao (trên 4/7 ngày)', Low: 'Thấp (tối đa 4/7 ngày)' }
+
+const hours = (seconds) => {
+  const h = seconds / 3600
+  return h < 0.1 ? 'dưới 0.1 giờ' : `${h.toFixed(1)} giờ`
+}
+
+function Fact({ label, children }) {
+  return (
+    <div>
+      <dt>{label}</dt>
+      <dd>{children}</dd>
+    </div>
+  )
+}
+
+function SearchPeriod({ label, keyword, category }) {
+  return (
+    <div className="period">
+      <span>{label}</span>
+      <strong>{keyword ?? 'Không tìm kiếm'}</strong>
+      {category && <span>{category}</span>}
+    </div>
+  )
 }
 
 export default function CustomerCard({ data }) {
-  const categories = [
-    { label: 'Truyền Hình', value: data.total_truyen_hinh },
-    { label: 'Phim Truyện', value: data.total_phim_truyen },
-    { label: 'Thể Thao',    value: data.total_the_thao },
-    { label: 'Thiếu Nhi',   value: data.total_thieu_nhi },
-    { label: 'Giải Trí',    value: data.total_giai_tri },
-  ].filter(c => c.value)
-
-  const maxVal = Math.max(...categories.map(c => c.value), 1)
-
-  const initials = data.full_name
-    ?.split(' ')
-    .map(w => w[0])
-    .slice(-2)
-    .join('')
-    .toUpperCase() || '?'
-
-  const isActive = data.is_active
+  const watched = [
+    { name: 'Truyền hình', seconds: data.total_truyen_hinh },
+    { name: 'Phim truyện', seconds: data.total_phim_truyen },
+    { name: 'Thể thao', seconds: data.total_the_thao },
+    { name: 'Thiếu nhi', seconds: data.total_thieu_nhi },
+    { name: 'Giải trí', seconds: data.total_giai_tri },
+  ].filter((r) => r.seconds > 0).sort((a, b) => b.seconds - a.seconds)
 
   return (
-    <div className="card">
+    <article className="panel customer">
+      <header>
+        <h3>{data.full_name}</h3>
+        <p className="panel-sub">
+          {data.city} · Gói {data.package} · {data.is_active ? 'Đang hoạt động' : 'Ngừng hoạt động'}
+        </p>
+      </header>
 
-      {/* ── Hero ── */}
-      <div className="card-hero">
-        <div className="hero-content">
-          <div className="avatar">{initials}</div>
-          <div>
-            <div className="hero-name">{data.full_name}</div>
-            <div className="hero-chips">
-              <span className="chip city">📍 {data.city}</span>
-              <span className="chip package">📦 {data.package}</span>
-              <span className={`chip ${isActive ? 'active' : 'inactive'}`}>
-                {isActive ? '● Đang hoạt động' : '● Không hoạt động'}
-              </span>
-            </div>
-          </div>
-        </div>
-      </div>
+      <dl className="facts">
+        <Fact label="Mã khách hàng">{data.user_id}</Fact>
+        <Fact label="Tuổi">{data.age}</Fact>
+        <Fact label="Giới tính">{{ Male: 'Nam', Female: 'Nữ', Other: 'Khác' }[data.gender] ?? '—'}</Fact>
+        <Fact label="Ngày tham gia">{data.joined_date}</Fact>
+      </dl>
 
-      {/* ── Thông tin cá nhân ── */}
-      <section className="section">
-        <div className="section-title">
-          <span className="icon">👤</span> Thông tin cá nhân
-        </div>
-        <div className="info-grid">
-          <div className="info-item">
-            <span className="label">Tuổi</span>
-            <span className="value">{data.age}</span>
-          </div>
-          <div className="info-item">
-            <span className="label">Giới tính</span>
-            <span className="value">{data.gender}</span>
-          </div>
-          <div className="info-item">
-            <span className="label">Ngày tham gia</span>
-            <span className="value">{data.joined_date}</span>
-          </div>
-          <div className="info-item">
-            <span className="label">Mã khách hàng</span>
-            <span className="value" style={{ fontSize: '0.8rem', color: 'var(--text2)' }}>
-              {data.user_id}
-            </span>
-          </div>
+      <section>
+        <h4>Tìm kiếm: {SEARCH_TYPES[data.search_type] ?? 'Chưa có dữ liệu'}</h4>
+        <div className="periods">
+          <SearchPeriod label="1–2/6/2022" keyword={data.most_search_t6} category={data.category_t6} />
+          <SearchPeriod label="1–2/7/2022" keyword={data.most_search_t7} category={data.category_t7} />
         </div>
       </section>
 
-      {/* ── Hành vi tìm kiếm ── */}
-      <section className="section">
-        <div className="section-title">
-          <span className="icon">🔍</span> Hành vi tìm kiếm
-        </div>
-        <div className="search-grid">
-          <div className="month-box">
-            <div className="month-label">Tháng 6</div>
-            <div className="keyword">{data.most_search_t6 || '—'}</div>
-            <div className="category-tag">{data.category_t6 || '—'}</div>
-          </div>
-
-          <div className="arrow">→</div>
-
-          <div className="month-box">
-            <div className="month-label">Tháng 7</div>
-            <div className="keyword">{data.most_search_t7 || '—'}</div>
-            <div className="category-tag">{data.category_t7 || '—'}</div>
-          </div>
-
-          <div className="result-box">
-            <div className={`type-badge ${data.search_type === 'Same' ? 'same' : 'changed'}`}>
-              {data.search_type === 'Same' ? '↔ Giữ nguyên' : '↕ Đổi trend'}
-            </div>
-            <div className="group-label">{data.search_group || '—'}</div>
-          </div>
-        </div>
-      </section>
-
-      {/* ── Hành vi xem nội dung ── */}
-      <section className="section">
-        <div className="section-title">
-          <span className="icon">📺</span> Hành vi xem nội dung
-        </div>
-
-        <div className="content-summary">
-          <div className="stat-chip">
-            <span className="label">Xem nhiều nhất</span>
-            <span className="value">{data.most_watch || '—'}</span>
-          </div>
-          <div className="stat-chip">
-            <span className="label">Sở thích</span>
-            <span className="value">{data.taste || '—'}</span>
-          </div>
-          <div className="stat-chip">
-            <span className="label">Mức độ hoạt động</span>
-            <span className={`value ${data.active === 'High' ? 'active-high' : 'active-low'}`}>
-              {data.active === 'High' ? '▲ Cao' : '▼ Thấp'}
-            </span>
-          </div>
-        </div>
-
-        {categories.length > 0 && (
-          <div className="bar-chart">
-            {categories.map(c => (
-              <div key={c.label} className="bar-row">
-                <span className="bar-label">{c.label}</span>
-                <div className="bar-track">
-                  <div
-                    className="bar-fill"
-                    style={{
-                      width: `${(c.value / maxVal) * 100}%`,
-                      background: CATEGORY_COLORS[c.label] || '#3b82f6',
-                    }}
-                  />
+      <section>
+        <h4>Xem trong kỳ 1–7/4/2022</h4>
+        <dl className="facts three">
+          <Fact label="Xem nhiều nhất">{contentLabel(data.most_watch)}</Fact>
+          <Fact label="Các thể loại đã xem">{contentLabel(data.taste)}</Fact>
+          <Fact label="Mức độ xem">{ACTIVE_LEVELS[data.active] ?? 'Chưa có dữ liệu'}</Fact>
+        </dl>
+        {watched.length > 0 && (
+          <ul className="ranked">
+            {watched.map((r) => (
+              <li key={r.name}>
+                <span>{r.name}</span>
+                <div className="bar-line">
+                  <div className="bar single" style={{ width: `${(70 * r.seconds) / watched[0].seconds}%` }} />
+                  <span className="bar-num">{hours(r.seconds)}</span>
                 </div>
-                <span className="bar-value">{c.value?.toLocaleString()}s</span>
-              </div>
+              </li>
             ))}
-          </div>
+          </ul>
         )}
       </section>
-    </div>
+    </article>
   )
 }

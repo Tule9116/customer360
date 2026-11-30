@@ -1,87 +1,67 @@
-import { useState, useEffect } from 'react'
-import { supabase } from './supabase'
-import CustomerCard from './components/CustomerCard'
-import Dashboard from './components/Dashboard'
+import Overview from './components/Overview'
+import Pipeline from './components/Pipeline'
+import CustomerLookup from './components/CustomerLookup'
+import { GITHUB_URL, GRAFANA_URL } from './lib/links'
 import './App.css'
 
+const external = { target: '_blank', rel: 'noreferrer' }
+
 export default function App() {
-  const [tab, setTab] = useState('dashboard')
-  const [customers, setCustomers] = useState([])
-  const [profile, setProfile] = useState(null)
-  const [loading, setLoading] = useState(false)
-
-  useEffect(() => {
-    supabase
-      .from('dim_customer')
-      .select('user_id, full_name, city, package')
-      .order('full_name')
-      .then(({ data }) => setCustomers(data || []))
-  }, [])
-
-  async function handleSelect(e) {
-    const userId = e.target.value
-    if (!userId) return
-    setLoading(true)
-    setProfile(null)
-    const { data } = await supabase
-      .from('vw_customer_360')
-      .select('*')
-      .eq('user_id', userId)
-      .single()
-    setProfile(data)
-    setLoading(false)
-  }
-
   return (
-    <div className="app">
-      <header className="app-header">
-        <div className="header-badge">⚡ Analytics Platform</div>
-        <h1>Customer 360</h1>
-        <p>Hệ thống phân tích hành vi khách hàng toàn diện</p>
+    <div className="page">
+      <header className="masthead">
+        <div>
+          <h1>Customer 360</h1>
+          <p className="lead">
+            Khách hàng truyền hình xem gì và tìm gì, từ 1.7 triệu hợp đồng và 118 nghìn user tìm kiếm.
+            Dự án data engineering từ log thô đến dashboard.
+          </p>
+        </div>
+        <div className="actions">
+          <a className="button primary" href={GRAFANA_URL} {...external}>Mở dashboard Grafana</a>
+          <a className="button" href={GITHUB_URL} {...external}>Xem mã nguồn</a>
+        </div>
       </header>
 
-      <nav className="tab-nav">
-        <button
-          className={tab === 'dashboard' ? 'tab active' : 'tab'}
-          onClick={() => setTab('dashboard')}
-        >
-          📊 Dashboard
-        </button>
-        <button
-          className={tab === 'customer' ? 'tab active' : 'tab'}
-          onClick={() => setTab('customer')}
-        >
-          👤 Khách hàng
-        </button>
+      <nav className="toc" aria-label="Các phần của trang">
+        <a href="#ket-qua">Kết quả</a>
+        <a href="#grafana">Grafana</a>
+        <a href="#pipeline">Pipeline</a>
+        <a href="#khach-hang">Tra cứu khách hàng</a>
       </nav>
 
-      {tab === 'dashboard' && <Dashboard />}
+      <main>
+        <section id="ket-qua" aria-label="Kết quả">
+          <Overview />
+        </section>
 
-      {tab === 'customer' && (
-        <>
-          <div className="search-box">
-            <div className="search-wrap">
-              <select onChange={handleSelect} defaultValue="">
-                <option value="" disabled>Chọn khách hàng để xem profile...</option>
-                {customers.map(c => (
-                  <option key={c.user_id} value={c.user_id}>
-                    {c.full_name} — {c.city} ({c.package})
-                  </option>
-                ))}
-              </select>
-            </div>
-          </div>
+        <section id="grafana">
+          <h2>Dashboard Grafana</h2>
+          <p className="section-sub">
+            Grafana Cloud không cho nhúng dashboard vào trang khác, nên đây là ảnh chụp.
+            Bấm vào ảnh để mở bản đang chạy, không cần đăng nhập.
+          </p>
+          <a className="shot" href={GRAFANA_URL} {...external}>
+            <img
+              src="/grafana_dashboard.jpg"
+              width="2000"
+              height="1053"
+              loading="lazy"
+              alt="Dashboard Grafana gồm 3 chỉ số tổng, giờ xem theo thể loại, top 10 thể loại tìm kiếm và bảng dịch chuyển sở thích"
+            />
+          </a>
+        </section>
 
-          {loading && (
-            <div className="loading">
-              <div>Đang tải dữ liệu...</div>
-              <div className="loading-dot"><span/><span/><span/></div>
-            </div>
-          )}
+        <section id="pipeline">
+          <h2>Dữ liệu đi qua những bước nào</h2>
+          <Pipeline />
+        </section>
 
-          {profile && <CustomerCard data={profile} />}
-        </>
-      )}
+        <section id="khach-hang">
+          <h2>Tra cứu một khách hàng</h2>
+          <CustomerLookup />
+        </section>
+      </main>
     </div>
   )
 }
