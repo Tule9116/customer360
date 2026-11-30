@@ -135,3 +135,47 @@ SELECT
 FROM fact_search_behavior
 WHERE type IN ('Same', 'Changed')
 GROUP BY category_t6,category_t7;
+
+-- ============================================================
+-- 10. View cho trang React (frontend/src/components/Dashboard.jsx) — mỗi view trả về {name, value}
+--     (trước đây tạo tay trên Supabase, không lưu trong repo → bị DROP ... CASCADE xoá mất; nay lưu tại đây)
+-- ============================================================
+
+-- Tổng giờ xem theo thể loại (nghìn giờ) — từ M2 = toàn bộ 1.7M hợp đồng, 1 dòng
+CREATE OR REPLACE VIEW vw_content_totals AS
+SELECT
+    ROUND(SUM(CASE WHEN category = 'Truyen_Hinh' THEN total_hours END) / 1000, 1) AS truyen_hinh_k,
+    ROUND(SUM(CASE WHEN category = 'Phim_Truyen' THEN total_hours END) / 1000, 1) AS phim_truyen_k,
+    ROUND(SUM(CASE WHEN category = 'The_Thao'    THEN total_hours END) / 1000, 1) AS the_thao_k,
+    ROUND(SUM(CASE WHEN category = 'Thieu_Nhi'   THEN total_hours END) / 1000, 1) AS thieu_nhi_k,
+    ROUND(SUM(CASE WHEN category = 'Giai_Tri'    THEN total_hours END) / 1000, 1) AS giai_tri_k,
+    SUM(n_contracts_most_watch) AS total_records      -- mỗi hợp đồng có đúng 1 MostWatch → tổng = số hợp đồng
+FROM mart_content_category;
+
+-- Số hợp đồng theo thể loại xem nhiều nhất — từ M2 (toàn bộ dữ liệu)
+CREATE OR REPLACE VIEW vw_most_watch AS
+SELECT category AS name, n_contracts_most_watch AS value
+FROM mart_content_category
+ORDER BY value DESC;
+
+-- Top 8 tổ hợp sở thích — trên 999 hợp đồng của khách (content đầy đủ không nạp lên Supabase)
+CREATE OR REPLACE VIEW vw_taste AS
+SELECT taste AS name, COUNT(*) AS value
+FROM fact_content_behavior
+GROUP BY taste
+ORDER BY value DESC
+LIMIT 8;
+
+-- Mức độ hoạt động High/Low — trên 999 hợp đồng của khách; High trước (frontend tô xanh ô đầu, đỏ ô sau)
+CREATE OR REPLACE VIEW vw_active_level AS
+SELECT active AS name, COUNT(*) AS value
+FROM fact_content_behavior
+GROUP BY active
+ORDER BY active;
+
+-- Phân loại tìm kiếm T6 → T7 — toàn bộ 118,670 user
+CREATE OR REPLACE VIEW vw_search_type AS
+SELECT type AS name, COUNT(*) AS value
+FROM fact_search_behavior
+GROUP BY type
+ORDER BY value DESC;
