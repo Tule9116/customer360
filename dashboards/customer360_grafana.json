@@ -5,8 +5,8 @@
     "name": "lvxms9d",
     "namespace": "stacks-1944390",
     "uid": "2ec0128e-4561-4e7e-b71f-efbba3163802",
-    "resourceVersion": "2127326484893896704",
-    "generation": 22,
+    "resourceVersion": "2127341037149949952",
+    "generation": 29,
     "creationTimestamp": "2026-11-30T06:57:49Z",
     "labels": {
       "grafana.app/deprecatedInternalID": "1596997884792832"
@@ -15,7 +15,7 @@
       "grafana.app/createdBy": "user:eg5rzc5g96z28d",
       "grafana.app/saved-from-ui": "Grafana Cloud",
       "grafana.app/updatedBy": "user:eg5rzc5g96z28d",
-      "grafana.app/updatedTimestamp": "2026-11-30T08:58:52Z"
+      "grafana.app/updatedTimestamp": "2026-11-30T09:56:41Z"
     }
   },
   "spec": {
@@ -178,7 +178,7 @@
         "kind": "Panel",
         "spec": {
           "id": 2,
-          "title": "Top 10 thể loại tìm kiếm Tháng 6 và Tháng 7",
+          "title": "Top 10 thể loại tìm kiếm Tháng 6 (1-2/6) và Tháng 7 (1-2/7)",
           "description": "",
           "links": [],
           "data": {
@@ -306,7 +306,7 @@
         "kind": "Panel",
         "spec": {
           "id": 3,
-          "title": "Dịch chuyển sở thích tìm kiếm tháng 6 so với tháng 7",
+          "title": "Dịch chuyển sở thích tìm kiếm 1-2/6 so với 1-2/7",
           "description": "",
           "links": [],
           "data": {
@@ -328,7 +328,7 @@
                         "editorMode": "code",
                         "format": "table",
                         "rawQuery": true,
-                        "rawSql": "SELECT category_t6 AS \"Tháng 6\",\n       category_t7 AS \"Tháng 7\",\n       n_users     AS \"Số users chuyển\",\n       pct_of_t6   AS \"% dịch chuyển so với tháng 6\"\nFROM mart_search_transition \nWHERE  category_t6 <> category_t7\n  AND category_t6 <> 'Other'\n  AND category_t7 <> 'Other'\nORDER BY n_users DESC\nLIMIT 10;",
+                        "rawSql": "SELECT category_t6 AS \"1-2 Tháng 6\",\n       category_t7 AS \"1-2 Tháng 7\",\n       n_users     AS \"Số users chuyển\",\n       pct_of_t6   AS \"% dịch chuyển so với tháng 6\"\nFROM mart_search_transition \nWHERE  category_t6 <> category_t7\n  AND category_t6 <> 'Other'\n  AND category_t7 <> 'Other'\nORDER BY n_users DESC\nLIMIT 10;",
                         "sql": {
                           "columns": [
                             {
@@ -366,12 +366,7 @@
                 "cellHeight": "sm",
                 "showHeader": true,
                 "showRowNumbers": false,
-                "sortBy": [
-                  {
-                    "desc": true,
-                    "displayName": "Số users chuyển"
-                  }
-                ],
+                "sortBy": [],
                 "zebraStriping": false
               },
               "fieldConfig": {
@@ -440,7 +435,7 @@
         "kind": "Panel",
         "spec": {
           "id": 4,
-          "title": "% users đổi sở thích (trong 4,395 user tìm cả 2 tháng)",
+          "title": "% user đổi thể loại (trong 3,157 user có thể loại rõ ở cả 2 kỳ)",
           "description": "",
           "links": [],
           "data": {
@@ -462,7 +457,7 @@
                         "editorMode": "code",
                         "format": "table",
                         "rawQuery": true,
-                        "rawSql": "SELECT ROUND(100.0 * SUM(CASE WHEN category_t6 <> category_t7 THEN n_users END)\n             / SUM(n_users), 1) AS \"% user đổi sở thích\"\nFROM mart_search_transition;",
+                        "rawSql": "SELECT ROUND(100.0 * SUM(CASE WHEN category_t6 <> category_t7 THEN n_users END)\n             / SUM(n_users), 1) AS \"% user đổi sở thích\"\nFROM mart_search_transition\nWHERE category_t6 <> 'Other' AND category_t7 <> 'Other';",
                         "sql": {
                           "columns": [
                             {
@@ -560,7 +555,7 @@
         "kind": "Panel",
         "spec": {
           "id": 5,
-          "title": "Tổng user có tìm kiếm",
+          "title": "Tổng user có tìm kiếm (1-2/6 và 1-2/7)",
           "description": "",
           "links": [],
           "data": {

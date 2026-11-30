@@ -2,6 +2,8 @@
 -- Customer 360 – Supabase Schema
 -- ============================================================
 -- Chạy file này trong Supabase SQL Editor
+-- Phạm vi dữ liệu: tìm kiếm T6 = 1–2/6/2022, T7 = 1–2/7/2022 (2 ngày mỗi kỳ, không phải cả tháng);
+--                  xem nội dung = 1–7/4/2022
 -- 0. Xoá bản cũ (dữ liệu sẽ nạp lại từ CSV). CASCADE: xoá kèm FK/view phụ thuộc
 DROP VIEW  IF EXISTS vw_customer_360;
 DROP TABLE IF EXISTS fact_content_behavior, fact_search_behavior, dim_customer,
@@ -113,7 +115,7 @@ LEFT JOIN fact_content_behavior b ON c.contract_id = b.contract_id;
 CREATE INDEX IF NOT EXISTS idx_search_user_id   ON fact_search_behavior(user_id);
 CREATE INDEX IF NOT EXISTS idx_content_contract ON fact_content_behavior(contract_id);
 
--- 8. M1 — thể loại được nhiều user tìm nhất, theo tháng (grain: 1 tháng × 1 category)
+-- 8. M1 — thể loại được nhiều user tìm nhất, theo kỳ (grain: 1 kỳ × 1 category; cột month: 'T6' = 1–2/6, 'T7' = 1–2/7)
 CREATE OR REPLACE VIEW mart_search_top_category AS
 SELECT 'T6' AS month, category_t6 AS category, COUNT(*) AS n_users
 FROM fact_search_behavior
@@ -125,7 +127,8 @@ FROM fact_search_behavior
 WHERE category_t7 IS NOT NULL
 GROUP BY category_t7;
 
--- 9. M3 — dịch chuyển T6 → T7 (grain: 1 cặp category_t6 → category_t7)
+-- 9. M3 — dịch chuyển 1–2/6 → 1–2/7 (grain: 1 cặp category_t6 → category_t7)
+--    Gồm cả cặp có 'Other' (chưa rõ thể loại): loại Other trước khi tính % user đổi thể loại
 CREATE OR REPLACE VIEW mart_search_transition AS
 SELECT
     category_t6,
@@ -173,7 +176,7 @@ FROM fact_content_behavior
 GROUP BY active
 ORDER BY active;
 
--- Phân loại tìm kiếm T6 → T7 — toàn bộ 118,670 user
+-- Phân loại tìm kiếm 1–2/6 → 1–2/7 — toàn bộ 118,670 user
 CREATE OR REPLACE VIEW vw_search_type AS
 SELECT type AS name, COUNT(*) AS value
 FROM fact_search_behavior

@@ -1,7 +1,7 @@
 """
 ETL: Log Search → fact_search_behavior
 =======================================
-Đọc parquet log_search → tìm most_search per user per tháng
+Đọc parquet log_search → tìm most_search per user per kỳ (t6 = 1–2/6/2022, t7 = 1–2/7/2022)
 → gọi etl_keyword_category để map category
 → so sánh t6 vs t7 → lưu CSV + Supabase
 """
@@ -23,6 +23,8 @@ BASE_PATH   = os.getenv("LOG_SEARCH_PATH", "/Users/TuLe/Data_Engineer/DE/dataset
 OUTPUT_PATH = os.getenv("OUTPUT_PATH", "/Users/TuLe/Data_Engineer/customer360/data")
 MAPPING_CACHE = os.getenv("KEYWORD_MAPPING_CACHE")
 
+# Mỗi kỳ chỉ lấy 2 ngày, KHÔNG phải cả tháng: mapping từ khoá mới phủ 4 ngày này.
+# Chạy thử 7 ngày/kỳ: 58,260 từ khoá chưa có mapping, nhóm Other tăng từ ~15% lên ~30% → chưa dùng.
 MONTH_DATE_CONFIG: dict[str, list[str]] = {
     "t6": ["20220601", "20220602"],
     "t7": ["20220701", "20220702"],
