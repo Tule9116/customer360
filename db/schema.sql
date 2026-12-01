@@ -140,7 +140,8 @@ WHERE type IN ('Same', 'Changed')
 GROUP BY category_t6,category_t7;
 
 -- ============================================================
--- 10. View cho trang React (frontend/src/components/Dashboard.jsx) — mỗi view trả về {name, value}
+-- 10. View cho trang React. Trang hiện tại (frontend/src/lib/data.js) chỉ dùng vw_content_totals trong mục này.
+--     4 view còn lại (trả về {name, value}) là của trang cũ, hiện không dùng.
 --     (trước đây tạo tay trên Supabase, không lưu trong repo → bị DROP ... CASCADE xoá mất; nay lưu tại đây)
 -- ============================================================
 

@@ -43,6 +43,7 @@ A user's category is the category of the keyword they searched for most in that 
 flowchart TD
     S["Search logs (Parquet)"] --> ES["etl_log_search.py<br/>PySpark"]
     K["Keyword → category mapping"] --> ES
+    K -->|"40,481 keywords"| L
     C["Viewing logs (JSON)"] --> EC["etl_log_content.py<br/>PySpark"]
     EC -->|"1.7M rows"| M["build_marts.py<br/>pandas"]
     ES -->|"118,670 users"| L["load_to_supabase.py"]
@@ -111,7 +112,7 @@ The rules are in [`db/access.sql`](db/access.sql). The password in that file is 
 | Client | Access |
 |---|---|
 | **Grafana** (`grafana_reader`) | Has been granted `SELECT` on the three marts only |
-| **Website** (public `anon` key) | Reads the synthetic `dim_customer` table and the views used by the site |
+| **Website** (public `anon` key) | Can read the synthetic `dim_customer` table and all eight views. The site currently uses four of the views |
 
 - **Row Level Security (RLS) is enabled on all six tables.** There are only two policies, and both are for `SELECT`: `anon` can read `dim_customer`, and `grafana_reader` can read M2. With the public key, the other five tables return no rows.
 - **Grants and RLS work together.** A grant gives a role access to a table, while a policy controls which rows it can see. If a table has a grant but no matching policy, queries return zero rows **without an error**. This is why M2 needs its own policy for Grafana.
